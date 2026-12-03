@@ -47,6 +47,44 @@ class Plate:
         return '\n'.join([*self.parts, '</svg>', ''])
 
 
+def cover(payload, compact, zh):
+    """A wordmark and two comparable strips, one tile per prefix in the map."""
+    names = payload['names']
+    prefixes = list(dict.fromkeys(r['prefix'] for r in names))
+    used = {(r['prefix'], r['suffix']) for r in names if r['status']=='used'}
+    cols = len({r['suffix'] for r in names})
+    width, height = (390, 200) if compact else (1000, 181)
+    title = 'Awesome Big Bench'
+    pl = Plate(width, height, title, '同一组前缀；亮格表示查到同名 benchmark。' if zh
+               else 'The same prefixes in both rows. Filled tiles mark a documented benchmark name.')
+    pl.rect(1, 1, width-2, height-2, 'panel', 13)
+    pl.parts.append('<style>svg{--cover-mint:#a7e7d7}</style>')
+    left = 19 if compact else 30
+    pl.text(left, 57 if compact else 91, title, 40 if compact else 48, 'serif cream', 500, tracking=-1.3)
+    pl.text(left, 86 if compact else 131,
+            (f'{len(prefixes)} 个前缀 × {cols} 个后缀' if zh else f'{len(prefixes)} prefixes × {cols} endings'),
+            17 if compact else 22, 'tag')
+    if not compact:
+        pl.line(504, 27, 504, 154, 'quiet')
+        pl.text(533,38, '已有同名' if zh else 'Names already in use',16,'tag',600)
+    else:
+        pl.text(width-19,86,'已有同名 ↓' if zh else 'Names in use ↓',15,'tag',600,'end')
+    for i,end in enumerate(('Bench', 'Exam')):
+        x = left if compact else 533
+        y = (133 if compact else 80) + i*(37 if compact else 48)
+        found = [p for p in prefixes if (p,end) in used]
+        pl.text(x,y,'–'+end,17 if compact else 20,'cream',600)
+        tx = x + (74 if compact else 88)
+        step = (width-(69 if compact else 83)-tx)/len(prefixes)
+        for j,prefix in enumerate(prefixes):
+            match = (prefix,end) in used
+            pl.rect(tx+j*step, y-14, step-2, 15, 'cover-mint' if match else 'panel',
+                    radius=2, stroke=None if match else 'quiet')
+        pl.text(width-(18 if compact else 23),y,f'{len(found)}/{len(prefixes)}',
+                16 if compact else 17,'cream',650,'end')
+    return pl.finish()
+
+
 def masthead(payload, compact, zh):
     def t(en, cn):
         return cn if zh else en
@@ -162,6 +200,9 @@ def render_readmes(root, payload, cat_rows, _mark, md, link):
         sections=[]
         field_anchors=[]
         suffix='.zh-CN' if zh else ''
+        for compact in (False, True):
+            variant='-compact' if compact else ''
+            outputs[f'docs/readme-cover{variant}{suffix}.svg'] = cover(payload,compact,zh)
         outputs[f'docs/masthead{suffix}.svg'] = masthead(payload,False,zh)
         outputs[f'docs/masthead-compact{suffix}.svg'] = masthead(payload,True,zh)
         outputs[f'docs/masthead-trend{suffix}.svg'] = trend_plate(payload['months'],zh)

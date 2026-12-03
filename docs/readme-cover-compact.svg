@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="200" viewBox="0 0 390 200" role="img" aria-labelledby="title desc">
+<title id="title">Awesome Big Bench</title><desc id="desc">The same prefixes in both rows. Filled tiles mark a documented benchmark name.</desc>
+<style>
+svg{--paper:#f4f7ef;--ink:#163b32;--quiet:#47655c;--line:#c1cec3;--cell:#f0f2ef;--mint:#b4e6cc;--deep:#185e49;--panel:#123c32;--cream:#f7f8e8;--tag:#b5dac9;--bar:#66ae8d;--accent:#185e49}
+@media(prefers-color-scheme:dark){svg{--paper:#1d302a;--ink:#edf5e9;--quiet:#c0d2c4;--line:#567166;--cell:#34403c;--mint:#376d56;--deep:#174637;--panel:#0e241e;--bar:#77c5a1;--accent:#b6f0c9}}
+text{font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif;fill:var(--ink)}
+.serif{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif}.quiet{fill:var(--quiet)}.cream{fill:var(--cream)}.tag{fill:var(--tag)}
+</style>
+<rect x="0.75" y="0.75" width="388.5" height="198.5" rx="14" fill="var(--paper)" stroke="var(--line)"/>
+<rect x="1" y="1" width="388" height="198" rx="13" fill="var(--panel)"/>
+<style>svg{--cover-mint:#a7e7d7}</style>
+<text x="19" y="57" font-size="40" class="serif cream" font-weight="500" text-anchor="start" letter-spacing="-1.3">Awesome Big Bench</text>
+<text x="19" y="86" font-size="17" class="tag" font-weight="400" text-anchor="start" letter-spacing="0">31 prefixes × 11 endings</text>
+<text x="371" y="86" font-size="15" class="tag" font-weight="600" text-anchor="end" letter-spacing="0">Names in use ↓</text>
+<text x="19" y="133" font-size="17" class="cream" font-weight="600" text-anchor="start" letter-spacing="0">–Bench</text>
+<rect x="93.0" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="100.35483870967742" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="107.70967741935483" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="115.06451612903226" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="122.41935483870968" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="129.7741935483871" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="137.1290322580645" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="144.48387096774195" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="151.83870967741936" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="159.19354838709677" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="166.5483870967742" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="173.90322580645162" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="181.25806451612902" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="188.61290322580646" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="195.96774193548387" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="203.32258064516128" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="210.67741935483872" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="218.03225806451613" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="225.38709677419354" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="232.74193548387098" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="240.09677419354838" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="247.4516129032258" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="254.80645161290323" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="262.1612903225806" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="269.51612903225805" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="276.8709677419355" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="284.2258064516129" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="291.5806451612903" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="298.93548387096774" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="306.2903225806451" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="313.64516129032256" y="119" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<text x="372" y="133" font-size="16" class="cream" font-weight="650" text-anchor="end" letter-spacing="0">24/31</text>
+<text x="19" y="170" font-size="17" class="cream" font-weight="600" text-anchor="start" letter-spacing="0">–Exam</text>
+<rect x="93.0" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="100.35483870967742" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="107.70967741935483" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="115.06451612903226" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<rect x="122.41935483870968" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="129.7741935483871" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="137.1290322580645" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="144.48387096774195" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="151.83870967741936" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="159.19354838709677" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="166.5483870967742" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="173.90322580645162" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="181.25806451612902" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="188.61290322580646" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="195.96774193548387" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="203.32258064516128" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="210.67741935483872" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="218.03225806451613" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="225.38709677419354" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="232.74193548387098" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="240.09677419354838" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="247.4516129032258" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="254.80645161290323" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="262.1612903225806" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="269.51612903225805" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="276.8709677419355" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="284.2258064516129" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="291.5806451612903" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="298.93548387096774" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="306.2903225806451" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--panel)" stroke="var(--quiet)"/>
+<rect x="313.64516129032256" y="156" width="5.354838709677419" height="15" rx="2" fill="var(--cover-mint)"/>
+<text x="372" y="170" font-size="16" class="cream" font-weight="650" text-anchor="end" letter-spacing="0">2/31</text>
+</svg>

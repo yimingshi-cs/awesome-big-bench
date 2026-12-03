@@ -1,27 +1,30 @@
-[English](README.md) 
+[English](README.md)
 
-# <img src="docs/bench-mark.svg" width="32" height="32" alt=""> Awesome Big Bench
+<a name="awesome-big-bench"></a><a name="where-to-start"></a>
 
-<a name="where-to-start"></a>
-给评测起名，先[查查有没有重名](https://yiming-shi.com/awesome-big-bench/zh/#names)；也欢迎[补上你的评测](#contribute-with-your-agent)。
+<h1 align="center"><a href="https://yiming-shi.com/awesome-big-bench/zh/#names"><picture><source media="(max-width: 760px)" srcset="docs/readme-cover-compact.zh-CN.svg"><img src="docs/readme-cover.zh-CN.svg" width="100%" alt="Awesome Big Bench：Bench 和 Exam 两列的起名查重记录"></picture></a></h1>
 
-<a name="bench论文也在持续scale up"></a><a name="bench-in-arxiv-titles"></a>
+给 benchmark 起名，先查有没有重名。也可以按任务查 631 个版本，看各自怎么打分。
+
+**[查名字](https://yiming-shi.com/awesome-big-bench/zh/#names)** · [按任务选榜](https://yiming-shi.com/awesome-big-bench/zh/#directory) · [让 Agent 提 PR](#contribute-with-your-agent)
+
+<a name="论文标题里的bench变多了吗"></a><a name="bench论文也在持续scale up"></a><a name="bench-in-arxiv-titles"></a>
 
 [![每年 1–9 月，arXiv 计算机论文中标题含 bench 的比例，2020 至 2026 年。](docs/masthead-trend.zh-CN.svg)](https://yiming-shi.com/awesome-big-bench/zh/#trends)
 
-[逐月数据](data/monthly.csv) 
+[逐月数据](data/monthly.csv)
 
-<a name="read-the-map"></a><a name="怎么读起名图鉴"></a>
+<a name="read-the-map"></a><a name="怎样读命名表"></a><a name="怎么读起名图鉴"></a>
 
 <a href="https://yiming-shi.com/awesome-big-bench/zh/#names?prefix=SWE&amp;suffix=Bench&amp;edition=swe-bench"><picture><source media="(max-width: 760px)" srcset="docs/masthead-compact.zh-CN.svg"><img src="docs/masthead.zh-CN.svg" width="100%" alt="SWE-bench 在模型报告中出现过；SWE-Dojo 暂未找到同名 AI 评测。附原版 SWE-bench 的任务和评分。"></picture></a>
 
-薄荷绿表示已有同名评测，深绿表示 OpenAI、Anthropic 或 Google 在技术报告里用过它；灰色表示尚未有同名评测。
+浅绿是已有同名，深绿是 OpenAI、Anthropic 或 Google 的模型报告里也用过，灰色是查过、暂未找到。
 
 <a name="从模型要做的事开始选"></a><a name="benchmark-directory"></a><a name="domain-coding"></a><a name="coding"></a><a name="domain-cua"></a><a name="cua"></a><a name="domain-reasoning"></a><a name="reasoning"></a><a name="domain-multimodal"></a><a name="multimodal"></a><a name="domain-embodied"></a><a name="embodied"></a><a name="domain-safety"></a><a name="safety"></a><a name="domain-long-context"></a><a name="long-context--memory"></a><a name="domain-ai-research"></a><a name="autoresearch"></a><a name="domain-rsi"></a><a name="rsi"></a><a name="domain-general"></a><a name="general"></a>
 
-[完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all) 
+[全部 631 个版本](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all) · [在 GitHub 查看分领域表格](guide/benchmarks.zh-CN.md)
 
-<a name="补充或纠正评测记录"></a><a name="contribute-with-your-agent"></a>
+<a name="补充评测或纠正一条记录"></a><a name="补充或纠正评测记录"></a><a name="contribute-with-your-agent"></a>
 
 ## 漏了哪个评测？或者哪条写错了？
 
@@ -42,4 +45,4 @@ yimingshi-cs/awesome-big-bench
 
 <a name="community-vote"></a><a name="provenance-and-licenses"></a>
 
-[自己提 PR](CONTRIBUTING.md)
+[自己提 PR](CONTRIBUTING.md) · [数据与许可](guide/sources.zh-CN.md)
