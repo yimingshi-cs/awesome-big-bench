@@ -7,7 +7,8 @@
     "bird",
     "spider-1-0",
     "spider-2-0-lite",
-    "gamecraft-bench"
+    "gamecraft-bench",
+    "bigcodebench"
   ],
   "CUA": [
     "webarena",
@@ -17,7 +18,8 @@
     "toolathlon",
     "tau2-bench",
     "browsecomp",
-    "harness-bench"
+    "harness-bench",
+    "appworld"
   ],
   "Reasoning": [
     "gsm8k",
@@ -27,7 +29,10 @@
     "arc-agi-2",
     "arc-agi-3",
     "gamebench",
-    "game-arena"
+    "game-arena",
+    "math-500",
+    "scienceworld",
+    "gpqa-diamond"
   ],
   "Multimodal": [
     "mmmu",
@@ -41,7 +46,8 @@
     "alfred",
     "libero",
     "rlbench",
-    "calvin"
+    "calvin",
+    "alfworld"
   ],
   "Safety": [
     "truthfulqa",

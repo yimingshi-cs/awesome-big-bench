@@ -382,7 +382,7 @@ Malicious use of Claude Code,Malicious use of Claude Code,not listed,,Anthropic,
 MASK,Model Alignment between Statements and Knowledge (MASK),not listed,,Anthropic,10,https://www.anthropic.com/claude-fable-and-mythos-5-2
 MATH,MATH,listed name,MATH,OpenAI; Anthropic; Google,11,https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-updates-february-2025/
 MATH,MATH (pass @1),linked family / different label,MATH,OpenAI,1,https://openai.com/index/o1-and-new-tools-for-developers/
-MATH,MATH 500,linked family / different label,MATH,Anthropic,1,https://www.anthropic.com/news/claude-3-7-sonnet
+MATH,MATH 500,listed name,MATH; MATH-500,Anthropic,1,https://www.anthropic.com/news/claude-3-7-sonnet
 MathArena Apex,MathArena Apex,not listed,,Google,1,https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_model_evaluation.pdf
 MathOdyssey,MathOdyssey,not listed,,Google,1,https://arxiv.org/html/2403.05530v5
 Maths Competition Problems,Maths Competition Problems,not listed,,OpenAI,1,https://deploymentsafety.openai.com/gpt-6-2-astra-sol

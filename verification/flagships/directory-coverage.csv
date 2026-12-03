@@ -145,7 +145,7 @@ Global PIQA,Global PIQA,ref-global-piqa,release reference
 GLUE,GLUE,ref-glue,release reference
 GMMLU,GMMLU,ref-gmmlu,release reference
 Goal-guarding evaluation,Goal-guarding evaluation,ref-goal-guarding-evaluation,release reference
-GPQA,GPQA,gpqa,task or edition
+GPQA,GPQA; GPQA Diamond,gpqa; gpqa-diamond,task or edition
 Gram,Gram,ref-gram,release reference
 GraphWalks,Graphwalks,graphwalks,task or edition
 Gray Swan Agent Red Teaming,Gray Swan Agent Red Teaming,ref-gray-swan-agent-red-teaming,release reference

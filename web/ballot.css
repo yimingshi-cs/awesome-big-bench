@@ -28,3 +28,4 @@
 @media(max-width:650px){.map-intro .vote-entry{margin-top:10px}.vote-tools{gap:10px 12px}.vote-intro p{font-size:14px}.vote-jump{font-size:13px}.vote-row{align-items:flex-start}.vote-row .ballot-options{gap:4px}.vote-row .ballot-options button{padding:5px 8px}.vote-controls{flex-shrink:0;max-width:54%}.vote-row .ballot-status{max-width:22ch}}
 @media(max-width:420px){.top nav{gap:clamp(4px,1.5vw,7px)}.top nav a{font-size:13px}.vote-tools>div{flex:1 0 60%}}
 @media(max-width:650px){html[lang=en] .vote-row{flex-wrap:wrap}html[lang=en] .vote-controls{max-width:100%}html[lang=en] .vote-row .ballot-options{justify-content:flex-start}}
+.vote-label>a.vote-series{display:inline-block;margin-top:4px;font-size:13px;font-weight:550;text-decoration:underline;color:var(--deep)}

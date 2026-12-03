@@ -23,13 +23,11 @@ AndroidWorld,2405.14573,https://arxiv.org/abs/2405.14573,AndroidWorld: A Dynamic
 MixEval,2406.06565,https://arxiv.org/abs/2406.06565,MixEval: Deriving Wisdom of the Crowd from LLM Benchmark Mixtures,2024-06-03,General,candidate
 WildBench,2406.04770,https://arxiv.org/abs/2406.04770,WildBench: Benchmarking LLMs with Challenging Tasks from Real Users in the Wild,2024-06-07,General,candidate
 Arena-Hard,2406.11939,https://arxiv.org/abs/2406.11939,From Crowdsourced Data to High-Quality Benchmarks: Arena-Hard and BenchBuilder Pipeline,2024-06-17,General,candidate
-BigCodeBench,2406.15877,https://arxiv.org/abs/2406.15877,BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions,2024-06-22,Coding,candidate
 LiveBench,2406.19314,https://arxiv.org/abs/2406.19314,"LiveBench: A Challenging, Contamination-Limited LLM Benchmark",2024-06-27,General,candidate
 PutnamBench,2407.11214,https://arxiv.org/abs/2407.11214,PutnamBench: Evaluating Neural Theorem-Provers on the Putnam Mathematical Competition,2024-07-15,Reasoning,candidate
 SciCode,2407.13168,https://arxiv.org/abs/2407.13168,SciCode: A Research Coding Benchmark Curated by Scientists,2024-07-18,Coding,candidate
 AssistantBench,2407.15711,https://arxiv.org/abs/2407.15711,AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?,2024-07-22,CUA,candidate
 LongVideoBench,2407.15754,https://arxiv.org/abs/2407.15754,LongVideoBench: A Benchmark for Long-context Interleaved Video-Language Understanding,2024-07-22,Multimodal,candidate
-AppWorld,2407.18901,https://arxiv.org/abs/2407.18901,AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents,2024-07-26,CUA,candidate
 MMMU-Pro,2409.02813,https://arxiv.org/abs/2409.02813,MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark,2024-09-04,Multimodal,candidate
 Windows Agent Arena,2409.08264,https://arxiv.org/abs/2409.08264,Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale,2024-09-12,CUA,candidate
 SWE-bench Multimodal,2410.03859,https://arxiv.org/abs/2410.03859,SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?,2024-10-04,Coding,candidate

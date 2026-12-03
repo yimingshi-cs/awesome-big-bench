@@ -122,3 +122,8 @@ webvoyager,WebVoyager,Text + Image,paper
 spider-2-0-lite,Spider,Text,paper
 gamebench,GameBench,Text + Image,paper
 harness-bench,Harness-Bench,Text + Image,paper
+bigcodebench,BigCodeBench,Text,paper
+math-500,MATH,Text,paper
+alfworld,ALFWorld,Text / Image,paper
+appworld,AppWorld,Text,paper
+scienceworld,ScienceWorld,Text,paper

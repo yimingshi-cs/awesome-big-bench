@@ -147,3 +147,4 @@ footer .shell{flex-wrap:wrap}.offline-download{margin-left:auto}
 .edition-choice{display:grid;gap:6px;margin:4px 0 16px}
 .edition-choice label{font:700 14px/1.4 var(--sans);color:var(--deep)}
 .edition-choice select{width:100%;min-height:40px;font-size:15px}
+.ending-links{display:block;margin-top:4px;font-size:14px;color:var(--muted)}.ending-links a{color:var(--deep)}

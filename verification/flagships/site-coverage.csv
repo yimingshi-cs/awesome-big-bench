@@ -377,7 +377,7 @@ ARC-AGI,yes,ARC-AGI; ARC-AGI-2; ARC-AGI-3,OpenAI; Anthropic; Google,17,Claude Fa
 AutomationBench,yes,AutomationBench,OpenAI; Anthropic; Google,15,GPT-6.2 Astra and Sol,https://openai.com/index/introducing-gpt-6-2-astra-sol/
 BrowseComp,yes,BrowseComp,OpenAI; Anthropic; Google,14,GPT-6 Astra,https://openai.com/index/gpt-6-astra/
 GraphWalks,yes,Graphwalks,OpenAI; Anthropic; Google,14,Gemini 4 Carbon,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/
-MATH,yes,MATH,OpenAI; Anthropic; Google,13,Claude 3.7 Sonnet,https://www.anthropic.com/news/claude-3-7-sonnet
+MATH,yes,MATH; MATH-500,OpenAI; Anthropic; Google,13,Claude 3.7 Sonnet,https://www.anthropic.com/news/claude-3-7-sonnet
 MMLU,yes,MMLU,OpenAI; Anthropic; Google,12,GPT-4.1,https://openai.com/index/gpt-4-1/
 MathVista,yes,MathVista,OpenAI; Anthropic; Google,11,OpenAI o3,https://openai.com/index/introducing-o3-and-o4-mini/
 DeepSWE,yes,DeepSWE,OpenAI; Anthropic; Google,10,Claude Fable 5.2 / Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2

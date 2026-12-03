@@ -35,6 +35,11 @@ function showVotingPage(params){
       const row=el('div',null,'vote-row'),label=el('div',null,'vote-label');
       const name=link(x.display_name,'#browse?'+new URLSearchParams({entry:x.slug}));
       label.append(name,el('small',x.task));const slot=el('div',null,'vote-controls');
+      if(seriesSizes[x.series]>1){
+        const seriesLink=link(T('All {n} editions',{n:seriesSizes[x.series]}),
+          '#browse?'+new URLSearchParams({scope:'all',q:x.series}),'vote-series');
+        label.append(seriesLink);
+      }
       row.dataset.edition=x.slug;row.append(label,slot);group.append(row);slots.push([slot,x]);
     }
     list.append(group);

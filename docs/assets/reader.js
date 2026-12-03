@@ -290,6 +290,11 @@ function showVotingPage(params){
       const row=el('div',null,'vote-row'),label=el('div',null,'vote-label');
       const name=link(x.display_name,'#browse?'+new URLSearchParams({entry:x.slug}));
       label.append(name,el('small',x.task));const slot=el('div',null,'vote-controls');
+      if(seriesSizes[x.series]>1){
+        const seriesLink=link(T('All {n} editions',{n:seriesSizes[x.series]}),
+          '#browse?'+new URLSearchParams({scope:'all',q:x.series}),'vote-series');
+        label.append(seriesLink);
+      }
       row.dataset.edition=x.slug;row.append(label,slot);group.append(row);slots.push([slot,x]);
     }
     list.append(group);
@@ -634,8 +639,14 @@ function initDirectory(){
       b.lastChild.textContent=counts[d];
       const opt=[...$('#mobile-domain').options].find(o=>o.value===d);opt.textContent=displayDomain(d)+' ('+counts[d]+')';
     }
+    // A leading * searches only actual names and series, not prose mentioning a namesake.
+    const suffix=/^\*([\p{L}\p{N}]+)$/u.exec($('#query').value.trim())?.[1];
     const seriesNames=new Set(candidates.map(x=>searchText(x.series)));
-    const found=candidates.filter(x=>inDomain(x,domain)&&(seriesNames.has(query)?searchText(x.series)===query:words.every(w=>text.get(x.slug).includes(w)))).sort(order.value==='new'?recent:grouped);
+    function matches(x){
+      if(suffix)return [x.series,x.name,x.display_name].some(s=>searchText(s).endsWith(searchText(suffix)));
+      return seriesNames.has(query)?searchText(x.series)===query:words.every(w=>text.get(x.slug).includes(w));
+    }
+    const found=candidates.filter(x=>inDomain(x,domain)&&matches(x)).sort(order.value==='new'?recent:grouped);
     $('#count').textContent=T(found.length===1?'{n} entry':'{n} entries',{n:found.length});
     if(!found.length){
       const actions=el('div',null,'links empty-actions');
