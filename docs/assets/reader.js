@@ -6,7 +6,7 @@ function T(key,values={}){
 }
 
 'use strict';
-const {catalog, releaseCards, readingNotes, names, featured, votingPicks, catalogSize, directoryArchive, roundArchive, seriesSizes, domains, repo, nameGroups, fieldLandmarks, mapEvidence, mapCatalog, mapBallots, marks, agentPrompt, ballotConfig, ui, parts} = JSON.parse(document.querySelector('#payload').textContent);
+const {legacyNames,catalog, releaseCards, readingNotes, names, featured, votingPicks, catalogSize, directoryArchive, roundArchive, seriesSizes, domains, repo, nameGroups, fieldLandmarks, mapEvidence, mapCatalog, mapBallots, marks, agentPrompt, ballotConfig, ui, parts} = JSON.parse(document.querySelector('#payload').textContent);
 let months=[];
 const $ = selector => document.querySelector(selector);
 function el(tag, text, cls) {
@@ -509,10 +509,10 @@ function nameCard(n,x){
   return box;
 }
 const cardDialog=$('#cell-dialog');
-let cardTrigger=null;
+let cardTrigger=null,cardHash=null;
 function presentCard(content,trigger,rolling=false){
   cardDialog.toggleAttribute('data-picker',rolling);$('#pick-tools').hidden=!rolling;
-  cardTrigger=trigger||null;$('#cell-info').replaceChildren(content);
+  cardHash=location.hash;cardTrigger=trigger||null;$('#cell-info').replaceChildren(content);
   cardDialog.scrollTop=0;if(!cardDialog.open)cardDialog.showModal();
   if(rolling)$('#roll-again').focus({preventScroll:true});syncLanguageLinks();
 }
@@ -532,9 +532,13 @@ cardDialog.onclick=e=>{
 cardDialog.addEventListener('close',()=>{
   // A link can replace an open card with another before the close event fires.
   if(cardDialog.open)return;
-  if(cardTrigger?.isConnected)cardTrigger.focus({preventScroll:true});
+  // Native dialogs restore the opener on Escape. The close event may arrive
+  // after the reader has already focused the next search; do not steal it back.
+  const focused=document.activeElement;
+  if(cardTrigger?.isConnected&&(focused===document.body||!focused||cardDialog.contains(focused)))
+    cardTrigger.focus({preventScroll:true});
   const [page,qs]=location.hash.slice(1).split('?'),params=new URLSearchParams(qs);
-  if((page==='browse'&&params.has('entry'))||(page==='names'&&params.has('prefix'))){
+  if(location.hash===cardHash&&((page==='browse'&&params.has('entry'))||(page==='names'&&params.has('prefix')))){
     for(const k of ['entry','edition','prefix','suffix','contribute','roll'])params.delete(k);
     history.replaceState(null,'','#'+page+(params.size?'?'+params:''));
   }
@@ -774,6 +778,13 @@ function initNameLookup(locate){
       reveal(scroll);
       if(scroll)putURL(raw);return;
     }
+    const prior=legacyNames.find(x=>lookupKey(x.name)===key);
+    if(prior){
+      const record=link(T('Search record'),nameEvidence(prior));
+      out.append(prior.entry?link(prior.name,'#browse?entry='+encodeURIComponent(prior.entry)):el('b',prior.name),
+        el('span',T('Checked {date}',{date:prior.checked_on})+' · '+T(prior.entry?'Taken':'Looks open')),record);
+      return;
+    }
     out.textContent=T('Loading directory…');
     try{
       const records=await fullCatalog();
@@ -849,7 +860,14 @@ function initNames(){
     const head=table.createTHead(),a=head.insertRow(),b=head.insertRow();
     for(const [title,cls] of [['Prefix','prefix-label']]){const th=el('th',T(title),cls);th.rowSpan=2;th.scope='col';a.append(th);}
     for(const [g,ss] of families){const h=el('th',T(g),'family-head');h.colSpan=ss.length;h.scope='colgroup';a.append(h);
-      ss.forEach((s,i)=>{const e=el('th',s,i===0?'family-start':'');e.scope='col';b.append(e);});}
+      ss.forEach((s,i)=>{
+        const e=el('th',s,i===0?'family-start':'');e.scope='col';
+        if(nameGroups.directoryEndings.includes(s)){
+          const a=link(s,'#browse?scope=all&q=*'+encodeURIComponent(s));
+          a.title=T('All directory entries ending in {ending}',{ending:s});a.setAttribute('aria-label',a.title);e.replaceChildren(a);
+        }
+        b.append(e);
+      });}
     for(const [f,ps] of selected){
       const body=table.createTBody();
       const band=body.insertRow(),group=el('th',null,'field-band');group.colSpan=endings.length+1;group.scope='rowgroup';
@@ -907,6 +925,11 @@ function initNames(){
   return params=>{
     const f=params.get('field')||'', prefix=params.get('prefix'), suffix=params.get('suffix');
     if([...chooser.options].some(o=>o.value===f)&&chooser.value!==f){chooser.value=f;draw();}
+    const prior=legacyNames.find(n=>n.prefix===prefix&&n.suffix===suffix);
+    if(prior){
+      if(prior.entry){location.replace('#browse?entry='+encodeURIComponent(prior.entry));return;}
+      lookup.restore(prior.name,true);return;
+    }
     lookup.restore(params.get('q')||'',!prefix);
     if(prefix&&suffix){
       const b=cells.find(c=>c.dataset.prefix===prefix&&c.dataset.suffix===suffix);

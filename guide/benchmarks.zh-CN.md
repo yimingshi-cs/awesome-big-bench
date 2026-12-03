@@ -14,7 +14,7 @@
 
 ## 分领域对照表
 
-这里整理了 244 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](https://yiming-shi.com/awesome-big-bench/zh/#directory)默认展示 79 条精选；[全部 762 条记录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
+这里整理了 244 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](https://yiming-shi.com/awesome-big-bench/zh/#directory)默认展示 79 条精选；[全部 774 条记录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
 
 [各家模型的官方发布表里用了哪些 benchmark？](../verification/model-cards/README.zh-CN.md)
 

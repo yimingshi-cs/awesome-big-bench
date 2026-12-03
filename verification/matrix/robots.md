@@ -31,24 +31,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Robotsval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Robotsval%22%7C%22Robots-val%22%7C%22Robots+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Robotsval%22+OR+TITLE%3A%22Robots-val%22+OR+TITLE%3A%22Robots+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Robotsval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Robots’ Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22RobotsExam%22%7C%22Robots-Exam%22%7C%22Robots+Exam%22%7C%22Robots%27+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=RobotsExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=RobotsExam&limit=50>)
-
-<a name="first-exam"></a>
-## Robots’ First Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22RobotsFirstExam%22%7C%22Robots-First-Exam%22%7C%22Robots+First+Exam%22%7C%22Robots%27+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=RobotsFirstExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=RobotsFirstExam&limit=50>)
-
 <a name="last-exam"></a>
 ## Robots’ Last Exam
 
@@ -59,6 +41,26 @@ Robots’ Last Exam publishes preliminary robot-agent task results. Consult the 
 [Primary source](<https://robots-last-exam.com/>)
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22RobotsLastExam%22%7C%22Robots-Last-Exam%22%7C%22Robots+Last+Exam%22%7C%22Robots%27+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=RobotsLastExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=RobotsLastExam&limit=50>) · [Updated primary: pilot results](<https://robots-last-exam.com/leaderboard/>)
+
+<a name="world"></a>
+## Robots World
+
+**Same-name AI benchmark** · 2026-12-03
+
+A robotics testbed with published controller comparisons, distinct from RoboWorld.
+
+[Primary source](<https://github.com/DanMcInerney/robots-world/tree/780073e06edb0624335490d4987bfe8ea3d6cae0>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22RobotsWorld%22+OR+%22Robots+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=RobotsWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=RobotsWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## RobotsAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22RobotsAtlas%22+OR+%22Robots+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=RobotsAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=RobotsAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Robots’ Dojo
@@ -106,3 +108,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22RobotsRSI%22%7C%22Robots-RSI%22%7C%22Robots+RSI%22%7C%22Robots%27+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=RobotsRSI&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=RobotsRSI&limit=50>)
+
+<a name="exam"></a>
+### Robots’ Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/robots.md#exam>)
+
+<a name="first-exam"></a>
+### Robots’ First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/robots.md#first-exam>)

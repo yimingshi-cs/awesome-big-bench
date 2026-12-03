@@ -1,0 +1,278 @@
+[
+  {
+    "slug": "swe-atlas-refactoring",
+    "name": "SWE Atlas: Refactoring",
+    "family": "SWE Atlas",
+    "domain": "Coding",
+    "input_modality": "Text",
+    "date": "2026-05-07",
+    "date_basis": "announcement",
+    "date_url": "https://scale.com/blog/swe-atlas-complete",
+    "primary_url": "https://scale.com/blog/swe-atlas-complete",
+    "protocol_url": "https://labs.scale.com/leaderboard/sweatlas-refactoring",
+    "task": "Code refactoring",
+    "description": "Restructure code without changing how the software behaves.",
+    "input": "A repository and a refactoring brief",
+    "output": "A patch that restructures the code",
+    "assessment": "Tests check behavior; a task rubric checks that the requested refactor is complete.",
+    "reported_labels": [
+      "SWE Atlas: Refactoring"
+    ],
+    "report_families": [
+      "SWE Atlas: Refactoring"
+    ]
+  },
+  {
+    "slug": "terminalworld",
+    "name": "TerminalWorld",
+    "family": "TerminalWorld",
+    "domain": "Coding",
+    "input_modality": "Text",
+    "date": "2026-05-21",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2605.22535v1",
+    "primary_url": "https://arxiv.org/abs/2605.22535",
+    "protocol_url": "https://arxiv.org/abs/2605.22535",
+    "task": "Terminal task completion",
+    "description": "A terminal agent completes tasks derived from recorded sessions.",
+    "input": "A task instruction and terminal session",
+    "output": "The final state of the task environment",
+    "assessment": "Task-specific verifiers check completion; compare pass rates on the same split.",
+    "reported_labels": [
+      "TerminalWorld"
+    ],
+    "report_families": [
+      "TerminalWorld"
+    ]
+  },
+  {
+    "slug": "terminalworld-verified",
+    "name": "TerminalWorld-Verified",
+    "family": "TerminalWorld",
+    "domain": "Coding",
+    "input_modality": "Text",
+    "date": "2026-05-21",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2605.22535v1",
+    "primary_url": "https://arxiv.org/abs/2605.22535",
+    "protocol_url": "https://arxiv.org/abs/2605.22535",
+    "task": "Terminal task completion",
+    "description": "The manually reviewed 200-task subset; not Terminal-Bench.",
+    "input": "A task instruction and terminal session",
+    "output": "The final state of the task environment",
+    "assessment": "Task-specific verifiers check completion; compare pass rates on the same split.",
+    "reported_labels": [
+      "TerminalWorld-Verified"
+    ],
+    "report_families": [
+      "TerminalWorld-Verified"
+    ]
+  },
+  {
+    "slug": "agentworld-collaboration",
+    "name": "AgentWorld",
+    "family": "AgentWorld",
+    "domain": "CUA",
+    "input_modality": "Text",
+    "date": "2026-09-25",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2609.31590",
+    "primary_url": "https://arxiv.org/abs/2609.31590",
+    "protocol_url": "https://arxiv.org/abs/2609.31590",
+    "task": "Multi-agent collaboration",
+    "description": "Agents with different abilities coordinate to finish long-horizon game tasks.",
+    "input": "A shared goal and each agent’s own observations",
+    "output": "A sequence of coordinated actions and messages",
+    "assessment": "Report task success and the share of team effort that contributed to the outcome.",
+    "reported_labels": [
+      "AgentWorld"
+    ],
+    "report_families": [
+      "AgentWorld"
+    ]
+  },
+  {
+    "slug": "gui-world",
+    "name": "GUI-World",
+    "family": "GUI-World",
+    "domain": "CUA",
+    "input_modality": "Text + Video",
+    "date": "2024-06-16",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2406.10819",
+    "primary_url": "https://arxiv.org/abs/2406.10819",
+    "protocol_url": "https://gui-world.github.io/",
+    "task": "GUI video understanding",
+    "description": "Answer questions about what happened in a screen recording, not by operating the interface.",
+    "input": "A GUI recording and a question",
+    "output": "A choice or written answer",
+    "assessment": "Compare answers with the annotated references for each question format.",
+    "reported_labels": [
+      "GUI-World"
+    ],
+    "report_families": [
+      "GUI-World"
+    ]
+  },
+  {
+    "slug": "mmworld",
+    "name": "MMWorld",
+    "family": "MMWorld",
+    "domain": "Multimodal",
+    "input_modality": "Text + Video",
+    "date": "2024-06-12",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2406.08407",
+    "primary_url": "https://arxiv.org/abs/2406.08407",
+    "protocol_url": "https://mmworld-bench.github.io/",
+    "task": "Video question answering",
+    "description": "Interpret events and physical processes across scientific and everyday videos.",
+    "input": "A video and a question about its contents",
+    "output": "An answer about the events shown",
+    "assessment": "Compare model answers with the reference answers by question type.",
+    "reported_labels": [
+      "MMWorld"
+    ],
+    "report_families": [
+      "MMWorld"
+    ]
+  },
+  {
+    "slug": "meta-world",
+    "name": "Meta-World",
+    "family": "Meta-World",
+    "domain": "Embodied",
+    "input_modality": "Proprioception",
+    "date": "2019-10-24",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/1910.10897",
+    "primary_url": "https://arxiv.org/abs/1910.10897",
+    "protocol_url": "https://meta-world.github.io/",
+    "task": "Robot manipulation",
+    "description": "A suite of simulated manipulation tasks for multi-task and meta reinforcement learning.",
+    "input": "Robot and object state observations",
+    "output": "Actions in the manipulation environment",
+    "assessment": "Report the fraction of episodes satisfying each task’s success condition.",
+    "reported_labels": [
+      "Meta-World"
+    ],
+    "report_families": [
+      "Meta-World"
+    ]
+  },
+  {
+    "slug": "roboworld-policy-eval",
+    "name": "RoboWorld",
+    "family": "RoboWorld",
+    "domain": "Embodied",
+    "input_modality": "Image",
+    "date": "2026-07-01",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2607.01060",
+    "primary_url": "https://arxiv.org/abs/2607.01060",
+    "protocol_url": "https://arxiv.org/abs/2607.01060",
+    "task": "Robot policy evaluation",
+    "description": "Evaluate robot policies in a learned visual simulator using task progress.",
+    "input": "Visual observations from a simulated rollout",
+    "output": "A robot policy rollout",
+    "assessment": "Score task progress and compare policy rankings with real-world evaluations.",
+    "reported_labels": [
+      "RoboWorld"
+    ],
+    "report_families": [
+      "RoboWorld"
+    ]
+  },
+  {
+    "slug": "robots-world-control",
+    "name": "Robots World",
+    "family": "Robots World",
+    "domain": "Embodied",
+    "input_modality": "—",
+    "date": "2026-09-21",
+    "date_basis": "available_by",
+    "date_url": "https://github.com/DanMcInerney/robots-world/commit/780073e06edb0624335490d4987bfe8ea3d6cae0",
+    "primary_url": "https://github.com/DanMcInerney/robots-world/tree/780073e06edb0624335490d4987bfe8ea3d6cae0",
+    "protocol_url": "https://github.com/DanMcInerney/robots-world/tree/780073e06edb0624335490d4987bfe8ea3d6cae0",
+    "task": "Simulated controller comparison",
+    "description": "A robotics testbed with published controller comparisons, distinct from RoboWorld.",
+    "input": "Observations from the selected simulator scenario",
+    "output": "A sequence of simulated control actions",
+    "assessment": "Compare controllers under the same scenario and its predefined outcome metric.",
+    "reported_labels": [
+      "Robots World"
+    ],
+    "report_families": [
+      "Robots World"
+    ]
+  },
+  {
+    "slug": "gameworld-browser",
+    "name": "GameWorld",
+    "family": "GameWorld",
+    "domain": "Embodied",
+    "input_modality": "Text + Image",
+    "date": "2026-04-08",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2604.07429",
+    "primary_url": "https://arxiv.org/abs/2604.07429",
+    "protocol_url": "https://gameworld-project.github.io/",
+    "task": "Playing browser games",
+    "description": "Play browser games to reach specified goals. No game creation is required.",
+    "input": "A game objective and screen observations",
+    "output": "Actions taken inside the game",
+    "assessment": "Read the game state to measure success and normalized progress.",
+    "reported_labels": [
+      "GameWorld"
+    ],
+    "report_families": [
+      "GameWorld"
+    ]
+  },
+  {
+    "slug": "gameatlas",
+    "name": "GameAtlas",
+    "family": "GameAtlas",
+    "domain": "Coding",
+    "input_modality": "Text + Image",
+    "date": "2026-11-26",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2611.36351",
+    "primary_url": "https://arxiv.org/abs/2611.36351",
+    "protocol_url": "https://arxiv.org/html/2611.36351v1",
+    "task": "Game development",
+    "description": "Build game assets and scenes to specification. The agent makes game content rather than playing it.",
+    "input": "A production brief and task-specific visual references or assets",
+    "output": "A game-development artifact produced through code",
+    "assessment": "Executable checks score the submitted artifact against visual or spatial constraints.",
+    "reported_labels": [
+      "GameAtlas"
+    ],
+    "report_families": [
+      "GameAtlas"
+    ]
+  },
+  {
+    "slug": "lifeworld-automata",
+    "name": "LifeWorld",
+    "family": "LifeWorld",
+    "domain": "Reasoning",
+    "input_modality": "Text",
+    "date": "2026-12-03",
+    "date_basis": "available_by",
+    "date_url": "https://acceptodds.com/papers/iclr2027-61504",
+    "primary_url": "https://openreview.net/forum?id=BwOImGdN0q",
+    "protocol_url": "https://openreview.net/forum?id=BwOImGdN0q",
+    "task": "Cellular automaton reasoning",
+    "description": "Reason about evolving grids by predicting states, inferring rules or finding predecessors.",
+    "input": "Grid states or a local evolution rule, depending on the task",
+    "output": "A successor, a rule, or a valid predecessor grid",
+    "assessment": "Check the answer against the specified transition; a predecessor must evolve into the target.",
+    "reported_labels": [
+      "LifeWorld"
+    ],
+    "report_families": [
+      "LifeWorld"
+    ]
+  }
+]

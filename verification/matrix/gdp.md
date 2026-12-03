@@ -33,24 +33,6 @@ OpenAI’s public evaluation of occupational deliverables. Internal GDPval v2 is
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=GDPval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22GDPval%22%7C%22GDP-val%22%7C%22GDP+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GDPval%22+OR+TITLE%3A%22GDP-val%22+OR+TITLE%3A%22GDP+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=GDPval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## GDP-Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=GDPExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22GDPExam%22%7C%22GDP-Exam%22%7C%22GDP+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GDPExam%22+OR+TITLE%3A%22GDP-Exam%22+OR+TITLE%3A%22GDP+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=GDPExam+in%3Aname&per_page=35>)
-
-<a name="first-exam"></a>
-## GDP First Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=GDPFirstExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22GDPFirstExam%22%7C%22GDP-First-Exam%22%7C%22GDP+First+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GDPFirstExam%22+OR+TITLE%3A%22GDP-First-Exam%22+OR+TITLE%3A%22GDP+First+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=GDPFirstExam+in%3Aname&per_page=35>)
-
 <a name="last-exam"></a>
 ## GDP Last Exam
 
@@ -59,6 +41,24 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=GDPLastExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22GDPLastExam%22%7C%22GDP-Last-Exam%22%7C%22GDP+Last+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GDPLastExam%22+OR+TITLE%3A%22GDP-Last-Exam%22+OR+TITLE%3A%22GDP+Last+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=GDPLastExam+in%3Aname&per_page=35>)
+
+<a name="world"></a>
+## GDPWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22GDPWorld%22+OR+%22GDP+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GDPWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=GDPWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## GDPAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22GDPAtlas%22+OR+%22GDP+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GDPAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=GDPAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## GDP-Dojo
@@ -104,3 +104,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=GDPRSI&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22GDPRSI%22%7C%22GDP-RSI%22%7C%22GDP+RSI%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GDPRSI%22+OR+TITLE%3A%22GDP-RSI%22+OR+TITLE%3A%22GDP+RSI%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=GDPRSI+in%3Aname&per_page=35>)
+
+<a name="exam"></a>
+### GDP-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/gdp.md#exam>)
+
+<a name="first-exam"></a>
+### GDP First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/gdp.md#first-exam>)

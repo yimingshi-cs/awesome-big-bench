@@ -33,26 +33,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=MMval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22MMval%22%7C%22MM-val%22%7C%22MM+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22MMval%22+OR+TITLE%3A%22MM-val%22+OR+TITLE%3A%22MM+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=MMval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## MM-Exam
-
-**No exact match found** · 2026-11-22
-
-The mm-exams Space and MM_Exam repository do not document a scored AI suite under that title.
-
-[Related source (not a match)](<https://huggingface.co/spaces/israfelsr/mm-exams>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22MMExam%22+OR+%22MM-Exam%22+OR+%22MM+Exam%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MMExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22MMExam%22%7C%22MM-Exam%22%7C%22MM+Exam%22%7C%22MM%27s+Exam%22%7C%22MMs%27+Exam%22%7C%22MMs+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22MMExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22MM-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22MM+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22MM%27s+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22MMs%27+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22MMs+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=MM+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories (recheck)](<https://api.github.com/search/repositories?q=MMExam+in%3Aname+is%3Apublic&per_page=100>)
-
-<a name="first-exam"></a>
-## MM First Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22MM+First+Exam%22+OR+%22MM%27s+First+Exam%22+OR+%22MMs%27+First+Exam%22+OR+%22MMFirstExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MMFirstExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22MMFirstExam%22%7C%22MM-First-Exam%22%7C%22MM+First+Exam%22%7C%22MM%27s+First+Exam%22%7C%22MMs%27+First+Exam%22%7C%22MMs+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22MMFirstExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22MM-First-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22MM+First+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22MM%27s+First+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22MMs%27+First+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22MMs+First+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=MM+First+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=MMFirstExam+OR+MM-First-Exam+OR+mms-First-Exam+in%3Aname+is%3Apublic&per_page=100>)
-
 <a name="last-exam"></a>
 ## MM Last Exam
 
@@ -61,6 +41,26 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22MM+Last+Exam%22+OR+%22MM%27s+Last+Exam%22+OR+%22MMs%27+Last+Exam%22+OR+%22MMLastExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MMLastExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22MMLastExam%22%7C%22MM-Last-Exam%22%7C%22MM+Last+Exam%22%7C%22MM%27s+Last+Exam%22%7C%22MMs%27+Last+Exam%22%7C%22MMs+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22MMLastExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22MM-Last-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22MM+Last+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22MM%27s+Last+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22MMs%27+Last+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22MMs+Last+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=MM+Last+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=MMLastExam+OR+MM-Last-Exam+OR+mms-Last-Exam+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="world"></a>
+## MMWorld
+
+**Same-name AI benchmark** · 2026-12-03
+
+Interpret events and physical processes across scientific and everyday videos.
+
+[Primary source](<https://arxiv.org/abs/2406.08407>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22MMWorld%22+OR+%22MM+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MMWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=MMWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## MMAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22MMAtlas%22+OR+%22MM+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MMAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=MMAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## MM-Dojo
@@ -110,3 +110,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22MMRSI%22+OR+%22MM-RSI%22+OR+%22MM+RSI%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MMRSI&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22MMRSI%22%7C%22MM-RSI%22%7C%22MM+RSI%22%7C%22MM%27s+RSI%22%7C%22MMs%27+RSI%22%7C%22MMs+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22MMRSI%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22MM-RSI%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22MM+RSI%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22MM%27s+RSI%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22MMs%27+RSI%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22MMs+RSI%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=MM+RSI&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=MMRSI+OR+MM-RSI+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="exam"></a>
+### MM-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/mm.md#exam>)
+
+<a name="first-exam"></a>
+### MM First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/mm.md#first-exam>)

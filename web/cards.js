@@ -161,10 +161,10 @@ function nameCard(n,x){
   return box;
 }
 const cardDialog=$('#cell-dialog');
-let cardTrigger=null;
+let cardTrigger=null,cardHash=null;
 function presentCard(content,trigger,rolling=false){
   cardDialog.toggleAttribute('data-picker',rolling);$('#pick-tools').hidden=!rolling;
-  cardTrigger=trigger||null;$('#cell-info').replaceChildren(content);
+  cardHash=location.hash;cardTrigger=trigger||null;$('#cell-info').replaceChildren(content);
   cardDialog.scrollTop=0;if(!cardDialog.open)cardDialog.showModal();
   if(rolling)$('#roll-again').focus({preventScroll:true});syncLanguageLinks();
 }
@@ -184,9 +184,13 @@ cardDialog.onclick=e=>{
 cardDialog.addEventListener('close',()=>{
   // A link can replace an open card with another before the close event fires.
   if(cardDialog.open)return;
-  if(cardTrigger?.isConnected)cardTrigger.focus({preventScroll:true});
+  // Native dialogs restore the opener on Escape. The close event may arrive
+  // after the reader has already focused the next search; do not steal it back.
+  const focused=document.activeElement;
+  if(cardTrigger?.isConnected&&(focused===document.body||!focused||cardDialog.contains(focused)))
+    cardTrigger.focus({preventScroll:true});
   const [page,qs]=location.hash.slice(1).split('?'),params=new URLSearchParams(qs);
-  if((page==='browse'&&params.has('entry'))||(page==='names'&&params.has('prefix'))){
+  if(location.hash===cardHash&&((page==='browse'&&params.has('entry'))||(page==='names'&&params.has('prefix')))){
     for(const k of ['entry','edition','prefix','suffix','contribute','roll'])params.delete(k);
     history.replaceState(null,'','#'+page+(params.size?'?'+params:''));
   }

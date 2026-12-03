@@ -31,24 +31,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Terminalval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Terminalval%22%7C%22Terminal-val%22%7C%22Terminal+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Terminalval%22+OR+TITLE%3A%22Terminal-val%22+OR+TITLE%3A%22Terminal+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Terminalval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Terminal-Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=TerminalExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22TerminalExam%22%7C%22Terminal-Exam%22%7C%22Terminal+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22TerminalExam%22+OR+TITLE%3A%22Terminal-Exam%22+OR+TITLE%3A%22Terminal+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=TerminalExam+in%3Aname&per_page=35>)
-
-<a name="first-exam"></a>
-## Terminal First Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=TerminalFirstExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22TerminalFirstExam%22%7C%22Terminal-First-Exam%22%7C%22Terminal+First+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22TerminalFirstExam%22+OR+TITLE%3A%22Terminal-First-Exam%22+OR+TITLE%3A%22Terminal+First+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=TerminalFirstExam+in%3Aname&per_page=35>)
-
 <a name="last-exam"></a>
 ## Terminal Last Exam
 
@@ -57,6 +39,26 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=TerminalLastExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22TerminalLastExam%22%7C%22Terminal-Last-Exam%22%7C%22Terminal+Last+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22TerminalLastExam%22+OR+TITLE%3A%22Terminal-Last-Exam%22+OR+TITLE%3A%22Terminal+Last+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=TerminalLastExam+in%3Aname&per_page=35>)
+
+<a name="world"></a>
+## TerminalWorld
+
+**Same-name AI benchmark** · 2026-12-03
+
+Terminal tasks reconstructed from recorded sessions; the Verified split is separate.
+
+[Primary source](<https://arxiv.org/abs/2605.22535>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22TerminalWorld%22+OR+%22Terminal+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=TerminalWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=TerminalWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## TerminalAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22TerminalAtlas%22+OR+%22Terminal+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=TerminalAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=TerminalAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Terminal-Dojo
@@ -110,3 +112,13 @@ Terminal-RSI names the agent/method under evaluation, not the benchmark used to 
 [Related source (not a match)](<https://arxiv.org/abs/2610.22192>)
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=TerminalRSI&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22TerminalRSI%22%7C%22Terminal-RSI%22%7C%22Terminal+RSI%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22TerminalRSI%22+OR+TITLE%3A%22Terminal-RSI%22+OR+TITLE%3A%22Terminal+RSI%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=TerminalRSI+in%3Aname&per_page=35>)
+
+<a name="exam"></a>
+### Terminal-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/terminal.md#exam>)
+
+<a name="first-exam"></a>
+### Terminal First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/terminal.md#first-exam>)

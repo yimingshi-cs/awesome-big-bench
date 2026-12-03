@@ -33,26 +33,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=GUIval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22GUIval%22%7C%22GUI-val%22%7C%22GUI+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GUIval%22+OR+TITLE%3A%22GUI-val%22+OR+TITLE%3A%22GUI+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=GUIval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## GUI-Exam
-
-**No exact match found** · 2026-11-22
-
-Public GUI-Exam repositories are not evidence of an AI evaluation protocol.
-
-[Related source (not a match)](<https://github.com/VishSeran/GUI-Exam>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22GUIExam%22+OR+%22GUI-Exam%22+OR+%22GUI+Exam%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GUIExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22GUIExam%22%7C%22GUI-Exam%22%7C%22GUI+Exam%22%7C%22GUI%27s+Exam%22%7C%22GUIs%27+Exam%22%7C%22GUIs+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22GUIExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22GUI-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22GUI+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22GUI%27s+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22GUIs%27+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22GUIs+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=GUI+Exam&rows=12&select=title%2CDOI>)
-
-<a name="first-exam"></a>
-## GUI First Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22GUI+First+Exam%22+OR+%22GUI%27s+First+Exam%22+OR+%22GUIs%27+First+Exam%22+OR+%22GUIFirstExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GUIFirstExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22GUIFirstExam%22%7C%22GUI-First-Exam%22%7C%22GUI+First+Exam%22%7C%22GUI%27s+First+Exam%22%7C%22GUIs%27+First+Exam%22%7C%22GUIs+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22GUIFirstExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22GUI-First-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22GUI+First+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22GUI%27s+First+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22GUIs%27+First+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22GUIs+First+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=GUI+First+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=GUIFirstExam+OR+GUI-First-Exam+OR+guis-First-Exam+in%3Aname+is%3Apublic&per_page=100>)
-
 <a name="last-exam"></a>
 ## GUI Last Exam
 
@@ -61,6 +41,26 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22GUI+Last+Exam%22+OR+%22GUI%27s+Last+Exam%22+OR+%22GUIs%27+Last+Exam%22+OR+%22GUILastExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GUILastExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22GUILastExam%22%7C%22GUI-Last-Exam%22%7C%22GUI+Last+Exam%22%7C%22GUI%27s+Last+Exam%22%7C%22GUIs%27+Last+Exam%22%7C%22GUIs+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22GUILastExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22GUI-Last-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22GUI+Last+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22GUI%27s+Last+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22GUIs%27+Last+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22GUIs+Last+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=GUI+Last+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=GUILastExam+OR+GUI-Last-Exam+OR+guis-Last-Exam+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="world"></a>
+## GUI-World
+
+**Same-name AI benchmark** · 2026-12-03
+
+Answer questions about what happened in a screen recording, not by operating the interface.
+
+[Primary source](<https://arxiv.org/abs/2406.10819>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22GUIWorld%22+OR+%22GUI+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GUIWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=GUIWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## GUIAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22GUIAtlas%22+OR+%22GUI+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GUIAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=GUIAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## GUI-Dojo
@@ -112,3 +112,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22GUIRSI%22+OR+%22GUI-RSI%22+OR+%22GUI+RSI%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GUIRSI&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22GUIRSI%22%7C%22GUI-RSI%22%7C%22GUI+RSI%22%7C%22GUI%27s+RSI%22%7C%22GUIs%27+RSI%22%7C%22GUIs+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22GUIRSI%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22GUI-RSI%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22GUI+RSI%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22GUI%27s+RSI%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22GUIs%27+RSI%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22GUIs+RSI%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=GUI+RSI&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=GUIRSI+OR+GUI-RSI+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="exam"></a>
+### GUI-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/gui.md#exam>)
+
+<a name="first-exam"></a>
+### GUI First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/gui.md#first-exam>)

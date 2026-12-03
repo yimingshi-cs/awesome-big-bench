@@ -35,26 +35,6 @@ A runner for SWE-bench is not a new evaluation named SWEval.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=SWEval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22SWEval%22%7C%22SWE-val%22%7C%22SWE+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SWEval%22+OR+TITLE%3A%22SWE-val%22+OR+TITLE%3A%22SWE+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=SWEval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## SWE-Exam
-
-**No exact match found** · 2026-11-22
-
-A recruitment-test repository uses this name; it is not an AI benchmark.
-
-[Related source (not a match)](<https://github.com/XimenaVargasGamez/SWE-EXAM>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22SWEExam%22+OR+%22SWE-Exam%22+OR+%22SWE+Exam%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=SWEExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22SWEExam%22%7C%22SWE-Exam%22%7C%22SWE+Exam%22%7C%22SWE%27s+Exam%22%7C%22SWEs%27+Exam%22%7C%22SWEs+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22SWEExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22SWE-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22SWE+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22SWE%27s+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22SWEs%27+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22SWEs+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=SWE+Exam&rows=12&select=title%2CDOI>)
-
-<a name="first-exam"></a>
-## SWE First Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22SWE+First+Exam%22+OR+%22SWE%27s+First+Exam%22+OR+%22SWEs%27+First+Exam%22+OR+%22SWEFirstExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=SWEFirstExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22SWEFirstExam%22%7C%22SWE-First-Exam%22%7C%22SWE+First+Exam%22%7C%22SWE%27s+First+Exam%22%7C%22SWEs%27+First+Exam%22%7C%22SWEs+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22SWEFirstExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22SWE-First-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22SWE+First+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22SWE%27s+First+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22SWEs%27+First+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22SWEs+First+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=SWE+First+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=SWEFirstExam+OR+SWE-First-Exam+OR+swes-First-Exam+in%3Aname+is%3Apublic&per_page=100>)
-
 <a name="last-exam"></a>
 ## SWE Last Exam
 
@@ -63,6 +43,28 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22SWE+Last+Exam%22+OR+%22SWE%27s+Last+Exam%22+OR+%22SWEs%27+Last+Exam%22+OR+%22SWELastExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=SWELastExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22SWELastExam%22%7C%22SWE-Last-Exam%22%7C%22SWE+Last+Exam%22%7C%22SWE%27s+Last+Exam%22%7C%22SWEs%27+Last+Exam%22%7C%22SWEs+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22SWELastExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22SWE-Last-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22SWE+Last+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22SWE%27s+Last+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22SWEs%27+Last+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22SWEs+Last+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=SWE+Last+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=SWELastExam+OR+SWE-Last-Exam+OR+swes-Last-Exam+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="world"></a>
+## SWEWorld
+
+**No exact match found** · 2026-12-03
+
+A Docker-free simulation framework; the paper evaluates on SWE-bench Verified rather than a new SWE-World suite.
+
+[Related source (not a match)](<https://arxiv.org/abs/2602.03419>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22SWEWorld%22+OR+%22SWE+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=SWEWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=SWEWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## SWE Atlas
+
+**Same-name AI benchmark** · 2026-12-03
+
+Three distinct tracks: codebase Q&A, test writing and refactoring.
+
+[Primary source](<https://scale.com/blog/swe-atlas-complete>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22SWEAtlas%22+OR+%22SWE+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=SWEAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=SWEAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## SWE-Dojo
@@ -116,3 +118,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22SWERSI%22+OR+%22SWE-RSI%22+OR+%22SWE+RSI%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=SWERSI&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22SWERSI%22%7C%22SWE-RSI%22%7C%22SWE+RSI%22%7C%22SWE%27s+RSI%22%7C%22SWEs%27+RSI%22%7C%22SWEs+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22SWERSI%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22SWE-RSI%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22SWE+RSI%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22SWE%27s+RSI%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22SWEs%27+RSI%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22SWEs+RSI%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=SWE+RSI&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=SWERSI+OR+SWE-RSI+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="exam"></a>
+### SWE-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/swe.md#exam>)
+
+<a name="first-exam"></a>
+### SWE First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/swe.md#first-exam>)

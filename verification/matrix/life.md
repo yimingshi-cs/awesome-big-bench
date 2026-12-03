@@ -35,24 +35,6 @@ OpenAI’s evaluation of everyday personalized work. LifeEval is a separate benc
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Lifeval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Lifeval%22%7C%22Life-val%22%7C%22Life+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Lifeval%22+OR+TITLE%3A%22Life-val%22+OR+TITLE%3A%22Life+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Lifeval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Life-Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=LifeExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22LifeExam%22%7C%22Life-Exam%22%7C%22Life+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LifeExam%22+OR+TITLE%3A%22Life-Exam%22+OR+TITLE%3A%22Life+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=LifeExam+in%3Aname&per_page=35>)
-
-<a name="first-exam"></a>
-## Life First Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=LifeFirstExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22LifeFirstExam%22%7C%22Life-First-Exam%22%7C%22Life+First+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LifeFirstExam%22+OR+TITLE%3A%22Life-First-Exam%22+OR+TITLE%3A%22Life+First+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=LifeFirstExam+in%3Aname&per_page=35>)
-
 <a name="last-exam"></a>
 ## Life Last Exam
 
@@ -61,6 +43,26 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=LifeLastExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22LifeLastExam%22%7C%22Life-Last-Exam%22%7C%22Life+Last+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LifeLastExam%22+OR+TITLE%3A%22Life-Last-Exam%22+OR+TITLE%3A%22Life+Last+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=LifeLastExam+in%3Aname&per_page=35>)
+
+<a name="world"></a>
+## LifeWorld
+
+**Same-name AI benchmark** · 2026-12-03
+
+Reason about evolving grids by predicting states, inferring rules or finding predecessors.
+
+[Primary source](<https://openreview.net/forum?id=BwOImGdN0q>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22LifeWorld%22+OR+%22Life+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=LifeWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=LifeWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## LifeAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22LifeAtlas%22+OR+%22Life+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=LifeAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=LifeAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Life-Dojo
@@ -110,3 +112,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=LifeRSI&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22LifeRSI%22%7C%22Life-RSI%22%7C%22Life+RSI%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LifeRSI%22+OR+TITLE%3A%22Life-RSI%22+OR+TITLE%3A%22Life+RSI%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=LifeRSI+in%3Aname&per_page=35>)
+
+<a name="exam"></a>
+### Life-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/life.md#exam>)
+
+<a name="first-exam"></a>
+### Life First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/life.md#first-exam>)

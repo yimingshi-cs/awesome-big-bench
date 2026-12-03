@@ -64,10 +64,12 @@ class FeaturedAndGame(unittest.TestCase):
         self.assertNotIn('Harness',sum(self.full['nameGroups']['endings'].values(),[]))
         row={n['suffix']:n for n in self.full['names'] if n['prefix']=='Harness'}
         self.assertEqual(set(row),{v for vs in self.full['nameGroups']['endings'].values() for v in vs})
-        for end,slug in {'Bench':'harness-bench','Eval':'harnesseval','Exam':'harness-exam','Arena':'harness-arena'}.items():
+        for end,slug in {'Bench':'harness-bench','Eval':'harnesseval','Arena':'harness-arena'}.items():
             self.assertEqual(row[end]['status'],'used')
             self.assertEqual(self.full['mapCatalog']['Harness|'+end],slug)
             self.assertTrue(self.c[slug]['assessment'] and self.c[slug]['protocol_url'])
+        self.assertNotIn('Exam',row)
+        self.assertTrue(self.c['harness-exam']['protocol_url'])
         for end in ['Gym','²','RSI']:
             self.assertEqual(row[end]['status'],'no_match')
             self.assertTrue(row[end]['source_url'])

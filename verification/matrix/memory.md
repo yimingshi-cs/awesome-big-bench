@@ -33,26 +33,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Memoryval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Memoryval%22%7C%22Memory-val%22%7C%22Memory+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Memoryval%22+OR+TITLE%3A%22Memory-val%22+OR+TITLE%3A%22Memory+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Memoryval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Memory-Exam
-
-**No exact match found** · 2026-11-22
-
-A human memory-assessment site uses the name; the AI benchmark M³Exam uses a different title.
-
-[Related source (not a match)](<https://memoryexam.com/>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22MemoryExam%22%7C%22Memory-Exam%22%7C%22Memory+Exam%22%7C%22Memory%27s+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MemoryExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=MemoryExam&limit=50>) · [GitHub repositories](<https://api.github.com/search/repositories?q=memory-exam+in%3Aname&per_page=60>)
-
-<a name="first-exam"></a>
-## Memory’s First Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22MemoryFirstExam%22%7C%22Memory-First-Exam%22%7C%22Memory+First+Exam%22%7C%22Memory%27s+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MemoryFirstExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=MemoryFirstExam&limit=50>)
-
 <a name="last-exam"></a>
 ## Memory’s Last Exam
 
@@ -61,6 +41,26 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22MemoryLastExam%22%7C%22Memory-Last-Exam%22%7C%22Memory+Last+Exam%22%7C%22Memory%27s+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MemoryLastExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=MemoryLastExam&limit=50>)
+
+<a name="world"></a>
+## MemoryWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22MemoryWorld%22+OR+%22Memory+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MemoryWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=MemoryWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## MemoryAtlas
+
+**No exact match found** · 2026-12-03
+
+Memory Atlas lists results of other memory benchmarks.
+
+[Related source (not a match)](<https://www.memoryatlas.dev/benchmarks>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22MemoryAtlas%22+OR+%22Memory+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MemoryAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=MemoryAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## MemoryDojo
@@ -114,3 +114,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22MemoryRSI%22%7C%22Memory-RSI%22%7C%22Memory+RSI%22%7C%22Memory%27s+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=MemoryRSI&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=MemoryRSI&limit=50>)
+
+<a name="exam"></a>
+### Memory-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/memory.md#exam>)
+
+<a name="first-exam"></a>
+### Memory’s First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/memory.md#first-exam>)

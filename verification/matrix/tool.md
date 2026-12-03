@@ -33,26 +33,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Toolval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Toolval%22%7C%22Tool-val%22%7C%22Tool+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Toolval%22+OR+TITLE%3A%22Tool-val%22+OR+TITLE%3A%22Tool+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Toolval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Tool-Exam
-
-**No exact match found** · 2026-11-22
-
-The Tool_Exam repository does not establish an AI tool-use benchmark.
-
-[Related source (not a match)](<https://github.com/NhatLam71388/Tool_Exam>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22ToolExam%22+OR+%22Tool-Exam%22+OR+%22Tool+Exam%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ToolExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22ToolExam%22%7C%22Tool-Exam%22%7C%22Tool+Exam%22%7C%22Tool%27s+Exam%22%7C%22Tools%27+Exam%22%7C%22Tools+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22ToolExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Tool-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Tool+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Tool%27s+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Tools%27+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Tools+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Tool+Exam&rows=12&select=title%2CDOI>)
-
-<a name="first-exam"></a>
-## Tool First Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22Tool+First+Exam%22+OR+%22Tool%27s+First+Exam%22+OR+%22Tools%27+First+Exam%22+OR+%22ToolFirstExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ToolFirstExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22ToolFirstExam%22%7C%22Tool-First-Exam%22%7C%22Tool+First+Exam%22%7C%22Tool%27s+First+Exam%22%7C%22Tools%27+First+Exam%22%7C%22Tools+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22ToolFirstExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Tool-First-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Tool+First+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Tool%27s+First+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Tools%27+First+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Tools+First+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Tool+First+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=ToolFirstExam+OR+Tool-First-Exam+OR+tools-First-Exam+in%3Aname+is%3Apublic&per_page=100>)
-
 <a name="last-exam"></a>
 ## Tool Last Exam
 
@@ -61,6 +41,26 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22Tool+Last+Exam%22+OR+%22Tool%27s+Last+Exam%22+OR+%22Tools%27+Last+Exam%22+OR+%22ToolLastExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ToolLastExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22ToolLastExam%22%7C%22Tool-Last-Exam%22%7C%22Tool+Last+Exam%22%7C%22Tool%27s+Last+Exam%22%7C%22Tools%27+Last+Exam%22%7C%22Tools+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22ToolLastExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Tool-Last-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Tool+Last+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Tool%27s+Last+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Tools%27+Last+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Tools+Last+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Tool+Last+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=ToolLastExam+OR+Tool-Last-Exam+OR+tools-Last-Exam+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="world"></a>
+## ToolWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22ToolWorld%22+OR+%22Tool+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ToolWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=ToolWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## ToolAtlas
+
+**No exact match found** · 2026-12-03
+
+ToolAtlas is a method for tool-side memory.
+
+[Related source (not a match)](<https://arxiv.org/abs/2607.11126>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22ToolAtlas%22+OR+%22Tool+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ToolAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=ToolAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Tool-Dojo
@@ -110,3 +110,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22ToolRSI%22+OR+%22Tool-RSI%22+OR+%22Tool+RSI%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ToolRSI&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22ToolRSI%22%7C%22Tool-RSI%22%7C%22Tool+RSI%22%7C%22Tool%27s+RSI%22%7C%22Tools%27+RSI%22%7C%22Tools+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22ToolRSI%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Tool-RSI%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Tool+RSI%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Tool%27s+RSI%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Tools%27+RSI%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Tools+RSI%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Tool+RSI&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=ToolRSI+OR+Tool-RSI+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="exam"></a>
+### Tool-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/tool.md#exam>)
+
+<a name="first-exam"></a>
+### Tool First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/tool.md#first-exam>)

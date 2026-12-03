@@ -35,28 +35,6 @@ The project supplies test tools for user-defined workflows, not a fixed benchmar
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Agentval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Agentval%22%7C%22Agent-val%22%7C%22Agent+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Agentval%22+OR+TITLE%3A%22Agent-val%22+OR+TITLE%3A%22Agent+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Agentval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## AgentExam
-
-**Same-name AI benchmark** · 2026-11-22
-
-An implemented coding-agent evaluation protocol records runs and resolved task outcomes; not SCI-AGENT-EXAM.
-
-[Primary source](<https://github.com/anphuchoang5-sys/agent-exam>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22AgentExam%22+OR+%22Agent-Exam%22+OR+%22Agent+Exam%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AgentExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22AgentExam%22%7C%22Agent-Exam%22%7C%22Agent+Exam%22%7C%22Agent%27s+Exam%22%7C%22Agents%27+Exam%22%7C%22Agents+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22AgentExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Agent-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Agent+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Agent%27s+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Agents%27+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Agents+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Agent+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=AgentExam+OR+Agent-Exam+in%3Aname+is%3Apublic&per_page=100>)
-
-<a name="first-exam"></a>
-## Agents’ First Exam
-
-**No exact match found** · 2026-11-22
-
-The longer name Agents’ First Exam-IF appears in model reporting; no separate exact-title suite was established.
-
-[Related source (not a match)](<https://hunyuan.tencent.com/research/hy4>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22Agent+First+Exam%22+OR+%22Agent%27s+First+Exam%22+OR+%22Agents%27+First+Exam%22+OR+%22AgentFirstExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AgentFirstExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22AgentFirstExam%22%7C%22Agent-First-Exam%22%7C%22Agent+First+Exam%22%7C%22Agent%27s+First+Exam%22%7C%22Agents%27+First+Exam%22%7C%22Agents+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22AgentFirstExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Agent-First-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Agent+First+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Agent%27s+First+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Agents%27+First+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Agents+First+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Agent+First+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=AgentFirstExam+OR+Agent-First-Exam+OR+agents-First-Exam+in%3Aname+is%3Apublic&per_page=100>)
-
 <a name="last-exam"></a>
 ## Agents’ Last Exam
 
@@ -67,6 +45,28 @@ Berkeley RDI evaluates computer-use agents on multi-application tasks.
 [Primary source](<https://github.com/rdi-berkeley/agents-last-exam>)
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22Agent+Last+Exam%22+OR+%22Agent%27s+Last+Exam%22+OR+%22Agents%27+Last+Exam%22+OR+%22AgentLastExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AgentLastExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22AgentLastExam%22%7C%22Agent-Last-Exam%22%7C%22Agent+Last+Exam%22%7C%22Agent%27s+Last+Exam%22%7C%22Agents%27+Last+Exam%22%7C%22Agents+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22AgentLastExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Agent-Last-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Agent+Last+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Agent%27s+Last+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Agents%27+Last+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Agents+Last+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Agent+Last+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=AgentLastExam+OR+Agent-Last-Exam+OR+agents-Last-Exam+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="world"></a>
+## AgentWorld
+
+**Same-name AI benchmark** · 2026-12-03
+
+Agents with different abilities coordinate to finish long-horizon game tasks.
+
+[Primary source](<https://arxiv.org/abs/2609.31590>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22AgentWorld%22+OR+%22Agent+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AgentWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=AgentWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## AgentAtlas
+
+**No exact match found** · 2026-12-03
+
+The authors describe an audit protocol and explicitly say the synthetic study is not a public benchmark release.
+
+[Related source (not a match)](<https://arxiv.org/abs/2605.20530v2>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22AgentAtlas%22+OR+%22Agent+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AgentAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=AgentAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## AgentDojo
@@ -122,3 +122,13 @@ An agent-rsi repository builds a self-improving coding agent rather than a bench
 [Related source (not a match)](<https://github.com/HUHAN-HIT/agent-rsi>)
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22AgentRSI%22+OR+%22Agent-RSI%22+OR+%22Agent+RSI%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AgentRSI&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22AgentRSI%22%7C%22Agent-RSI%22%7C%22Agent+RSI%22%7C%22Agent%27s+RSI%22%7C%22Agents%27+RSI%22%7C%22Agents+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22AgentRSI%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Agent-RSI%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Agent+RSI%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Agent%27s+RSI%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Agents%27+RSI%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Agents+RSI%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Agent+RSI&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=AgentRSI+OR+Agent-RSI+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="exam"></a>
+### AgentExam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/agent.md#exam>)
+
+<a name="first-exam"></a>
+### Agents’ First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/agent.md#first-exam>)

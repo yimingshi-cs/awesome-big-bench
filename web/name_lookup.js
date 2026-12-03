@@ -30,6 +30,13 @@ function initNameLookup(locate){
       reveal(scroll);
       if(scroll)putURL(raw);return;
     }
+    const prior=legacyNames.find(x=>lookupKey(x.name)===key);
+    if(prior){
+      const record=link(T('Search record'),nameEvidence(prior));
+      out.append(prior.entry?link(prior.name,'#browse?entry='+encodeURIComponent(prior.entry)):el('b',prior.name),
+        el('span',T('Checked {date}',{date:prior.checked_on})+' · '+T(prior.entry?'Taken':'Looks open')),record);
+      return;
+    }
     out.textContent=T('Loading directory…');
     try{
       const records=await fullCatalog();

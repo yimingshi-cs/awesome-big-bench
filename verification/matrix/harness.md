@@ -33,26 +33,6 @@ No AI evaluation with this exact name was found. A harness validation dataset is
 
 Queries: [Crossref title search · Harnessval](<https://api.crossref.org/works?query.title=Harnessval&rows=20&select=title%2CDOI>) · [GitHub repository names · Harness-val](<https://api.github.com/search/repositories?q=Harness-val+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · Harnessval](<https://api.github.com/search/repositories?q=Harnessval+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Harness-val](<https://huggingface.co/api/datasets?search=Harness-val&limit=50>) · [Hugging Face datasets · Harnessval](<https://huggingface.co/api/datasets?search=Harnessval&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
 
-<a name="exam"></a>
-## harness-exam
-
-**Same-name AI benchmark** · 2026-11-25
-
-A coding agent completes a short practical exam; submitted answers receive task-level pass/fail checks. Not a professional certification for people.
-
-[Primary source](<https://github.com/kunchenguid/harness-exam>)
-
-Queries: [Crossref title search · HarnessExam](<https://api.crossref.org/works?query.title=HarnessExam&rows=20&select=title%2CDOI>) · [GitHub repository names · Harness-Exam](<https://api.github.com/search/repositories?q=Harness-Exam+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · HarnessExam](<https://api.github.com/search/repositories?q=HarnessExam+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Harness-Exam](<https://huggingface.co/api/datasets?search=Harness-Exam&limit=50>) · [Hugging Face datasets · HarnessExam](<https://huggingface.co/api/datasets?search=HarnessExam&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
-
-<a name="first-exam"></a>
-## Harness First Exam
-
-**No exact match found** · 2026-11-25
-
-No same-name AI evaluation was found in the recorded searches.
-
-Queries: [Crossref title search · HarnessFirstExam](<https://api.crossref.org/works?query.title=HarnessFirstExam&rows=20&select=title%2CDOI>) · [GitHub repository names · Harness-First-Exam](<https://api.github.com/search/repositories?q=Harness-First-Exam+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · HarnessFirstExam](<https://api.github.com/search/repositories?q=HarnessFirstExam+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Harness-First-Exam](<https://huggingface.co/api/datasets?search=Harness-First-Exam&limit=50>) · [Hugging Face datasets · HarnessFirstExam](<https://huggingface.co/api/datasets?search=HarnessFirstExam&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
-
 <a name="last-exam"></a>
 ## Harness Last Exam
 
@@ -61,6 +41,24 @@ Queries: [Crossref title search · HarnessFirstExam](<https://api.crossref.org/w
 No same-name AI evaluation was found in the recorded searches.
 
 Queries: [Crossref title search · HarnessLastExam](<https://api.crossref.org/works?query.title=HarnessLastExam&rows=20&select=title%2CDOI>) · [GitHub repository names · Harness-Last-Exam](<https://api.github.com/search/repositories?q=Harness-Last-Exam+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · HarnessLastExam](<https://api.github.com/search/repositories?q=HarnessLastExam+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Harness-Last-Exam](<https://huggingface.co/api/datasets?search=Harness-Last-Exam&limit=50>) · [Hugging Face datasets · HarnessLastExam](<https://huggingface.co/api/datasets?search=HarnessLastExam&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
+
+<a name="world"></a>
+## HarnessWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22HarnessWorld%22+OR+%22Harness+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=HarnessWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=HarnessWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## HarnessAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22HarnessAtlas%22+OR+%22Harness+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=HarnessAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=HarnessAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Harness Dojo
@@ -116,3 +114,13 @@ Harness RSI is a research atlas on self-improving harnesses. No separately score
 [Related source (not a match)](<https://github.com/LucasXinYu/harness-rsi>)
 
 Queries: [Crossref title search · HarnessRSI](<https://api.crossref.org/works?query.title=HarnessRSI&rows=20&select=title%2CDOI>) · [GitHub repository names · Harness-RSI](<https://api.github.com/search/repositories?q=Harness-RSI+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · HarnessRSI](<https://api.github.com/search/repositories?q=HarnessRSI+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Harness-RSI](<https://huggingface.co/api/datasets?search=Harness-RSI&limit=50>) · [Hugging Face datasets · HarnessRSI](<https://huggingface.co/api/datasets?search=HarnessRSI&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
+
+<a name="exam"></a>
+### harness-exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/harness.md#exam>)
+
+<a name="first-exam"></a>
+### Harness First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/harness.md#first-exam>)

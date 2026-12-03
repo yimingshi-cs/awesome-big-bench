@@ -249,7 +249,6 @@
   "No sign-in or vote limit. One choice per edition; change or withdraw it before the deadline. Skip your own work.": "匿名，不限总票数。每个版本一票，截止前可改、可撤。只投熟悉的，不投自己参与的。",
   "Search all {n} editions →": "搜全部 {n} 个版本 →",
   "All {n} editions": "查看全部 {n} 个版本",
-  "Browse by ending:": "查已收录的后缀：",
   "All ballot editions": "本轮全部投票条目",
   "Archived: the publisher describes this as an internal evaluation.": "已退出公开目录：发布方将其定义为内部评测。",
   "Archived: this record spans multiple versions, not one scoring protocol.": "已退出公开目录：这条记录涵盖多个版本，不代表一套评分协议。",
@@ -264,5 +263,7 @@
   "In the directory": "目录已收录",
   "No name check on record.": "还没查过这个名字。",
   "Verify this candidate name: {name}": "请核查这个候选名字：{name}",
-  "Check public papers and project pages for this exact benchmark name. Record the sources and search date; propose a correction or addition only if supported.": "请在公开论文和项目官网核查是否有这个名字的 benchmark，记下来源和检索日期。有依据再提 PR 补充或纠错。"
+  "Check public papers and project pages for this exact benchmark name. Record the sources and search date; propose a correction or addition only if supported.": "请在公开论文和项目官网核查是否有这个名字的 benchmark，记下来源和检索日期。有依据再提 PR 补充或纠错。",
+  "Worlds & maps": "世界与图谱",
+  "All directory entries ending in {ending}": "查看目录中所有以 {ending} 结尾的评测"
 }

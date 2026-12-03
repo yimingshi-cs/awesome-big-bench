@@ -24,7 +24,7 @@
 
 <a name="从模型要做的事开始选"></a><a name="benchmark-directory"></a><a name="domain-coding"></a><a name="coding"></a><a name="domain-cua"></a><a name="cua"></a><a name="domain-reasoning"></a><a name="reasoning"></a><a name="domain-multimodal"></a><a name="multimodal"></a><a name="domain-embodied"></a><a name="embodied"></a><a name="domain-safety"></a><a name="safety"></a><a name="domain-long-context"></a><a name="long-context--memory"></a><a name="domain-ai-research"></a><a name="autoresearch"></a><a name="domain-rsi"></a><a name="rsi"></a><a name="domain-general"></a><a name="general"></a>
 
-[全部 762 个版本](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all) · [在 GitHub 查看分领域表格](guide/benchmarks.zh-CN.md)
+[全部 774 个版本](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all) · [在 GitHub 查看分领域表格](guide/benchmarks.zh-CN.md)
 
 <a name="补充评测或纠正一条记录"></a><a name="补充或纠正评测记录"></a><a name="contribute-with-your-agent"></a>
 

@@ -20,6 +20,13 @@ class DirectoryContract(unittest.TestCase):
     def test_name_map_is_complete(self):
         ends=sum(self.p['nameGroups']['endings'].values(),[]);self.assertIn('Arena',ends)
         prefixes=sum(self.p['nameGroups']['fields'].values(),[])
+        self.assertTrue({'World','Atlas','Last Exam'}<=set(ends))
+        self.assertFalse({'Exam','First Exam'} & set(ends))
+        self.assertEqual(self.p['nameGroups']['directoryEndings'],['World','Atlas'])
+        self.assertEqual(len(self.p['legacyNames']),62)
+        self.assertEqual(self.p['mapBallots']['Game|World'],['gameworld-browser'])
+        self.assertEqual(self.p['mapBallots']['Game|Atlas'],['gameatlas'])
+        self.assertEqual(len(self.p['mapBallots']['SWE|Atlas']),3)
         self.assertEqual({(r['prefix'],r['suffix']) for r in self.p['names']},{(a,b) for a in prefixes for b in ends})
     def test_editions_do_not_inherit_family_marking(self):
         self.assertIn('terminal-bench-4-1',self.cat)

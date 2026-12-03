@@ -1,5 +1,5 @@
 'use strict';
-const {catalog, releaseCards, readingNotes, names, featured, votingPicks, catalogSize, directoryArchive, roundArchive, seriesSizes, domains, repo, nameGroups, fieldLandmarks, mapEvidence, mapCatalog, mapBallots, marks, agentPrompt, ballotConfig, ui, parts} = JSON.parse(document.querySelector('#payload').textContent);
+const {legacyNames,catalog, releaseCards, readingNotes, names, featured, votingPicks, catalogSize, directoryArchive, roundArchive, seriesSizes, domains, repo, nameGroups, fieldLandmarks, mapEvidence, mapCatalog, mapBallots, marks, agentPrompt, ballotConfig, ui, parts} = JSON.parse(document.querySelector('#payload').textContent);
 let months=[];
 const $ = selector => document.querySelector(selector);
 function el(tag, text, cls) {

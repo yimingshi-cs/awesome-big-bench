@@ -31,24 +31,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Automationval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Automationval%22%7C%22Automation-val%22%7C%22Automation+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Automationval%22+OR+TITLE%3A%22Automation-val%22+OR+TITLE%3A%22Automation+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Automationval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Automation-Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=AutomationExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22AutomationExam%22%7C%22Automation-Exam%22%7C%22Automation+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22AutomationExam%22+OR+TITLE%3A%22Automation-Exam%22+OR+TITLE%3A%22Automation+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=AutomationExam+in%3Aname&per_page=35>)
-
-<a name="first-exam"></a>
-## Automation First Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=AutomationFirstExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22AutomationFirstExam%22%7C%22Automation-First-Exam%22%7C%22Automation+First+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22AutomationFirstExam%22+OR+TITLE%3A%22Automation-First-Exam%22+OR+TITLE%3A%22Automation+First+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=AutomationFirstExam+in%3Aname&per_page=35>)
-
 <a name="last-exam"></a>
 ## Automation Last Exam
 
@@ -57,6 +39,24 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=AutomationLastExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22AutomationLastExam%22%7C%22Automation-Last-Exam%22%7C%22Automation+Last+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22AutomationLastExam%22+OR+TITLE%3A%22Automation-Last-Exam%22+OR+TITLE%3A%22Automation+Last+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=AutomationLastExam+in%3Aname&per_page=35>)
+
+<a name="world"></a>
+## AutomationWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22AutomationWorld%22+OR+%22Automation+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AutomationWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=AutomationWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## AutomationAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22AutomationAtlas%22+OR+%22Automation+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AutomationAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=AutomationAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Automation-Dojo
@@ -106,3 +106,13 @@ The matching repository exposes a title but no benchmark protocol.
 [Related source (not a match)](<https://github.com/AbnerDavis/automationRSI>)
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=AutomationRSI&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22AutomationRSI%22%7C%22Automation-RSI%22%7C%22Automation+RSI%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22AutomationRSI%22+OR+TITLE%3A%22Automation-RSI%22+OR+TITLE%3A%22Automation+RSI%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=AutomationRSI+in%3Aname&per_page=35>)
+
+<a name="exam"></a>
+### Automation-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/automation.md#exam>)
+
+<a name="first-exam"></a>
+### Automation First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/automation.md#first-exam>)
