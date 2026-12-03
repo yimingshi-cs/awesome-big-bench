@@ -14,10 +14,12 @@
 
 ## 分领域对照表
 
-这里整理了 134 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](https://yiming-shi.com/awesome-big-bench/zh/#directory)默认展示 67 条精选；[全部 637 条记录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
+这里整理了 188 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](https://yiming-shi.com/awesome-big-bench/zh/#directory)默认展示 71 条精选；[全部 691 条记录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
+
+[GLM、Kimi、DeepSeek、Qwen 各自报告了哪些 benchmark？](../verification/model-cards/README.zh-CN.md)
 
 <a name="domain-coding"></a><a name="coding"></a>
-### 编程 · 20
+### 编程 · 24
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -37,15 +39,19 @@
 | [SWE-bench Verified](<https://openai.com/index/introducing-swe-bench-verified/>) | 经人工验证的 issue 及对应的仓库快照 | 仓库补丁 | [对 500 个经验证的 issue，沿用原评测基于测试的解决标准](<https://openai.com/index/introducing-swe-bench-verified/>) |
 | [Spider 2.0-Lite](<https://github.com/xlang-ai/Spider2/tree/main/spider2-lite>) | 问题、数据库元数据和参考文档 | 符合目标数据库方言的 SQL | [用 Lite 评测器运行查询，并将结果与参考结果比较。](<https://github.com/xlang-ai/Spider2/tree/main/spider2-lite/evaluation_suite>) |
 | [Code Arena · WebDev](<https://arena.ai/leaderboard/code/webdev>) | 同时发给两个模型的网页开发要求 | 可并排试用的两个网页应用 | [用 Bradley–Terry 模型汇总两两投票，没有固定及格线](<https://arena.ai/blog/webdev-arena>) |
+| [Multi-SWE-bench](<https://arxiv.org/abs/2504.02605v1>) | 需求说明与任务环境 | 程序或更新后的工作区 | [运行仓库配套测试检查补丁，并统计解决的问题。](<https://arxiv.org/pdf/2504.02605v1>) |
 | [Terminal-Bench](<https://www.tbench.ai/news/announcement>) | 终端任务说明及准备好的容器 | Shell 操作及产生的文件或系统状态 | [按各任务的测试判定完成情况](<https://www.tbench.ai/news/announcement>) |
+| [OJBench](<https://arxiv.org/abs/2506.16395v1>) | 需求说明与任务环境 | 程序或更新后的工作区 | [在判题测试上运行程序，注明编程语言和采样预算。](<https://arxiv.org/pdf/2506.16395v1>) |
+| [NL2Repo-Bench](<https://arxiv.org/abs/2512.12730v1>) | 需求说明与任务环境 | 程序或更新后的工作区 | [运行仓库测试，区分测试通过比例与整库全部通过。](<https://arxiv.org/pdf/2512.12730v1>) |
 | [DeepSWE](<https://deepswe.datacurve.ai/>) | 固定版本的仓库及工程要求 | 已提交的代码修改 | [按任务对应的行为测试计算通过率；v1.1 在干净环境中评定提交的补丁。](<https://deepswe.datacurve.ai/blog/deepswe-v1-1>) |
+| [SWE-Marathon](<https://arxiv.org/abs/2606.07682v1>) | 需求说明与任务环境 | 程序或更新后的工作区 | [用各任务的多层验证器评估最终交付是否满足要求。](<https://arxiv.org/pdf/2606.07682v1>) |
 | [GameCraft-Bench](<https://tongxuluo.github.io/gamecraft-bench-website/>) | 游戏规格、Godot 工作区和共享素材 | 完整游戏项目及可回放的输入记录 | [裁判根据回放，从游戏机制、内容深度、视觉反馈和呈现效果等方面评分](<https://arxiv.org/html/2606.17861v1>) |
 | [CWE-bench v2](<https://cwe-bench.com/>) | 代码仓库和防御性审计任务 | 修复已识别缺陷的代码修改 | [通过程序执行安全检查和回归测试](<https://cwe-bench.com/v2>) |
 
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=Coding&scope=all)
 
 <a name="domain-cua"></a><a name="cua"></a>
-### 电脑操作与工具（CUA） · 17
+### 电脑操作与工具（CUA） · 29
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -62,15 +68,27 @@
 | [AndroidWorld](<https://google-research.github.io/android_world/>) | 用户指令及配置好的 Android 设备 | 完成任务的界面操作 | [按任务检查最终设备状态](<https://github.com/google-research/android_world>) |
 | [τ-bench](<https://github.com/sierra-research/tau-bench>) | 模拟客户、业务规则、工具及数据库 | 工具操作及发给客户的消息 | [检查数据库最终状态和回复中必需的内容](<https://github.com/sierra-research/tau-bench/blob/main/tau_bench/envs/base.py>) |
 | [AppWorld](<https://arxiv.org/abs/2407.18901v1>) | 用户请求、API 文档和代码执行反馈 | 改变应用状态或返回所需信息的 Python 交互 | [单题需通过全部状态检查；场景完成率要求该场景的所有任务变体均通过。](<https://arxiv.org/html/2407.18901>) |
+| [BFCL V3](<https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html>) | 请求与工具描述 | 函数调用及任务结果 | [按该版榜单各类别的函数调用与执行检查计分。](<https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html>) |
 | [BrowseComp](<https://openai.com/index/browsecomp/>) | 一个问题及联网权限 | 简洁的事实性答案 | [使用项目公布的评分器，对照参考答案判断正误](<https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf>) |
+| [BrowseComp-ZH](<https://arxiv.org/abs/2504.19314v1>) | 查询与检索结果 | 事实答案或所需的信息集合 | [对照参考答案判分，注明浏览设置。](<https://arxiv.org/pdf/2504.19314v1>) |
+| [Seal-0](<https://arxiv.org/abs/2506.01062v1>) | 事实问题与检索证据 | 简短事实答案 | [按 Seal-0 的参考答案评分，不混入 Seal-Hard 或 LongSeal。](<https://arxiv.org/pdf/2506.01062v1>) |
+| [BFCL V4](<https://gorilla.cs.berkeley.edu/blogs/16_bfcl_v4_memory.html>) | 请求与工具描述 | 函数调用及任务结果 | [按该版榜单各类别的函数调用与执行检查计分。](<https://gorilla.cs.berkeley.edu/blogs/16_bfcl_v4_memory.html>) |
+| [WideSearch](<https://arxiv.org/abs/2508.07999v1>) | 查询与检索结果 | 整理成表格的检索结果 | [逐项核对参考集合，区分条目级得分和整题成功率。](<https://arxiv.org/pdf/2508.07999v1>) |
+| [MCP-Universe](<https://arxiv.org/abs/2508.14704v1>) | 用户目标、工具接口和环境反馈 | 动作与任务最终状态 | [用执行式评估器检查任务结果，区分静态与在线配置。](<https://arxiv.org/pdf/2508.14704v1>) |
+| [FinSearchComp](<https://arxiv.org/abs/2509.13160v1>) | 查询与检索结果 | 金融检索问题的答案 | [按对应任务的参考答案与时间窗口评分，区分 T2 和 T3 子集。](<https://arxiv.org/pdf/2509.13160v1>) |
+| [MCPMark](<https://arxiv.org/abs/2509.24002v1>) | 用户目标、工具接口和环境反馈 | 动作与任务最终状态 | [用任务验证器检查最终状态或返回的数据。](<https://arxiv.org/pdf/2509.24002v1>) |
+| [VitaBench](<https://arxiv.org/abs/2509.26490v1>) | 用户目标、工具接口和环境反馈 | 动作与任务最终状态 | [根据评分细则评估交互过程，区分单场景和跨场景任务。](<https://arxiv.org/pdf/2509.26490v1>) |
 | [Toolathlon](<https://github.com/hkust-nlp/Toolathlon>) | 任务及初始化的软件工作区 | 工具操作及在工作区完成的任务 | [用各任务的专用脚本验证结果](<https://github.com/hkust-nlp/Toolathlon>) |
+| [DeepPlanning](<https://arxiv.org/abs/2601.18137v1>) | 用户目标、工具接口和环境反馈 | 满足约束的计划 | [按题目给定的约束和优化目标验证计划。](<https://arxiv.org/pdf/2601.18137v1>) |
+| [SkillsBench](<https://arxiv.org/abs/2602.12670v1>) | 用户目标、工具接口和环境反馈 | 动作与任务最终状态 | [用任务验证器按技能设置分别统计通过率。](<https://arxiv.org/pdf/2602.12670v1>) |
+| [Claw-Eval](<https://arxiv.org/abs/2604.06132v1>) | 任务要求与所选环境的观测 | 智能体动作及任务结果 | [按基于轨迹的细则评分；pass@k 与 pass^k 的含义不同。](<https://arxiv.org/pdf/2604.06132v1>) |
 | [AutomationBench](<https://zapier.com/benchmarks>) | 业务请求及应用初始状态 | 工具操作及多个应用的最终状态 | [用断言检查实际结果和规则遵守情况](<https://arxiv.org/abs/2604.18934>) |
 | [Harness-Bench](<https://github.com/Qihoo360/harness-bench>) | 任务指令与工作区材料；扩展任务集中部分任务包含图像 | 交付成果和对任务工作区的修改 | [由各任务的检查器为交付成果评分。报告成绩时注明模型、运行框架、任务集和预算。](<https://arxiv.org/abs/2605.27922>) |
 
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=CUA&scope=all)
 
 <a name="domain-reasoning"></a><a name="reasoning"></a>
-### 推理 · 14
+### 推理 · 24
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -80,19 +98,29 @@
 | [ScienceWorld](<https://arxiv.org/abs/2203.07540v1>) | 科学任务和模拟器给出的文本观测 | 一系列文本操作指令 | [环境按任务进度计分，中间目标可获得部分分数；报告结果时注明所用题集。](<https://github.com/allenai/ScienceWorld>) |
 | [BIG-bench Hard](<https://github.com/suzgunmirac/BIG-Bench-Hard>) | 任务提示，带选项或要求简答 | 最终选项或任务要求的答案 | [将 23 项任务的回答与参考答案比较，计算正确率](<https://arxiv.org/abs/2210.09261v1>) |
 | [MATH-500](<https://arxiv.org/abs/2305.20050v1>) | 以文本或 LaTeX 表示的竞赛数学题 | 最终数学答案 | [将最终答案与参考答案比较；报告准确率，并注明判分器和采样方式。](<https://github.com/openai/prm800k>) |
+| [CMATH](<https://arxiv.org/abs/2306.16636v1>) | 数学题目 | 最终数学答案 | [按最终答案计算准确率，可按年级分别报告。](<https://arxiv.org/pdf/2306.16636v1>) |
 | [GPQA](<https://github.com/idavidrein/gpqa>) | 专家编写的科学题及四个选项 | 一个选项 | [对照专家提供的答案计算正确率](<https://arxiv.org/pdf/2311.12022v1>) |
 | [OlympiadBench](<https://arxiv.org/abs/2402.14008>) | 奥赛题，部分带图 | 数学或物理答案；部分题要求证明 | [自动评分的正确率仅涵盖非证明题的最终答案](<https://arxiv.org/abs/2402.14008v1>) |
 | [GameBench](<https://github.com/Joshuaclymer/GameBench>) | 游戏规则和当前局面；多数用文本，Hive 可使用图像 | 当前回合的一步行动 | [依据两两对战的结果，用 Bradley–Terry 模型估计相对实力。](<https://arxiv.org/abs/2406.06613>) |
+| [FRAMES](<https://arxiv.org/abs/2409.12941v1>) | 问题及给定的上下文 | 与任务对应的答案 | [核对最终事实答案，单独注明检索配置。](<https://arxiv.org/pdf/2409.12941v1>) |
 | [FrontierMath](<https://epoch.ai/frontiermath>) | 原创高等数学题 | 数值答案或指定的数学对象 | [用验证脚本检查答案或其性质](<https://epoch.ai/frontiermath/tiers-1-4/the-benchmark>) |
 | [AIME 2024](<https://huggingface.co/datasets/HuggingFaceH4/aime_2024>) | 文本形式的竞赛数学题 | 0 至 999 之间的整数 | [按最终整数答案计算准确率。注明采样次数，区分 pass@1 和多数投票。](<https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/aime>) |
+| [SuperGPQA](<https://arxiv.org/abs/2502.14739v1>) | 问题及备选答案 | 选定的答案 | [按指定汇总方式计算答题准确率；与 GPQA Diamond 不是同一题集。](<https://arxiv.org/pdf/2502.14739v1>) |
+| [BBEH](<https://arxiv.org/abs/2502.19187v1>) | 问题及给定的上下文 | 与任务对应的答案 | [按子任务检查答案，并注明跨任务汇总方式。](<https://arxiv.org/pdf/2502.19187v1>) |
 | [ARC-AGI-2](<https://arcprize.org/blog/announcing-arc-agi-2-and-arc-prize-2025>) | 几组输入与输出网格，以及一个测试输入 | 预测的输出网格 | [尺寸与每个单元格都要与目标网格一致](<https://arxiv.org/pdf/2505.11831v1>) |
+| [HMMT Feb 2025](<https://huggingface.co/datasets/MathArena/hmmt_feb_2025>) | 数学题目 | 最终数学答案 | [对照标准答案判分，注明采样和汇总方式。](<https://huggingface.co/datasets/MathArena/hmmt_feb_2025>) |
+| [PolyMath](<https://arxiv.org/abs/2504.18428v1>) | 数学题目 | 最终数学答案 | [核对最终答案，按语言与难度报告准确率。](<https://arxiv.org/pdf/2504.18428v1>) |
 | [AIME 2025](<https://huggingface.co/datasets/MathArena/aime_2025>) | 文本形式的竞赛数学题 | 0 至 999 之间的整数 | [按最终整数答案计算准确率。注明采样次数，区分 pass@1 和多数投票。](<https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/aime>) |
+| [IMO-AnswerBench](<https://arxiv.org/abs/2511.01846v1>) | 数学题目 | 最终数学答案 | [将最终答案与参考答案比较，不与证明评测混算。](<https://arxiv.org/pdf/2511.01846v1>) |
+| [HMMT Nov 2025](<https://huggingface.co/datasets/MathArena/hmmt_nov_2025>) | 数学题目 | 最终数学答案 | [对照标准答案判分，注明采样和汇总方式。](<https://huggingface.co/datasets/MathArena/hmmt_nov_2025>) |
+| [AIME 2026](<https://huggingface.co/datasets/MathArena/aime_2026>) | 数学题目 | 最终数学答案 | [对照标准答案判分，注明采样和汇总方式。](<https://huggingface.co/datasets/MathArena/aime_2026>) |
+| [HMMT Feb 2026](<https://huggingface.co/datasets/MathArena/hmmt_feb_2026>) | 数学题目 | 最终数学答案 | [对照标准答案判分，注明采样和汇总方式。](<https://huggingface.co/datasets/MathArena/hmmt_feb_2026>) |
 | [ARC-AGI-3](<https://arcprize.org/arc-agi/3>) | 来自陌生交互环境的观测 | 达到关卡目标的动作 | [以人类动作数为基准，计算相对人类动作效率（RHAE）](<https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf>) |
 
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=Reasoning&scope=all)
 
 <a name="domain-multimodal"></a><a name="multimodal"></a>
-### 多模态 · 16
+### 多模态 · 29
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -108,15 +136,28 @@
 | [HallusionBench](<https://arxiv.org/abs/2310.14566v1>) | 视觉问题及对应的图像条件 | 是或否的判断 | [对照参考标签判分，并检查同组问题与同组图像之间的回答一致性。](<https://github.com/tianyi-lab/HallusionBench>) |
 | [MMMU](<https://mmmu-benchmark.github.io/>) | 大学水平的学科题及相关视觉材料 | 所选选项或开放式回答 | [选择题计算正确率；开放题用规则进行答案匹配](<https://arxiv.org/pdf/2311.16502v1>) |
 | [MVBench](<https://github.com/OpenGVLab/Ask-Anything/tree/main/video_chat2>) | 视频片段及一道关于时序的选择题 | 所选答案 | [统计各项时序任务的回答正确率](<https://arxiv.org/abs/2311.17005v1>) |
+| [LingoQA](<https://arxiv.org/abs/2312.14115v1>) | 问题与视频内容 | 依据视频内容给出的答案 | [用 Lingo-Judge 对照参考答案评估模型生成的回答。](<https://arxiv.org/pdf/2312.14115v1>) |
 | [OCRBench](<https://github.com/Yuliang-Liu/MultimodalOCR>) | 图像和问题或识别指令 | 文字答案或转录 | [由官方评测器判断各类任务的回答是否命中参考答案，汇总得分。](<https://arxiv.org/abs/2305.07895>) |
+| [MATH-Vision](<https://arxiv.org/abs/2402.14804v1>) | 问题与图像信息 | 视觉任务的答案 | [对照参考答案评估最终数学答案。](<https://arxiv.org/pdf/2402.14804v1>) |
 | [MMStar](<https://arxiv.org/abs/2403.20330v1>) | 图像、问题和备选答案 | 一个备选答案 | [按整体和视觉能力类别计算准确率；纯文本对照是独立诊断。](<https://github.com/MMStar-Benchmark/MMStar>) |
 | [Video-MME](<https://video-mme.github.io/>) | 视频及选择题，可附音频或字幕 | 一个选项 | [按视频时长分别报告回答正确率](<https://arxiv.org/pdf/2405.21075v1>) |
+| [MLVU](<https://arxiv.org/abs/2406.04264v1>) | 问题与视频内容 | 依据视频内容给出的答案 | [按任务报告分数；M-Avg 汇总选择题，不代表生成题。](<https://arxiv.org/pdf/2406.04264v1>) |
+| [CV-Bench](<https://arxiv.org/abs/2406.16860v1>) | 问题与图像信息 | 视觉任务的答案 | [按视觉任务计算选择题准确率。](<https://arxiv.org/pdf/2406.16860v1>) |
+| [We-Math](<https://arxiv.org/abs/2407.01284v1>) | 问题与图像信息 | 视觉任务的答案 | [根据论文中的诊断类别对比整题和子题的回答。](<https://arxiv.org/pdf/2407.01284v1>) |
+| [LongVideoBench](<https://arxiv.org/abs/2407.15754v1>) | 问题与视频内容 | 依据视频内容给出的答案 | [按选择题准确率评分，注明抽帧和字幕设置。](<https://arxiv.org/pdf/2407.15754v1>) |
+| [DynaMath](<https://arxiv.org/abs/2411.00836v1>) | 问题与图像信息 | 视觉任务的答案 | [比较多个变体的准确率，评估鲁棒性而非单张渲染效果。](<https://arxiv.org/pdf/2411.00836v1>) |
+| [CC-OCR](<https://arxiv.org/abs/2412.02210v1>) | 问题与图像信息 | 视觉任务的答案 | [按赛道标注评分，文本识别和结构化提取使用不同检查方式。](<https://arxiv.org/pdf/2412.02210v1>) |
+| [MMVU](<https://arxiv.org/abs/2501.12380v1>) | 问题与视频内容 | 依据视频内容给出的答案 | [依照指定题型和专家标注核对答案。](<https://arxiv.org/pdf/2501.12380v1>) |
+| [SimpleVQA](<https://arxiv.org/abs/2502.13059v1>) | 问题与图像信息 | 视觉任务的答案 | [按论文的事实性评估协议核对参考答案。](<https://arxiv.org/pdf/2502.13059v1>) |
+| [BabyVision](<https://arxiv.org/abs/2601.06521v1>) | 问题与图像信息 | 视觉任务的答案 | [按题目答案计算准确率；使用工具属于另一种设置。](<https://arxiv.org/pdf/2601.06521v1>) |
+| [WorldVQA](<https://arxiv.org/abs/2602.02537v1>) | 问题与图像信息 | 视觉任务的答案 | [在指定作答模式下将实体名称与参考答案比较。](<https://arxiv.org/pdf/2602.02537v1>) |
 | [LifeEval](<https://arxiv.org/abs/2603.00490>) | 第一人称视频片段和问题 | 对视频问题的回答 | [按能力分类，将回答与标注选项对照评分](<https://arxiv.org/html/2603.00490v1>) |
+| [PerceptionBench](<https://arxiv.org/abs/2607.24957v1>) | 问题与图像信息 | 视觉任务的答案 | [按参考答案判分，并按感知能力类别汇总。](<https://arxiv.org/pdf/2607.24957v1>) |
 
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=Multimodal&scope=all)
 
 <a name="domain-embodied"></a><a name="embodied"></a>
-### 具身智能 · 12
+### 具身智能 · 13
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -130,6 +171,7 @@
 | [FurnitureBench](<https://clvrai.github.io/furniture-bench/>) | 摄像头画面及组装任务中的机器人状态 | 机械臂移动和夹爪动作 | [统计组装成功率；未完成时记录已完成的阶段数](<https://arxiv.org/pdf/2305.12821v1>) |
 | [LIBERO](<https://libero-project.github.io/main.html>) | 各项任务的语言指令和机器人观测 | 一轮操作中的机器人动作 | [统计学习序列中各项模拟任务的成功率](<https://arxiv.org/html/2306.03310v1>) |
 | [RoboCasa](<https://robocasa.ai/>) | 厨房任务指令及机器人摄像头观测 | 机械臂、夹爪及可选的移动底盘动作 | [由环境按任务检查，统计多次试验的成功率](<https://arxiv.org/pdf/2406.02523v1>) |
+| [EmbSpatial-Bench](<https://arxiv.org/abs/2406.05756v1>) | 问题与图像信息 | 视觉任务的答案 | [将选出的空间关系与根据场景生成的答案对照。](<https://arxiv.org/pdf/2406.05756v1>) |
 | [VLABench](<https://vlabench.github.io/>) | 指令及模拟场景中的视觉观测 | 机器人动作或可执行的技能序列 | [交互评测报告成功率；另用进度分为已完成的阶段给分](<https://arxiv.org/pdf/2412.18194v1>) |
 | [EmbodiedBench](<https://embodiedbench.github.io/>) | 具身任务指令和模拟器中的视觉观测 | 依环境而定：高层计划或底层动作 | [模拟器中的任务成功率](<https://arxiv.org/pdf/2502.09560v1>) |
 
@@ -160,7 +202,7 @@
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=Safety&scope=all)
 
 <a name="domain-long-context"></a><a name="long-context--memory"></a>
-### 长上下文与记忆 · 11
+### 长上下文与记忆 · 13
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -171,15 +213,17 @@
 | [LoCoMo](<https://github.com/snap-research/LoCoMo>) | 跨多轮会话的对话记录，以及问题或事件摘要请求 | 简短回答或相关事件的叙述 | [问答采用归一化答案 F1；事件摘要采用 ROUGE 和事实层面的精确率、召回率](<https://arxiv.org/pdf/2402.17753v1>) |
 | [RULER](<https://github.com/NVIDIA/RULER>) | 合成的长上下文及任务查询 | 检索值、聚合结果或简答 | [按任务计算参考字符串覆盖率，或是否匹配任一参考答案](<https://github.com/NVIDIA/RULER/blob/main/scripts/eval/synthetic/constants.py>) |
 | [BABILong](<https://github.com/booydar/babilong>) | 包含任务相关事实的长文及问题 | 由这些事实推得的简答 | [对照参考答案，按推理任务和上下文长度报告正确率](<https://arxiv.org/pdf/2406.10149v1>) |
+| [MMLongBench-Doc](<https://arxiv.org/abs/2407.01523v1>) | 问题与文档页面 | 视觉任务的答案 | [对照标注答案评估，包含文档证据不足的题。](<https://arxiv.org/pdf/2407.01523v1>) |
 | [HELMET](<https://github.com/princeton-nlp/HELMET>) | 长上下文和任务查询 | 答案、排好序的段落编号、摘要或任务标签 | [按上下文长度统计各任务指标，例如段落排序用 nDCG@10，摘要用模型评分](<https://arxiv.org/pdf/2410.02694v1>) |
 | [LongMemEval](<https://github.com/xiaowu0162/LongMemEval>) | 带时间戳的多次会话及之后提出的问题 | 根据记忆给出的答案，或明确弃答 | [由模型对照参考答案判断正误](<https://github.com/xiaowu0162/LongMemEval/blob/main/src/evaluation/evaluate_qa.py>) |
 | [LongBench v2](<https://longbench2.github.io/>) | 长上下文、问题及四个选项 | 选定的一个选项 | [按标准答案计算正确率，并按难度和上下文长度拆分](<https://arxiv.org/pdf/2412.15204v1>) |
 | [Graphwalks](<https://huggingface.co/datasets/openai/graphwalks>) | 有向图、给定节点及查询 | 指定深度上的节点集合或父节点集合 | [将预测的节点集合与参考集合比较，同时注明数据划分和上下文长度](<https://openai.com/index/gpt-4-1/>) |
+| [AA-LCR](<https://artificialanalysis.ai/articles/announcing-aa-lcr>) | 问题和长文档集合 | 依据文档给出的答案 | [对照每道题经过验证的参考答案评估。](<https://artificialanalysis.ai/articles/announcing-aa-lcr>) |
 
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=Long-context%20%26%20Memory&scope=all)
 
 <a name="domain-ai-research"></a><a name="autoresearch"></a>
-### 自动化科研 · 11
+### 自动化科研 · 12
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -193,6 +237,7 @@
 | [MLE-bench](<https://github.com/openai/mle-bench>) | 竞赛说明、数据集和提交格式要求 | 含测试集预测的提交文件 | [按竞赛指标计分，并与人类榜单的奖牌门槛比较](<https://github.com/openai/mle-bench>) |
 | [RE-Bench](<https://github.com/METR/RE-Bench>) | 开放式机器学习工程目标及限时环境 | 在任务环境中可运行的解法 | [将各任务分数归一化，与限时作答的人类成绩比较](<https://arxiv.org/pdf/2411.15114v1>) |
 | [PaperBench](<https://openai.com/index/paperbench/>) | 机器学习论文、补充说明及复现环境 | 代码、运行说明及得到的研究产物 | [模型按论文作者制定的加权评分细则打分](<https://arxiv.org/pdf/2504.01848v1>) |
+| [ResearchRubrics](<https://arxiv.org/abs/2511.07685v1>) | 研究任务说明 | 研究报告 | [按专家为该题编写的细粒度评分标准评估报告。](<https://arxiv.org/pdf/2511.07685v1>) |
 | [Terminal-Bench-Science](<https://www.terminal-bench-science.ai/announcement>) | 研究任务、相关输入文件及配置好的终端 | 按任务交付产物，例如重建后的图像或拟合好的模型 | [解决率：所有规定检查均通过的任务比例](<https://www.terminal-bench-science.ai/announcement>) |
 
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=AutoResearch&scope=all)
@@ -208,10 +253,11 @@
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=RSI&scope=all)
 
 <a name="domain-general"></a><a name="general"></a>
-### 通用能力 · 15
+### 通用能力 · 26
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
+| [CLUEWSC](<https://arxiv.org/abs/2004.05986v1>) | 中文句子与两个标注片段 | 指代关系判断 | [按二元参考标签计算准确率。](<https://arxiv.org/pdf/2004.05986v1>) |
 | [MMLU](<https://github.com/hendrycks/test>) | 一道学科题及四个选项 | 一个选项 | [按标准答案计算正确率](<https://arxiv.org/pdf/2009.03300v1>) |
 | [BIG-bench](<https://github.com/google/BIG-bench>) | 任务提示，部分带有选项 | 生成文本或各候选答案的分数 | [每项任务自行定义指标，没有统一评分器](<https://arxiv.org/pdf/2206.04615v1>) |
 | [MTEB](<https://github.com/embeddings-benchmark/mteb>) | 文本查询、段落或句对，取决于子任务 | 嵌入向量 | [各任务使用各自的指标；报告平均分时须注明套件或子集。](<https://arxiv.org/abs/2210.07316>) |
@@ -219,13 +265,23 @@
 | [AGIEval](<https://github.com/ruixiangcui/AGIEval>) | 考试题，部分带有选项 | 所选选项或填写的答案 | [选择题算正确率；填空题用精确匹配或 F1](<https://arxiv.org/abs/2304.06364v1>) |
 | [Chatbot Arena (LMArena)](<https://www.lmsys.org/blog/2023-05-03-arena/>) | 同时发给两个匿名模型的用户提示 | 两份供比较的对话回答 | [用户两两投票，票数用于计算相对排名](<https://www.lmsys.org/blog/2023-05-03-arena/>) |
 | [C-Eval](<https://cevalbenchmark.com/>) | 一道中文题和四个选项 | 选中的答案 | [按选择题正确率计分，比较时注明学科汇总方式和提示设置。](<https://arxiv.org/abs/2305.08322>) |
+| [CMMLU](<https://arxiv.org/abs/2306.09212v1>) | 问题及备选答案 | 选定的答案 | [按答案计算准确率，并可按学科拆分。](<https://arxiv.org/pdf/2306.09212v1>) |
 | [IFEval](<https://github.com/google-research/google-research/tree/master/instruction_following_eval>) | 包含一项或多项可验证约束的提示 | 一段生成的文本 | [按规则检查，在提示级和单条指令级分别统计严格及宽松正确率](<https://arxiv.org/abs/2311.07911v1>) |
+| [AlpacaEval 2.0](<https://arxiv.org/abs/2404.04475v1>) | 一条指令 | 模型生成的回答 | [注明采用的胜率指标；长度控制胜率校正回答长度的影响。](<https://github.com/tatsu-lab/alpaca_eval>) |
 | [MMLU-Pro](<https://github.com/TIGER-AI-Lab/MMLU-Pro>) | 涵盖多个学科的问题，每题最多十个选项 | 所选答案 | [按各科标准答案计算正确率](<https://arxiv.org/abs/2406.01574v1>) |
+| [MMLU-Redux](<https://arxiv.org/abs/2406.04127v1>) | 问题及备选答案 | 选定的答案 | [按修正后的标注评分，并注明所用版本。](<https://arxiv.org/pdf/2406.04127v1>) |
+| [Chinese-SimpleQA](<https://arxiv.org/abs/2411.07140v1>) | 问题及给定的上下文 | 与任务对应的答案 | [按该评测的事实性判分规则对照参考答案。](<https://arxiv.org/pdf/2411.07140v1>) |
 | [Humanity's Last Exam](<https://www.lastexam.ai/>) | 专家编写的问题，部分带图 | 所选选项或简答，以及作答信心 | [论文报告模型判定的正确率和均方根校准误差](<https://arxiv.org/pdf/2501.14249v1>) |
 | [Artificial Analysis Intelligence Index](<https://artificialanalysis.ai/methodology/intelligence-benchmarking>) | 模型在该版指数各项组成评测上的成绩 | 一项综合指数得分 | [v5.0.1 用九项评测计算四个分类得分，每类权重为 25%；归一化方式和类内权重随版本而异。](<https://artificialanalysis.ai/methodology/intelligence-benchmarking>) |
+| [WritingBench](<https://arxiv.org/abs/2503.05244v1>) | 写作提示与要求 | 满足提示的回答 | [按该提示对应的评价维度为作品打分。](<https://arxiv.org/pdf/2503.05244v1>) |
+| [MMLU-ProX](<https://arxiv.org/abs/2503.10497v1>) | 问题及备选答案 | 选定的答案 | [按各语言的答案计算准确率，区别于英文 MMLU-Pro。](<https://arxiv.org/pdf/2503.10497v1>) |
+| [MultiLoKo](<https://arxiv.org/abs/2504.10356v1>) | 问题及给定的上下文 | 与任务对应的答案 | [对照参考答案计分，区分本土原题与翻译分区。](<https://arxiv.org/pdf/2504.10356v1>) |
+| [Arena-Hard v2.0](<https://github.com/Arena-OSS/arena-hard-auto>) | 开放式用户提示 | 模型生成的回答 | [由自动裁判比较回答，注明裁判、对照模型和子集。](<https://github.com/Arena-OSS/arena-hard-auto>) |
 | [HealthBench](<https://openai.com/index/healthbench/>) | 最后一条消息来自用户或临床医生的健康对话 | 一段自由文本回答 | [模型按医生制定的加权标准评分，再对各段对话取平均](<https://arxiv.org/pdf/2505.08775v1>) |
+| [IFBench](<https://arxiv.org/abs/2507.02833v1>) | 写作提示与要求 | 满足提示的回答 | [用约束对应的检查器评估回答，区分按指令和按提示汇总。](<https://arxiv.org/pdf/2507.02833v1>) |
 | [GDPval](<https://openai.com/index/gdpval/>) | 工作要求和参考资料 | 专业工作成果 | [专家在不知道作者身份的情况下，对比模型与人类的交付物](<https://openai.com/index/gdpval/>) |
 | [APEX-Agents](<https://www.mercor.com/blog/introducing-apex-agents/>) | 专业任务说明、文件及办公应用 | 可直接交付客户的答复或成果 | [由专家制定评分细则，统计整项任务通过率及各项标准的平均分](<https://www.mercor.com/apex/methodology/>) |
+| [JobBench](<https://arxiv.org/abs/2605.26329v1>) | 工作要求及参考材料 | 完成的工作成果 | [按任务评分细则评估交付成果，同时注明题集和裁判。](<https://arxiv.org/pdf/2605.26329v1>) |
 | [LifeVal](<https://openai.com/index/lifeval/>) | 个人任务、相关背景、参考文件和工具 | 个性化结果或交付物 | [结合任务要求和初始状态，按细则评分](<https://cdn.openai.com/pdf/lifeval.pdf>) |
 
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=General&scope=all)

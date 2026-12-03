@@ -4,6 +4,7 @@ import base64
 from collections import defaultdict
 from itertools import product
 from flagship_reports import history_overview, reports
+from model_card_audit import compile_cards
 from historical_evidence import index_reports, norm
 from directory_catalog import assemble_directory
 from site_locale import editions
@@ -267,7 +268,9 @@ def render():
     # determines whether a retired edition still accepts edits in this campaign.
     opening_file=ROOT/'vote-service/rounds'/(ballot_config['id']+'.json')
     opening_ids=set(json.loads(opening_file.read_text())) if opening_file.exists() else set()
-    payload = dict(directoryArchive=retired,roundArchive=sorted(opening_ids.intersection(retired)),mapBallots=ballot_targets,votingPicks=voting_picks,featured=pick_ids,ballotConfig=ballot_config,agentPrompt=agent_prompt,readingNotes=guidance,repo=REPO,domains=DOMAINS,nameGroups=groups,fieldLandmarks=landmarks,
+    release_cards, card_guides = compile_cards(ROOT, directory, retired)
+    directory_fields.append('modelCards')
+    payload = dict(releaseCards=release_cards,directoryArchive=retired,roundArchive=sorted(opening_ids.intersection(retired)),mapBallots=ballot_targets,votingPicks=voting_picks,featured=pick_ids,ballotConfig=ballot_config,agentPrompt=agent_prompt,readingNotes=guidance,repo=REPO,domains=DOMAINS,nameGroups=groups,fieldLandmarks=landmarks,
                    mapEvidence=evidence,mapCatalog=catalog_cells,marks=marks,catalog=[{k:x[k] for k in directory_fields if k in x} for x in directory.values()],names=names,months=months)
     scripts = ('language.js','app.js','parts.js','ballot.js','voting.js','cards.js','contribute.js','directory.js','names.js','trends.js','route.js')
     app = '\n'.join((ROOT/'web'/name).read_text() for name in scripts)
@@ -279,7 +282,7 @@ def render():
     html=html.replace('/* MARK */',mark).replace('/* MARK_URI */',mark_uri).replace('/* FONT */',font)
     html=html.replace('</head>','<!-- Bundled font notice:\n'+font_license.replace('--','—')+'\n-->\n</head>')
     localized_pages = editions(ROOT, html, payload)
-    outputs={**render_readmes(ROOT,payload,[r for r in cat_rows if r['slug'] not in retired],mark,md,link), **localized_pages}
+    outputs={**card_guides,**render_readmes(ROOT,payload,[r for r in cat_rows if r['slug'] not in retired],mark,md,link), **localized_pages}
     def slug(v):
         return 'squared' if v=='²' else re.sub(r'[^a-z0-9]+','-',v.lower()).strip('-')
     for prefix in prefixes:

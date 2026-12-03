@@ -133,3 +133,57 @@ mm-vet,MM-Vet,Text + Image,paper
 hallusionbench,HallusionBench,Text + Image,paper
 aime-2024,AIME,Text,public_record
 aime-2025,AIME,Text,public_record
+browsecomp-zh,BrowseComp-ZH,Text,paper
+widesearch,WideSearch,Text,paper
+babyvision,BabyVision,Text + Image,paper
+supergpqa,SuperGPQA,Text,paper
+ifbench,IFBench,Text,paper
+imo-answerbench,IMO-AnswerBench,Text,paper
+nl2repo-bench,NL2Repo-Bench,Text,paper
+mcpmark,MCPMark,Text,paper
+mcp-universe,MCP-Universe,Text,paper
+skillsbench,SkillsBench,Text,paper
+researchrubrics,ResearchRubrics,Text,paper
+vitabench,VitaBench,Text,paper
+deepplanning,DeepPlanning,Text,paper
+multi-swe-bench,Multi-SWE-bench,Text,paper
+chinese-simpleqa,Chinese-SimpleQA,Text,paper
+mmlu-redux,MMLU-Redux,Text,paper
+cmmlu,CMMLU,Text,paper
+frames,FRAMES,Text,paper
+bbeh,BBEH,Text,paper
+writingbench,WritingBench,Text,paper
+longvideobench,LongVideoBench,Text + Video,paper
+mlvu,MLVU,Text + Video,paper
+mmvu,MMVU,Text + Video,paper
+math-vision,MATH-Vision,Text + Image,paper
+dynamath,DynaMath,Text + Image,paper
+we-math,We-Math,Text + Image,paper
+cc-ocr,CC-OCR,Text + Image,paper
+mmlongbench-doc,MMLongBench-Doc,Text + Image,paper
+cv-bench,CV-Bench,Text + Image,paper
+finsearchcomp,FinSearchComp,Text,paper
+polymath,PolyMath,Text,paper
+mmlu-prox,MMLU-ProX,Text,paper
+multiloko,MultiLoKo,Text,paper
+worldvqa,WorldVQA,Text + Image,paper
+ojbench,OJBench,Text,paper
+swe-marathon,SWE-Marathon,Text,paper
+embspatial-bench,EmbSpatial-Bench,Text + Image,paper
+lingoqa,LingoQA,Text + Video,paper
+cmath,CMATH,Text,paper
+simplevqa,SimpleVQA,Text + Image,paper
+perceptionbench,PerceptionBench,Text + Image,paper
+bfcl-v3,Berkeley Function-Calling Leaderboard (BFCL),Text,announcement
+bfcl-v4,Berkeley Function-Calling Leaderboard (BFCL),Text,announcement
+aa-lcr,AA-LCR,Text,announcement
+arena-hard-v2,Arena-Hard,Text,announcement
+alpacaeval-2,AlpacaEval,Text,available_by
+aime-2026,AIME,Text,public_record
+hmmt-feb-2025,HMMT,Text,public_record
+hmmt-nov-2025,HMMT,Text,public_record
+hmmt-feb-2026,HMMT,Text,public_record
+seal-0,SealQA,Text,paper
+cluewsc,CLUE,Text,paper
+claw-eval,Claw-Eval,Text / Image / Video,paper
+jobbench,JobBench,Text + Image,paper

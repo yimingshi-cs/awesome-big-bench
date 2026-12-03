@@ -14,10 +14,12 @@ Benchmarks in the same field can ask a model to do very different things. Start 
 
 ## Field tables
 
-The tables describe 134 benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](https://yiming-shi.com/awesome-big-bench/#directory) opens on 67 editor’s picks. [All 637 entries](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) also include historical editions and evaluations cited in model releases.
+The tables describe 188 benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](https://yiming-shi.com/awesome-big-bench/#directory) opens on 71 editor’s picks. [All 691 entries](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) also include historical editions and evaluations cited in model releases.
+
+[Which benchmarks did GLM, Kimi, DeepSeek and Qwen report?](../verification/model-cards/README.md)
 
 <a name="domain-coding"></a><a name="coding"></a>
-### Coding · 20
+### Coding · 24
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -37,15 +39,19 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 | [SWE-bench Verified](<https://openai.com/index/introducing-swe-bench-verified/>) | Human-validated issue and matching repository snapshot | Patch to the repository | [Same test-based resolution criterion, on 500 validated issues](<https://openai.com/index/introducing-swe-bench-verified/>) |
 | [Spider 2.0-Lite](<https://github.com/xlang-ai/Spider2/tree/main/spider2-lite>) | A question, database metadata and reference documentation | SQL for the target database dialect | [Compare query results with the reference under the Lite execution evaluator.](<https://github.com/xlang-ai/Spider2/tree/main/spider2-lite/evaluation_suite>) |
 | [Code Arena · WebDev](<https://arena.ai/leaderboard/code/webdev>) | The same user-supplied web development brief for two models | Two runnable web apps for side-by-side comparison | [Pairwise user votes are aggregated into Bradley–Terry ratings; there is no fixed pass mark.](<https://arena.ai/blog/webdev-arena>) |
+| [Multi-SWE-bench](<https://arxiv.org/abs/2504.02605v1>) | A specification and the task environment | A program or updated workspace | [Run repository-specific tests on the proposed patch and count resolved issues.](<https://arxiv.org/pdf/2504.02605v1>) |
 | [Terminal-Bench](<https://www.tbench.ai/news/announcement>) | Terminal task instruction and a prepared container | Shell actions and resulting files or system state | [Task-specific tests determine completion](<https://www.tbench.ai/news/announcement>) |
+| [OJBench](<https://arxiv.org/abs/2506.16395v1>) | A specification and the task environment | A program or updated workspace | [Run submissions against judge tests; specify the programming language and sampling budget.](<https://arxiv.org/pdf/2506.16395v1>) |
+| [NL2Repo-Bench](<https://arxiv.org/abs/2512.12730v1>) | A specification and the task environment | A program or updated workspace | [Run repository tests; distinguish the fraction of tests passed from a completely working repository.](<https://arxiv.org/pdf/2512.12730v1>) |
 | [DeepSWE](<https://deepswe.datacurve.ai/>) | A repository at a fixed revision and an engineering brief | A committed code change | [Pass rate under task-specific behavioral tests; v1.1 grades the submitted patch in a clean environment.](<https://deepswe.datacurve.ai/blog/deepswe-v1-1>) |
+| [SWE-Marathon](<https://arxiv.org/abs/2606.07682v1>) | A specification and the task environment | A program or updated workspace | [Task-specific multilayer verifiers assess whether the delivered work satisfies the requirements.](<https://arxiv.org/pdf/2606.07682v1>) |
 | [GameCraft-Bench](<https://tongxuluo.github.io/gamecraft-bench-website/>) | A game specification, Godot workspace and shared assets | A complete game project and replayable input traces | [A judge scores the replay for game mechanics, content depth, visual feedback and presentation.](<https://arxiv.org/html/2606.17861v1>) |
 | [CWE-bench v2](<https://cwe-bench.com/>) | Repository and defensive audit task | Code changes resolving the identified weakness | [Programmatic security and regression checks](<https://cwe-bench.com/v2>) |
 
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=Coding&scope=all)
 
 <a name="domain-cua"></a><a name="cua"></a>
-### CUA · 17
+### CUA · 29
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -62,15 +68,27 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 | [AndroidWorld](<https://google-research.github.io/android_world/>) | A user instruction and a configured Android device | UI actions that complete the requested task | [Task-specific checks of the resulting device state](<https://github.com/google-research/android_world>) |
 | [τ-bench](<https://github.com/sierra-research/tau-bench>) | Simulated customer, domain policy, tools and database | Tool actions and messages to the customer | [Final database state and required reply contents checked](<https://github.com/sierra-research/tau-bench/blob/main/tau_bench/envs/base.py>) |
 | [AppWorld](<https://arxiv.org/abs/2407.18901v1>) | A user request, API documentation and execution feedback | Python interactions that change application state or return the requested information | [Task goal completion requires all state checks to pass; scenario goal completion requires every task variation in a scenario to pass.](<https://arxiv.org/html/2407.18901>) |
+| [BFCL V3](<https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html>) | A request and tool schemas | Function calls and task results | [Use the category-specific function-call and execution checks for this leaderboard version.](<https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html>) |
 | [BrowseComp](<https://openai.com/index/browsecomp/>) | A question and access to the web | A concise factual answer | [Answer correctness against a reference, using the documented grader](<https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf>) |
+| [BrowseComp-ZH](<https://arxiv.org/abs/2504.19314v1>) | A query and search results | A factual answer or requested collection | [Judge the short answer against the reference, keeping the browsing setting explicit.](<https://arxiv.org/pdf/2504.19314v1>) |
+| [Seal-0](<https://arxiv.org/abs/2506.01062v1>) | A fact-seeking question and retrieved evidence | A short factual answer | [Score the answer against the reference on Seal-0; do not pool Seal-Hard or LongSeal.](<https://arxiv.org/pdf/2506.01062v1>) |
+| [BFCL V4](<https://gorilla.cs.berkeley.edu/blogs/16_bfcl_v4_memory.html>) | A request and tool schemas | Function calls and task results | [Use the category-specific function-call and execution checks for this leaderboard version.](<https://gorilla.cs.berkeley.edu/blogs/16_bfcl_v4_memory.html>) |
+| [WideSearch](<https://arxiv.org/abs/2508.07999v1>) | A query and search results | An organized table of retrieved items | [Compare collected items with the reference set; item-level and whole-task results are different metrics.](<https://arxiv.org/pdf/2508.07999v1>) |
+| [MCP-Universe](<https://arxiv.org/abs/2508.14704v1>) | A user goal, tool interfaces and environment feedback | Actions and resulting task state | [Execution-based evaluators check task outcomes; do not mix static and live configurations.](<https://arxiv.org/pdf/2508.14704v1>) |
+| [FinSearchComp](<https://arxiv.org/abs/2509.13160v1>) | A query and search results | An answer to the financial research query | [Grade against the reference and time window for the specified task; distinguish T2 and T3 subsets.](<https://arxiv.org/pdf/2509.13160v1>) |
+| [MCPMark](<https://arxiv.org/abs/2509.24002v1>) | A user goal, tool interfaces and environment feedback | Actions and resulting task state | [Use the task verifier to check the resulting state or returned data.](<https://arxiv.org/pdf/2509.24002v1>) |
+| [VitaBench](<https://arxiv.org/abs/2509.26490v1>) | A user goal, tool interfaces and environment feedback | Actions and resulting task state | [A rubric-based evaluator scores the interaction; distinguish single- and cross-scenario tasks.](<https://arxiv.org/pdf/2509.26490v1>) |
 | [Toolathlon](<https://github.com/hkust-nlp/Toolathlon>) | A task and an initialized software workspace | Tool actions and a completed workspace task | [Task-specific scripts verify the outcome](<https://github.com/hkust-nlp/Toolathlon>) |
+| [DeepPlanning](<https://arxiv.org/abs/2601.18137v1>) | A user goal, tool interfaces and environment feedback | A plan satisfying the constraints | [Verify the plan against the stated constraints and optimization goals.](<https://arxiv.org/pdf/2601.18137v1>) |
+| [SkillsBench](<https://arxiv.org/abs/2602.12670v1>) | A user goal, tool interfaces and environment feedback | Actions and resulting task state | [Task verifiers determine pass rates within each skill condition.](<https://arxiv.org/pdf/2602.12670v1>) |
+| [Claw-Eval](<https://arxiv.org/abs/2604.06132v1>) | A task brief and observations from the selected environment | Agent actions and a task outcome | [Use trajectory-aware rubrics; pass@k and pass^k answer different questions.](<https://arxiv.org/pdf/2604.06132v1>) |
 | [AutomationBench](<https://zapier.com/benchmarks>) | Business request and starting application state | Tool actions and final state across apps | [Assertions check outcomes and policy compliance](<https://arxiv.org/abs/2604.18934>) |
 | [Harness-Bench](<https://github.com/Qihoo360/harness-bench>) | Task instructions and workspace materials; some tasks in the expanded suite include images | Completed work products and changes to the task workspace | [Task-specific checkers score the delivered work. Record the model, harness, task set and budget with the result.](<https://arxiv.org/abs/2605.27922>) |
 
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=CUA&scope=all)
 
 <a name="domain-reasoning"></a><a name="reasoning"></a>
-### Reasoning · 14
+### Reasoning · 24
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -80,19 +98,29 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 | [ScienceWorld](<https://arxiv.org/abs/2203.07540v1>) | A science task and textual observations from the simulator | A sequence of text commands | [The environment scores task progress, with partial credit for intermediate goals; report the score on the stated split.](<https://github.com/allenai/ScienceWorld>) |
 | [BIG-bench Hard](<https://github.com/suzgunmirac/BIG-Bench-Hard>) | Task prompt with choices or short-answer format | Final choice or task-specific answer | [Accuracy against reference answers across 23 tasks](<https://arxiv.org/abs/2210.09261v1>) |
 | [MATH-500](<https://arxiv.org/abs/2305.20050v1>) | A competition math problem in text or LaTeX | A final mathematical answer | [Compare the final answer with the reference; report accuracy with the evaluator and sampling protocol used.](<https://github.com/openai/prm800k>) |
+| [CMATH](<https://arxiv.org/abs/2306.16636v1>) | A mathematics problem | A final mathematical answer | [Accuracy on the final answer, including separate grade-level results.](<https://arxiv.org/pdf/2306.16636v1>) |
 | [GPQA](<https://github.com/idavidrein/gpqa>) | Expert-written science question and four options | One selected answer | [Accuracy against expert-provided answer keys](<https://arxiv.org/pdf/2311.12022v1>) |
 | [OlympiadBench](<https://arxiv.org/abs/2402.14008>) | Olympiad problem, sometimes with a diagram | Mathematical or physical answer; some problems request proof | [Reported automatic accuracy covers non-proof final answers](<https://arxiv.org/abs/2402.14008v1>) |
 | [GameBench](<https://github.com/Joshuaclymer/GameBench>) | Game rules and the current state; most are text, Hive can use an image | A move or action for the current turn | [Aggregate pairwise game outcomes with a Bradley–Terry rating model.](<https://arxiv.org/abs/2406.06613>) |
+| [FRAMES](<https://arxiv.org/abs/2409.12941v1>) | A question and any supplied context | A task-specific answer | [Grade the final factual answer; report the retrieval setup separately.](<https://arxiv.org/pdf/2409.12941v1>) |
 | [FrontierMath](<https://epoch.ai/frontiermath>) | Original advanced mathematics problem | Numerical answer or specified mathematical object | [Verification script checks the answer or its properties](<https://epoch.ai/frontiermath/tiers-1-4/the-benchmark>) |
 | [AIME 2024](<https://huggingface.co/datasets/HuggingFaceH4/aime_2024>) | A competition mathematics problem in text | An integer from 0 to 999 | [Exact integer-answer accuracy. Report sample count and distinguish pass@1 from majority voting.](<https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/aime>) |
+| [SuperGPQA](<https://arxiv.org/abs/2502.14739v1>) | A question with answer choices | A selected answer | [Answer accuracy under the stated aggregation; not the GPQA Diamond test set.](<https://arxiv.org/pdf/2502.14739v1>) |
+| [BBEH](<https://arxiv.org/abs/2502.19187v1>) | A question and any supplied context | A task-specific answer | [Use each subtask's answer checker and the stated cross-task aggregation.](<https://arxiv.org/pdf/2502.19187v1>) |
 | [ARC-AGI-2](<https://arcprize.org/blog/announcing-arc-agi-2-and-arc-prize-2025>) | Example input/output grid pairs and a test input | Predicted output grid | [Dimensions and every cell must match the target](<https://arxiv.org/pdf/2505.11831v1>) |
+| [HMMT Feb 2025](<https://huggingface.co/datasets/MathArena/hmmt_feb_2025>) | A mathematics problem | A final mathematical answer | [Compare final answers with the answer key and identify sampling and aggregation settings.](<https://huggingface.co/datasets/MathArena/hmmt_feb_2025>) |
+| [PolyMath](<https://arxiv.org/abs/2504.18428v1>) | A mathematics problem | A final mathematical answer | [Compare final answers and report accuracy by language and difficulty.](<https://arxiv.org/pdf/2504.18428v1>) |
 | [AIME 2025](<https://huggingface.co/datasets/MathArena/aime_2025>) | A competition mathematics problem in text | An integer from 0 to 999 | [Exact integer-answer accuracy. Report sample count and distinguish pass@1 from majority voting.](<https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/aime>) |
+| [IMO-AnswerBench](<https://arxiv.org/abs/2511.01846v1>) | A mathematics problem | A final mathematical answer | [Compare the final answer with the reference; IMO-ProofBench is a different evaluation.](<https://arxiv.org/pdf/2511.01846v1>) |
+| [HMMT Nov 2025](<https://huggingface.co/datasets/MathArena/hmmt_nov_2025>) | A mathematics problem | A final mathematical answer | [Compare final answers with the answer key and identify sampling and aggregation settings.](<https://huggingface.co/datasets/MathArena/hmmt_nov_2025>) |
+| [AIME 2026](<https://huggingface.co/datasets/MathArena/aime_2026>) | A mathematics problem | A final mathematical answer | [Compare final answers with the answer key and identify sampling and aggregation settings.](<https://huggingface.co/datasets/MathArena/aime_2026>) |
+| [HMMT Feb 2026](<https://huggingface.co/datasets/MathArena/hmmt_feb_2026>) | A mathematics problem | A final mathematical answer | [Compare final answers with the answer key and identify sampling and aggregation settings.](<https://huggingface.co/datasets/MathArena/hmmt_feb_2026>) |
 | [ARC-AGI-3](<https://arcprize.org/arc-agi/3>) | Observations from an unfamiliar interactive environment | Actions that reach the level goals | [Relative Human Action Efficiency (RHAE), using human action baselines](<https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf>) |
 
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=Reasoning&scope=all)
 
 <a name="domain-multimodal"></a><a name="multimodal"></a>
-### Multimodal · 16
+### Multimodal · 29
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -108,15 +136,28 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 | [HallusionBench](<https://arxiv.org/abs/2310.14566v1>) | A visual question and its image condition | A yes/no judgement | [Compare answers to reference labels and check consistency across the question and figure groups.](<https://github.com/tianyi-lab/HallusionBench>) |
 | [MMMU](<https://mmmu-benchmark.github.io/>) | College-level subject question and associated visuals | Selected option or open-ended answer | [Choice accuracy or rule-based open-answer matching](<https://arxiv.org/pdf/2311.16502v1>) |
 | [MVBench](<https://github.com/OpenGVLab/Ask-Anything/tree/main/video_chat2>) | Video clip and multiple-choice temporal question | Selected answer choice | [Answer accuracy across temporal tasks](<https://arxiv.org/abs/2311.17005v1>) |
+| [LingoQA](<https://arxiv.org/abs/2312.14115v1>) | A prompt and video content | An answer grounded in the video | [The Lingo-Judge evaluator scores generated answers against reference responses.](<https://arxiv.org/pdf/2312.14115v1>) |
 | [OCRBench](<https://github.com/Yuliang-Liu/MultimodalOCR>) | An image and a question or recognition instruction | A text answer or transcription | [Count answers accepted by the official evaluator across its task categories.](<https://arxiv.org/abs/2305.07895>) |
+| [MATH-Vision](<https://arxiv.org/abs/2402.14804v1>) | A prompt and visual evidence | An answer to the visual task | [Score the final mathematical answer against the reference.](<https://arxiv.org/pdf/2402.14804v1>) |
 | [MMStar](<https://arxiv.org/abs/2403.20330v1>) | An image, question and answer choices | One answer choice | [Accuracy overall and by visual capability; text-only controls are a separate diagnostic.](<https://github.com/MMStar-Benchmark/MMStar>) |
 | [Video-MME](<https://video-mme.github.io/>) | Video and multiple-choice question; optional audio or subtitles | One selected answer | [Answer accuracy, broken down by video duration](<https://arxiv.org/pdf/2405.21075v1>) |
+| [MLVU](<https://arxiv.org/abs/2406.04264v1>) | A prompt and video content | An answer grounded in the video | [Report the task-specific score; M-Avg summarizes the multiple-choice tasks, not the generative tasks.](<https://arxiv.org/pdf/2406.04264v1>) |
+| [CV-Bench](<https://arxiv.org/abs/2406.16860v1>) | A prompt and visual evidence | An answer to the visual task | [Multiple-choice accuracy on the benchmark's visual tasks.](<https://arxiv.org/pdf/2406.16860v1>) |
+| [We-Math](<https://arxiv.org/abs/2407.01284v1>) | A prompt and visual evidence | An answer to the visual task | [Compare answers on the composite and component questions using the paper's diagnostic categories.](<https://arxiv.org/pdf/2407.01284v1>) |
+| [LongVideoBench](<https://arxiv.org/abs/2407.15754v1>) | A prompt and video content | An answer grounded in the video | [Multiple-choice accuracy; record video frame and subtitle settings.](<https://arxiv.org/pdf/2407.15754v1>) |
+| [DynaMath](<https://arxiv.org/abs/2411.00836v1>) | A prompt and visual evidence | An answer to the visual task | [Compare accuracy across variants to evaluate robustness, not just a single rendering.](<https://arxiv.org/pdf/2411.00836v1>) |
+| [CC-OCR](<https://arxiv.org/abs/2412.02210v1>) | A prompt and visual evidence | An answer to the visual task | [Compare to track-specific annotations; recognition and structured extraction use different checks.](<https://arxiv.org/pdf/2412.02210v1>) |
+| [MMVU](<https://arxiv.org/abs/2501.12380v1>) | A prompt and video content | An answer grounded in the video | [Evaluate responses against expert annotations for the specified question type.](<https://arxiv.org/pdf/2501.12380v1>) |
+| [SimpleVQA](<https://arxiv.org/abs/2502.13059v1>) | A prompt and visual evidence | An answer to the visual task | [Compare the response with the factual reference answer under the paper's protocol.](<https://arxiv.org/pdf/2502.13059v1>) |
+| [BabyVision](<https://arxiv.org/abs/2601.06521v1>) | A prompt and visual evidence | An answer to the visual task | [Accuracy against the item answers; tool-assisted scores are a separate setting.](<https://arxiv.org/pdf/2601.06521v1>) |
+| [WorldVQA](<https://arxiv.org/abs/2602.02537v1>) | A prompt and visual evidence | An answer to the visual task | [Evaluate the entity answer against the reference under the chosen answering mode.](<https://arxiv.org/pdf/2602.02537v1>) |
 | [LifeEval](<https://arxiv.org/abs/2603.00490>) | First-person video segment and question | Answer to the video question | [Answers scored against annotated choices, by capability](<https://arxiv.org/html/2603.00490v1>) |
+| [PerceptionBench](<https://arxiv.org/abs/2607.24957v1>) | A prompt and visual evidence | An answer to the visual task | [Grade item answers against the reference and summarize by perceptual capability.](<https://arxiv.org/pdf/2607.24957v1>) |
 
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=Multimodal&scope=all)
 
 <a name="domain-embodied"></a><a name="embodied"></a>
-### Embodied · 12
+### Embodied · 13
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -130,6 +171,7 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 | [FurnitureBench](<https://clvrai.github.io/furniture-bench/>) | Camera views and robot state for an assembly task | Arm motion and gripper actions | [Assembly success across trials and number of completed phases for partial progress](<https://arxiv.org/pdf/2305.12821v1>) |
 | [LIBERO](<https://libero-project.github.io/main.html>) | Language instruction and robot observations across tasks | Robot actions in a manipulation episode | [Simulated task success across the learning sequence](<https://arxiv.org/html/2306.03310v1>) |
 | [RoboCasa](<https://robocasa.ai/>) | A kitchen task instruction and robot camera observations | Arm, gripper and optional mobile-base actions | [Task-specific environment checks; report the success rate over trials](<https://arxiv.org/pdf/2406.02523v1>) |
+| [EmbSpatial-Bench](<https://arxiv.org/abs/2406.05756v1>) | A prompt and visual evidence | An answer to the visual task | [Compare the selected spatial relation with the scene-derived answer.](<https://arxiv.org/pdf/2406.05756v1>) |
 | [VLABench](<https://vlabench.github.io/>) | An instruction and visual observations from the simulated scene | Robot actions or an executable skill sequence | [Interactive evaluation reports success and a progress score that gives credit for completed stages](<https://arxiv.org/pdf/2412.18194v1>) |
 | [EmbodiedBench](<https://embodiedbench.github.io/>) | Embodied instruction and visual observations in a simulator | High-level plans or lower-level actions, by environment | [Task success rate in the simulator](<https://arxiv.org/pdf/2502.09560v1>) |
 
@@ -160,7 +202,7 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=Safety&scope=all)
 
 <a name="domain-long-context"></a><a name="long-context--memory"></a>
-### Long-context & Memory · 11
+### Long-context & Memory · 13
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -171,15 +213,17 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 | [LoCoMo](<https://github.com/snap-research/LoCoMo>) | Multi-session dialogue plus a question or event-summary request | A short answer or an account of relevant events | [QA uses normalized answer F1; event summaries use ROUGE and factual precision/recall measures](<https://arxiv.org/pdf/2402.17753v1>) |
 | [RULER](<https://github.com/NVIDIA/RULER>) | Synthetic long context and a task-specific query | Retrieved values, aggregates or short answers | [Reference-string coverage or any-match, depending on task](<https://github.com/NVIDIA/RULER/blob/main/scripts/eval/synthetic/constants.py>) |
 | [BABILong](<https://github.com/booydar/babilong>) | A long passage containing task facts, followed by a question | A short answer inferred from those facts | [Compare with the reference answer; report accuracy by reasoning task and context length](<https://arxiv.org/pdf/2406.10149v1>) |
+| [MMLongBench-Doc](<https://arxiv.org/abs/2407.01523v1>) | A question and document pages | An answer to the visual task | [Compare responses with annotated answers, including cases without sufficient evidence.](<https://arxiv.org/pdf/2407.01523v1>) |
 | [HELMET](<https://github.com/princeton-nlp/HELMET>) | Long context and a task-specific query | An answer, ranked passage IDs, summary or task label | [Task-specific metrics by context length; e.g., nDCG@10 for passage ranking and model-based summary grading](<https://arxiv.org/pdf/2410.02694v1>) |
 | [LongMemEval](<https://github.com/xiaowu0162/LongMemEval>) | Timestamped chat sessions and a later question | Answer from memory, or an explicit abstention | [Model judge checks correctness against a reference](<https://github.com/xiaowu0162/LongMemEval/blob/main/src/evaluation/evaluate_qa.py>) |
 | [LongBench v2](<https://longbench2.github.io/>) | Long context, a question and four options | One selected option | [Answer-key accuracy, with results broken down by difficulty and context length](<https://arxiv.org/pdf/2412.15204v1>) |
 | [Graphwalks](<https://huggingface.co/datasets/openai/graphwalks>) | Directed graph plus a node and query | Set of nodes at the requested depth or parents | [Predicted node set scored against the reference; report split and length](<https://openai.com/index/gpt-4-1/>) |
+| [AA-LCR](<https://artificialanalysis.ai/articles/announcing-aa-lcr>) | A question and a long document set | A document-grounded answer | [Evaluate the answer against the verified reference for each question.](<https://artificialanalysis.ai/articles/announcing-aa-lcr>) |
 
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=Long-context%20%26%20Memory&scope=all)
 
 <a name="domain-ai-research"></a><a name="autoresearch"></a>
-### AutoResearch · 11
+### AutoResearch · 12
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -193,6 +237,7 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 | [MLE-bench](<https://github.com/openai/mle-bench>) | Competition brief, dataset and submission specification | Submission file with test-set predictions | [Competition metric and medal thresholds from human standings](<https://github.com/openai/mle-bench>) |
 | [RE-Bench](<https://github.com/METR/RE-Bench>) | Open-ended ML engineering goal and timed environment | Working solution in the task environment | [Normalized task-specific scores compared with time-budgeted human attempts](<https://arxiv.org/pdf/2411.15114v1>) |
 | [PaperBench](<https://openai.com/index/paperbench/>) | ML paper, clarifications and a replication environment | Code, execution instructions and resulting research artifacts | [Model grader scores weighted, author-developed rubric items](<https://arxiv.org/pdf/2504.01848v1>) |
+| [ResearchRubrics](<https://arxiv.org/abs/2511.07685v1>) | A research brief | A research report | [Assess the report against expert-written, prompt-specific rubric criteria.](<https://arxiv.org/pdf/2511.07685v1>) |
 | [Terminal-Bench-Science](<https://www.terminal-bench-science.ai/announcement>) | A research task, its input files and a configured terminal | A task-specific artifact such as a reconstructed image or a fitted model | [Resolution rate: share of tasks whose required checks all pass](<https://www.terminal-bench-science.ai/announcement>) |
 
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=AutoResearch&scope=all)
@@ -208,10 +253,11 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=RSI&scope=all)
 
 <a name="domain-general"></a><a name="general"></a>
-### General · 15
+### General · 26
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
+| [CLUEWSC](<https://arxiv.org/abs/2004.05986v1>) | A Chinese sentence and two marked spans | A coreference decision | [Accuracy against the binary reference label.](<https://arxiv.org/pdf/2004.05986v1>) |
 | [MMLU](<https://github.com/hendrycks/test>) | Subject question with four answer choices | One selected answer | [Accuracy against the answer key](<https://arxiv.org/pdf/2009.03300v1>) |
 | [BIG-bench](<https://github.com/google/BIG-bench>) | Task-specific prompt, sometimes with answer choices | Generated text or scores for candidate answers | [Task-defined metric; no single universal grader](<https://arxiv.org/pdf/2206.04615v1>) |
 | [MTEB](<https://github.com/embeddings-benchmark/mteb>) | Text queries, passages or sentence pairs, depending on the task | Embedding vectors | [Use each task’s metric and identify the suite or subset behind any reported average.](<https://arxiv.org/abs/2210.07316>) |
@@ -219,13 +265,23 @@ The tables describe 134 benchmarks. Each name links to the original paper or pro
 | [AGIEval](<https://github.com/ruixiangcui/AGIEval>) | Exam question, sometimes with supplied answer choices | Selected choice or filled-in answer | [Choice accuracy; exact match or F1 for blanks](<https://arxiv.org/abs/2304.06364v1>) |
 | [Chatbot Arena (LMArena)](<https://www.lmsys.org/blog/2023-05-03-arena/>) | User prompt shared with two anonymous models | Two competing conversational responses | [Users vote head-to-head; votes determine relative ratings](<https://www.lmsys.org/blog/2023-05-03-arena/>) |
 | [C-Eval](<https://cevalbenchmark.com/>) | A Chinese question and four answer options | The selected option | [Multiple-choice accuracy; specify the subject aggregation and prompting setup.](<https://arxiv.org/abs/2305.08322>) |
+| [CMMLU](<https://arxiv.org/abs/2306.09212v1>) | A question with answer choices | A selected answer | [Accuracy against the answer key, with subject-level results.](<https://arxiv.org/pdf/2306.09212v1>) |
 | [IFEval](<https://github.com/google-research/google-research/tree/master/instruction_following_eval>) | Prompt with one or more verifiable constraints | One generated text response | [Rule checks; strict/loose prompt- and instruction-level accuracy](<https://arxiv.org/abs/2311.07911v1>) |
+| [AlpacaEval 2.0](<https://arxiv.org/abs/2404.04475v1>) | An instruction | A generated response | [Report the specified win rate; length-controlled win rate adjusts for answer-length effects.](<https://github.com/tatsu-lab/alpaca_eval>) |
 | [MMLU-Pro](<https://github.com/TIGER-AI-Lab/MMLU-Pro>) | Multisubject question with up to ten options | Selected answer choice | [Accuracy against answer keys across subjects](<https://arxiv.org/abs/2406.01574v1>) |
+| [MMLU-Redux](<https://arxiv.org/abs/2406.04127v1>) | A question with answer choices | A selected answer | [Evaluate answers under the revised annotations; report which release was used.](<https://arxiv.org/pdf/2406.04127v1>) |
+| [Chinese-SimpleQA](<https://arxiv.org/abs/2411.07140v1>) | A question and any supplied context | A task-specific answer | [Compare the response to the reference under the benchmark's factuality grading protocol.](<https://arxiv.org/pdf/2411.07140v1>) |
 | [Humanity's Last Exam](<https://www.lastexam.ai/>) | Expert question, sometimes with an image | Selected or short answer with stated confidence | [Paper reports model-judged accuracy and RMS calibration error](<https://arxiv.org/pdf/2501.14249v1>) |
 | [Artificial Analysis Intelligence Index](<https://artificialanalysis.ai/methodology/intelligence-benchmarking>) | A model’s results on the component evaluations for one index version | One composite index score | [In v5.0.1, nine evaluations feed four categories weighted 25% each; normalization and within-category weights are version-specific.](<https://artificialanalysis.ai/methodology/intelligence-benchmarking>) |
+| [WritingBench](<https://arxiv.org/abs/2503.05244v1>) | A writing prompt and its requirements | A response satisfying the prompt | [Score writing against the evaluation criteria for the particular prompt.](<https://arxiv.org/pdf/2503.05244v1>) |
+| [MMLU-ProX](<https://arxiv.org/abs/2503.10497v1>) | A question with answer choices | A selected answer | [Answer-key accuracy per language; distinguish the translated sets from English MMLU-Pro.](<https://arxiv.org/pdf/2503.10497v1>) |
+| [MultiLoKo](<https://arxiv.org/abs/2504.10356v1>) | A question and any supplied context | A task-specific answer | [Score answers against the references and distinguish locally sourced from translated partitions.](<https://arxiv.org/pdf/2504.10356v1>) |
+| [Arena-Hard v2.0](<https://github.com/Arena-OSS/arena-hard-auto>) | An open-ended user prompt | A generated response | [Automatic judges compare answers; report the judge, baseline and subset.](<https://github.com/Arena-OSS/arena-hard-auto>) |
 | [HealthBench](<https://openai.com/index/healthbench/>) | A health conversation ending in a user or clinician message | One free-text response | [A model grader checks weighted physician-written criteria; scores are averaged across conversations.](<https://arxiv.org/pdf/2505.08775v1>) |
+| [IFBench](<https://arxiv.org/abs/2507.02833v1>) | A writing prompt and its requirements | A response satisfying the prompt | [Run constraint-specific checkers on the response; distinguish instruction and prompt aggregation.](<https://arxiv.org/pdf/2507.02833v1>) |
 | [GDPval](<https://openai.com/index/gdpval/>) | Work brief and reference materials | A professional work product | [Expert blind comparisons of model and human deliverables](<https://openai.com/index/gdpval/>) |
 | [APEX-Agents](<https://www.mercor.com/blog/introducing-apex-agents/>) | A professional brief, files and workplace applications | A client-ready answer or work product | [Expert rubrics: full-task pass rate and mean criterion score](<https://www.mercor.com/apex/methodology/>) |
+| [JobBench](<https://arxiv.org/abs/2605.26329v1>) | A work brief and reference materials | A completed work product | [Evaluate deliverables against the task rubrics; report the task set and judge.](<https://arxiv.org/pdf/2605.26329v1>) |
 | [LifeVal](<https://openai.com/index/lifeval/>) | Personal task, context, reference files and tools | Personalized outcome or artifact | [Rubric-based grading against the task and starting state](<https://cdn.openai.com/pdf/lifeval.pdf>) |
 
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=General&scope=all)

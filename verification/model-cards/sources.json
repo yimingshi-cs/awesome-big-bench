@@ -1,0 +1,415 @@
+[
+  {
+    "id": "GLM-5.3",
+    "lab": "Z.ai",
+    "url": "https://huggingface.co/zai-org/GLM-5.3/blob/ba32f8c19c8738e2c57c71798c601d477a7bf844/README.md",
+    "raw": "https://huggingface.co/zai-org/GLM-5.3/resolve/ba32f8c19c8738e2c57c71798c601d477a7bf844/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "header": "GLM-5.3",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "GLM-5.2",
+    "lab": "Z.ai",
+    "url": "https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md",
+    "raw": "https://huggingface.co/zai-org/GLM-5.2/resolve/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "header": "GLM-5.2",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "GLM-5.1",
+    "lab": "Z.ai",
+    "url": "https://huggingface.co/zai-org/GLM-5.1/blob/26e1bd6e011feb778d25ae34b09b07074139d92d/README.md",
+    "raw": "https://huggingface.co/zai-org/GLM-5.1/resolve/26e1bd6e011feb778d25ae34b09b07074139d92d/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "header": "GLM-5.1",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "GLM-5",
+    "lab": "Z.ai",
+    "url": "https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md",
+    "raw": "https://huggingface.co/zai-org/GLM-5/resolve/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "header": "GLM-5",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "GLM-4.7",
+    "lab": "Z.ai",
+    "url": "https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md",
+    "raw": "https://huggingface.co/zai-org/GLM-4.7/resolve/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "header": "GLM-4.7",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "Kimi-K3.1-Pro",
+    "lab": "Moonshot AI",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/80aff651e9b2d2f5b9f70f92a0a7a77054418e16/README.md",
+    "raw": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/resolve/80aff651e9b2d2f5b9f70f92a0a7a77054418e16/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": 1,
+        "header": "Kimi K3.1 Pro (max)",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "Kimi-K3",
+    "lab": "Moonshot AI",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3/blob/0352df43ab9ad7b90c37b473adbcdda2d4a7a66b/README.md",
+    "raw": "https://huggingface.co/moonshotai/Kimi-K3/resolve/0352df43ab9ad7b90c37b473adbcdda2d4a7a66b/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": 1,
+        "header": "Kimi K3 (max)",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "Kimi-K2.6",
+    "lab": "Moonshot AI",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2.6/blob/7eb5002f6aadc958aed6a9177b7ed26bb94011bb/README.md",
+    "raw": "https://huggingface.co/moonshotai/Kimi-K2.6/resolve/7eb5002f6aadc958aed6a9177b7ed26bb94011bb/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": 1,
+        "header": "Kimi K2.6",
+        "label": 0,
+        "verified_shapes": [
+          108
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Kimi-K2.5",
+    "lab": "Moonshot AI",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2.5/blob/94b44e57fb4797fde1c1872bed70aef3c93a07f6/README.md",
+    "raw": "https://huggingface.co/moonshotai/Kimi-K2.5/resolve/94b44e57fb4797fde1c1872bed70aef3c93a07f6/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": 1,
+        "header": "Kimi K2.5 (Thinking)",
+        "label": 0,
+        "verified_shapes": [
+          412,
+          432
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Kimi-K2-Thinking",
+    "lab": "Moonshot AI",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking/blob/a51ccc050d73dab088bf7b0e2dd9b30ae85a4e55/README.md",
+    "raw": "https://huggingface.co/moonshotai/Kimi-K2-Thinking/resolve/a51ccc050d73dab088bf7b0e2dd9b30ae85a4e55/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": 2,
+        "header": "K2 Thinking",
+        "label": 0,
+        "carry": true,
+        "setting_col": 1
+      },
+      {
+        "table": 2,
+        "column": 2,
+        "header": "K2 Thinking",
+        "label": 0,
+        "carry": true,
+        "setting_col": 1
+      },
+      {
+        "table": 3,
+        "column": 2,
+        "header": "K2 Thinking",
+        "label": 0,
+        "carry": true,
+        "setting_col": 1
+      },
+      {
+        "table": 4,
+        "column": 2,
+        "header": "K2 Thinking",
+        "label": 0,
+        "carry": true,
+        "setting_col": 1
+      }
+    ]
+  },
+  {
+    "id": "DeepSeek-V4.1-Flash-1017",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/resolve/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "header": "DS-V4.1-Flash-1017",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "DeepSeek-V4.1-Flash-Base",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": -1,
+        "header": "DeepSeek-V4.1-Flash-Base",
+        "label": 0
+      }
+    ],
+    "file": "DeepSeek-V4.1-Flash.md"
+  },
+  {
+    "id": "DeepSeek-V4.1-Flash",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": -1,
+        "header": "DS-V4.1-Flash",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "DeepSeek-V4-Pro-0813",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/blob/72e1d3230f6c080a530b0a1d46f8eb4602340597/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/resolve/72e1d3230f6c080a530b0a1d46f8eb4602340597/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "header": "DeepSeek-V4-Pro-0813",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "DeepSeek-V4-Pro-Base",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/b5968e9190ef611bbf34a7229255be88a0e937c1/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/resolve/b5968e9190ef611bbf34a7229255be88a0e937c1/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": -1,
+        "header": "DeepSeek-V4-Pro-Base",
+        "label": 0
+      }
+    ],
+    "file": "DeepSeek-V4-Pro.md"
+  },
+  {
+    "id": "DeepSeek-V4-Pro",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/b5968e9190ef611bbf34a7229255be88a0e937c1/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/resolve/b5968e9190ef611bbf34a7229255be88a0e937c1/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 3,
+        "column": -1,
+        "header": "DS-V4-Pro Max",
+        "label": 0
+      },
+      {
+        "table": 4,
+        "column": -1,
+        "header": "V4-Pro Max",
+        "label": 0,
+        "model_column": "V4-Pro Max"
+      }
+    ]
+  },
+  {
+    "id": "DeepSeek-V3.2",
+    "lab": "DeepSeek",
+    "url": "https://arxiv.org/html/2512.02556v1",
+    "raw": "https://arxiv.org/html/2512.02556v1",
+    "extension": ".html",
+    "tables": [
+      {
+        "table": 11,
+        "column": -1,
+        "header": "DeepSeek-V3.2",
+        "label": 1,
+        "repeated_group": true,
+        "model_column": "DeepSeek-V3.2 Thinking",
+        "skip_lines": [
+          940
+        ],
+        "fragment": "S4.T2"
+      },
+      {
+        "table": 12,
+        "column": 4,
+        "header": "DeepSeek-V3.2",
+        "label": 0,
+        "repeated_group": false,
+        "model_column": "DeepSeek-V3.2 Thinking",
+        "skip_lines": [
+          1141
+        ],
+        "fragment": "S4.T3"
+      },
+      {
+        "table": 19,
+        "column": -1,
+        "header": "thinking",
+        "label": 1,
+        "repeated_group": true,
+        "model_column": "DeepSeek-V3.2 Thinking",
+        "skip_lines": [],
+        "fragment": "A3.T9"
+      }
+    ]
+  },
+  {
+    "id": "DeepSeek-R1",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-R1/resolve/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 2,
+        "column": -1,
+        "header": "DeepSeek R1",
+        "label": 1
+      }
+    ]
+  },
+  {
+    "id": "Qwen3.8-2.4T-A95B",
+    "lab": "Qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/4f885e51d6bbfee5866446d56d3f96f336c39723/README.md",
+    "raw": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/resolve/4f885e51d6bbfee5866446d56d3f96f336c39723/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": -1,
+        "header": "Qwen3.8-Max",
+        "label": 0
+      }
+    ],
+    "display": "Qwen3.8-Max"
+  },
+  {
+    "id": "Qwen3.6-35B-A3B",
+    "lab": "Qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/345d467b117d1fd5eda9b879a5988de9ae5f47a7/README.md",
+    "raw": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/resolve/345d467b117d1fd5eda9b879a5988de9ae5f47a7/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": -1,
+        "header": "Qwen3.6-35BA3B",
+        "label": 0
+      },
+      {
+        "table": 1,
+        "column": -1,
+        "header": "Qwen3.6-35B-A3B",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "Qwen3.5-397B-A17B",
+    "lab": "Qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md",
+    "raw": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B/resolve/8472618112abcbd45acbcdc58436aff4233c23f7/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": -1,
+        "header": "Qwen3.5-397B-A17B",
+        "label": 0
+      },
+      {
+        "table": 1,
+        "column": -1,
+        "header": "Qwen3.5-397B-A17B",
+        "label": 0
+      }
+    ]
+  },
+  {
+    "id": "Qwen3-235B-A22B-Thinking-2507",
+    "lab": "Qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md",
+    "raw": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/resolve/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": -1,
+        "header": "Qwen3-235B-A22B-Thinking-2507",
+        "label": 0
+      }
+    ]
+  }
+]

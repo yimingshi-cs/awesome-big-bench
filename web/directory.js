@@ -1,7 +1,12 @@
 // Filters and global date order can be shared. The default never collapses editions.
 function initDirectory(){
   let domain='All domains',scope='featured',ballotView=false,routeID=0,pendingEntry=null;
-  const chosen=new Set(featured);
+  const chosen=new Set(featured),report=$('#release-filter');
+  for(const lab of ['Z.ai','Moonshot AI','DeepSeek','Qwen']){
+    const g=el('optgroup');g.label=lab;
+    for(const [id,s] of Object.entries(releaseCards))if(s.lab===lab)g.append(new Option(s.name,id));
+    report.append(g);
+  }
   const security=new Set(['cwe-bench-v2','sec-bench-pro','webexploitbench-v12','cyberseceval']);
   const inDomain=(x,d)=>d==='All domains'||(d==='Cybersecurity'?security.has(x.slug):x.domain===d);
   const available=['All domains',...domains,'Cybersecurity'],domButtons=new Map();
@@ -29,6 +34,7 @@ function initDirectory(){
   const order=$('#directory-order'),state=()=>{
     const p=new URLSearchParams(),q=$('#query').value.trim();
     if(ballotView)p.set('ballot','1');
+    if(report.value)p.set('report',report.value);
     if(domain!=='All domains')p.set('domain',domain);
     if(q)p.set('q',q);
     if(scope==='all'||q)p.set('scope',scope);
@@ -42,11 +48,14 @@ function initDirectory(){
   }
   $('#mobile-domain').onchange=e=>choose(e.target.value);
   $('#query').oninput=()=>{routeID++;if($('#query').value.trim())scope='all';state();draw();};
+  report.onchange=()=>{routeID++;scope='all';state();draw();};
   for(const id of ['all','featured'])$('#scope-'+id).onclick=()=>{routeID++;scope=id;state();draw();};order.onchange=()=>{state();draw();};
   const cmp=new Intl.Collator('en',{numeric:true,sensitivity:'base'});
   function recent(a,b){return b.date.localeCompare(a.date)||(b.edition_order||0)-(a.edition_order||0)||cmp.compare(b.display_name,a.display_name);}
   function grouped(a,b){return domains.indexOf(a.domain)-domains.indexOf(b.domain)||cmp.compare(a.series,b.series)||(b.edition_order&&a.edition_order?b.edition_order-a.edition_order:0)||recent(a,b);}
   function draw(){
+    const original=$('#report-original');original.hidden=!report.value;
+    if(report.value)original.href=releaseCards[report.value].url;else original.removeAttribute('href');
     const query=searchText($('#query').value),words=query.split(/\s+/).filter(Boolean),host=$('#entries');host.replaceChildren();
     $('#mobile-domain').value=domain;for(const [d,b] of domButtons)setPressed(b,d===domain);
     syncScope();
@@ -57,7 +66,7 @@ function initDirectory(){
       });
       return;
     }
-    const candidates=pool(), counts=Object.fromEntries(available.map(d=>[d,candidates.filter(x=>inDomain(x,d)).length]));
+    const candidates=pool().filter(x=>!report.value || Object.hasOwn(x.modelCards||{},report.value)), counts=Object.fromEntries(available.map(d=>[d,candidates.filter(x=>inDomain(x,d)).length]));
     for(const [d,b] of domButtons){
       b.lastChild.textContent=counts[d];
       const opt=[...$('#mobile-domain').options].find(o=>o.value===d);opt.textContent=displayDomain(d)+' ('+counts[d]+')';
@@ -74,8 +83,9 @@ function initDirectory(){
     if(!found.length){
       const actions=el('div',null,'links empty-actions');
       const add=button(T('Add it with your agent'),()=>showContribution(query?T('Directory search with no matching results: ')+$('#query').value.trim():'',add,'add'),'action');
-      actions.append(add,button(T('Clear filters'),()=>choose('All domains'),'subtle'));
-      host.append(el('p',T('No matching benchmarks.'),'small'),actions);return;
+      if(!report.value)actions.append(add);
+      actions.append(button(T('Clear filters'),()=>{report.value='';choose('All domains');},'subtle'));
+      host.append(el('p',T(report.value?'No linked editions match these filters.':'No matching benchmarks.'),'small'),actions);return;
     }
     const t=el('table',null,'directory-table');t.setAttribute('aria-label',T('Benchmark directory'));const head=t.createTHead().insertRow();
     for(const label of ['Benchmark','Task','Input','Release date']){
@@ -116,6 +126,8 @@ function initDirectory(){
     pendingEntry=entry?{id,slug:entry}:null;
     ballotView=params.get('ballot')==='1';
     scope=params.get('scope')==='featured'?'featured':(params.get('scope')==='all'||params.get('q')||entry&&!chosen.has(entry))?'all':'featured';
+    report.value=Object.hasOwn(releaseCards,params.get('report'))?params.get('report'):'';
+    if(report.value && !params.has('scope'))scope='all';
     // A specifically linked historical entry must still resolve when a shared
     // link also retains a Featured filter.
     if(entry&&!recordsById.has(entry))scope='all';

@@ -133,3 +133,57 @@ MM-Vet,mm-vet,2023-08-04,https://arxiv.org/abs/2308.02490v1,,,Multimodal,,,,,ver
 HallusionBench,hallusionbench,2023-10-23,https://arxiv.org/abs/2310.14566v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
 AIME 2024,aime-2024,2025-01-23,https://huggingface.co/datasets/HuggingFaceH4/aime_2024/commit/58e32b4b387f34192acdacbdf602510c459a6525,,,Reasoning,,,,,verified,"Date of the cited dataset upload, not the exam date or the first model result."
 AIME 2025,aime-2025,2025-05-14,https://huggingface.co/datasets/MathArena/aime_2025/commit/67d1e87ac83090071842a6ee8b860c438cc07b9b,,,Reasoning,,,,,verified,"Date of the cited dataset upload, not the exam date or the first model result."
+BrowseComp-ZH,browsecomp-zh,2025-04-27,https://arxiv.org/abs/2504.19314v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+WideSearch,widesearch,2025-08-11,https://arxiv.org/abs/2508.07999v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+BabyVision,babyvision,2026-01-10,https://arxiv.org/abs/2601.06521v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+SuperGPQA,supergpqa,2025-02-20,https://arxiv.org/abs/2502.14739v1,,,Reasoning,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+IFBench,ifbench,2025-07-03,https://arxiv.org/abs/2507.02833v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+IMO-AnswerBench,imo-answerbench,2025-11-03,https://arxiv.org/abs/2511.01846v1,,,Reasoning,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+NL2Repo-Bench,nl2repo-bench,2025-12-14,https://arxiv.org/abs/2512.12730v1,,,Coding,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MCPMark,mcpmark,2025-09-28,https://arxiv.org/abs/2509.24002v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MCP-Universe,mcp-universe,2025-08-20,https://arxiv.org/abs/2508.14704v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+SkillsBench,skillsbench,2026-02-13,https://arxiv.org/abs/2602.12670v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+ResearchRubrics,researchrubrics,2025-11-10,https://arxiv.org/abs/2511.07685v1,,,AutoResearch,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+VitaBench,vitabench,2025-09-30,https://arxiv.org/abs/2509.26490v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+DeepPlanning,deepplanning,2026-01-26,https://arxiv.org/abs/2601.18137v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+Multi-SWE-bench,multi-swe-bench,2025-04-03,https://arxiv.org/abs/2504.02605v1,,,Coding,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+Chinese-SimpleQA,chinese-simpleqa,2024-11-11,https://arxiv.org/abs/2411.07140v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MMLU-Redux,mmlu-redux,2024-06-06,https://arxiv.org/abs/2406.04127v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+CMMLU,cmmlu,2023-06-15,https://arxiv.org/abs/2306.09212v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+FRAMES,frames,2024-09-19,https://arxiv.org/abs/2409.12941v1,,,Reasoning,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+BBEH,bbeh,2025-02-26,https://arxiv.org/abs/2502.19187v1,,,Reasoning,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+WritingBench,writingbench,2025-03-07,https://arxiv.org/abs/2503.05244v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+LongVideoBench,longvideobench,2024-07-22,https://arxiv.org/abs/2407.15754v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MLVU,mlvu,2024-06-06,https://arxiv.org/abs/2406.04264v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MMVU,mmvu,2025-01-21,https://arxiv.org/abs/2501.12380v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MATH-Vision,math-vision,2024-02-22,https://arxiv.org/abs/2402.14804v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+DynaMath,dynamath,2024-10-29,https://arxiv.org/abs/2411.00836v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+We-Math,we-math,2024-07-01,https://arxiv.org/abs/2407.01284v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+CC-OCR,cc-ocr,2024-12-03,https://arxiv.org/abs/2412.02210v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MMLongBench-Doc,mmlongbench-doc,2024-07-01,https://arxiv.org/abs/2407.01523v1,,,Long-context & Memory,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+CV-Bench,cv-bench,2024-06-24,https://arxiv.org/abs/2406.16860v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+FinSearchComp,finsearchcomp,2025-09-16,https://arxiv.org/abs/2509.13160v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+PolyMath,polymath,2025-04-25,https://arxiv.org/abs/2504.18428v1,,,Reasoning,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MMLU-ProX,mmlu-prox,2025-03-13,https://arxiv.org/abs/2503.10497v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MultiLoKo,multiloko,2025-04-14,https://arxiv.org/abs/2504.10356v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+WorldVQA,worldvqa,2026-01-28,https://arxiv.org/abs/2602.02537v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+OJBench,ojbench,2025-06-19,https://arxiv.org/abs/2506.16395v1,,,Coding,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+SWE-Marathon,swe-marathon,2026-06-05,https://arxiv.org/abs/2606.07682v1,,,Coding,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+EmbSpatial-Bench,embspatial-bench,2024-06-09,https://arxiv.org/abs/2406.05756v1,,,Embodied,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+LingoQA,lingoqa,2023-12-21,https://arxiv.org/abs/2312.14115v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+CMATH,cmath,2023-06-29,https://arxiv.org/abs/2306.16636v1,,,Reasoning,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+SimpleVQA,simplevqa,2025-02-18,https://arxiv.org/abs/2502.13059v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+PerceptionBench,perceptionbench,2026-07-27,https://arxiv.org/abs/2607.24957v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+BFCL V3,bfcl-v3,2024-09-19,https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html,,,CUA,,,,,verified,Date of the cited public methodology note.
+BFCL V4,bfcl-v4,2025-07-17,https://gorilla.cs.berkeley.edu/blogs/16_bfcl_v4_memory.html,,,CUA,,,,,verified,Date of the cited public methodology note.
+AA-LCR,aa-lcr,2025-08-05,https://artificialanalysis.ai/articles/announcing-aa-lcr,,,Long-context & Memory,,,,,verified,Date of the cited public methodology note.
+Arena-Hard v2.0,arena-hard-v2,2025-04-23,https://github.com/Arena-OSS/arena-hard-auto,,,General,,,,,verified,Date in the maintainers’ v2.0 release announcement.
+AlpacaEval 2.0,alpacaeval-2,2024-04-06,https://arxiv.org/abs/2404.04475v1,,,General,,,,,verified,"The length-controlled evaluation paper documents the suite by this date, not its launch date."
+AIME 2026,aime-2026,2026-02-13,https://huggingface.co/datasets/MathArena/aime_2026/commit/03fcf65cc5b0ebfdaa5f8f2154e5a9fb36deb989,,,Reasoning,,,,,verified,"Date of a public MathArena dataset upload, not the competition date."
+HMMT Feb 2025,hmmt-feb-2025,2025-04-16,https://huggingface.co/datasets/MathArena/hmmt_feb_2025/commit/c16a42a086aaa7db4044727ebaeef4afe61018c6,,,Reasoning,,,,,verified,"Date of a public MathArena dataset upload, not the competition date."
+HMMT Nov 2025,hmmt-nov-2025,2025-11-17,https://huggingface.co/datasets/MathArena/hmmt_nov_2025/commit/72c8b6225983ed26478c09b547b8b8b82056f5bc,,,Reasoning,,,,,verified,"Date of a public MathArena dataset upload, not the competition date."
+HMMT Feb 2026,hmmt-feb-2026,2026-02-19,https://huggingface.co/datasets/MathArena/hmmt_feb_2026/commit/afb530af5fc8c9f80f0a3057b0a6584b10296ee8,,,Reasoning,,,,,verified,"Date of a public MathArena dataset upload, not the competition date."
+Seal-0,seal-0,2025-06-01,https://arxiv.org/abs/2506.01062v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+CLUEWSC,cluewsc,2020-04-13,https://arxiv.org/abs/2004.05986v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+Claw-Eval,claw-eval,2026-04-07,https://arxiv.org/abs/2604.06132v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+JobBench,jobbench,2026-05-25,https://arxiv.org/abs/2605.26329v1,,,General,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.

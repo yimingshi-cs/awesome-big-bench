@@ -72,6 +72,20 @@ const server=http.createServer((req,res)=>{
       await page.locator('.directory-name[data-slug="osworld"]').click();
       await page.locator('.score-rule').waitFor();
       assert.equal(await page.locator('#cell-title').innerText(),'OSWorld');
+      await page.locator('#cell-dialog .close').click();
+      await page.locator('#query').fill('');await page.selectOption('#release-filter','Kimi-K3.1-Pro');
+      await page.locator('.directory-name[data-slug="babyvision"]').waitFor();
+      assert.ok(page.url().includes('report=Kimi-K3.1-Pro'));
+      assert.ok((await page.locator('#report-original').getAttribute('href')).includes('moonshotai/Kimi-K3.1-Pro/blob/'));
+      assert.ok((await page.locator('header .language-switch').evaluate(a=>{a.dispatchEvent(new Event('focusin',{bubbles:true}));return a.href})).includes('report=Kimi-K3.1-Pro'));
+      await page.locator('.directory-name[data-slug="babyvision"]').click();await page.locator('.model-cards summary').click();
+      assert.ok((await page.locator('.model-cards a').filter({hasText:'Kimi-K3.1-Pro'}).getAttribute('href')).includes('#L'));
+      await page.locator('#cell-dialog .close').click();
+      await page.selectOption('#release-filter','GLM-5.3');await page.locator('.directory-name[data-slug="nl2repo-bench"]').waitFor();
+      assert.equal(await page.locator('.directory-name[data-slug="babyvision"]').count(),0);
+      await page.locator('#query').fill('no-such-test');await page.locator('#entries .empty-actions').waitFor();
+      assert.equal(await page.locator('#entries .empty-actions .action').count(),0);
+      await page.locator('#entries .empty-actions button').click();await page.locator('.directory-name[data-slug="babyvision"]').waitFor();assert.equal(await page.locator('#release-filter').inputValue(),'');
       assert.deepEqual(errors,[]);await ctx.close();
     }
     const p=await browser.newPage();await p.context().setOffline(true);await p.goto('file://'+path.join(docs,'offline/awesome-big-bench-zh.html')+'#browse?entry=osworld');
