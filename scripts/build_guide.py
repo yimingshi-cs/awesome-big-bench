@@ -199,11 +199,18 @@ def render():
     for key in restricted:
         evidence['reports'][key]=[{a:(v.split('#')[0] if a=='release_url' else v) for a,v in r.items()
                                    if a not in ('location','qualifier')} for r in evidence['reports'][key]]
+    retired=json.loads((ROOT/'data/directory-retirements.json').read_text())
+    # Include exact, explicitly matched curated editions alongside a generic report reference.
+    for selector in matches:
+        slug=selector.get('catalog')
+        ids=placements.get(selector['family'])
+        if ids is not None and slug in evidence['catalog'] and slug not in ids:
+            ids.append(slug)
     out=io.StringIO(newline='');writer=csv.writer(out,lineterminator='\n')
     writer.writerow(['reported_family','directory_entries','directory_slugs','profile'])
     for f,slugs in sorted(placements.items(),key=lambda it:it[0].casefold()):
         writer.writerow([f,'; '.join(directory[k]['display_name'] for k in slugs),'; '.join(slugs),
-                         'release reference' if all(directory[k]['origin']=='report' for k in slugs) else 'task or edition'])
+                         'archive only' if all(k in retired for k in slugs) else 'release reference' if all(directory[k]['origin']=='report' for k in slugs) else 'task or edition'])
     directory_coverage=out.getvalue()
     guidance = json.loads((ROOT/'data/reading_notes.json').read_text())
     for slug, note in guidance.items():
@@ -249,7 +256,18 @@ def render():
     for pair, ids in ballot_targets.items():
         if not isinstance(ids,list) or not ids or len(ids)!=len(set(ids)) or not set(ids)<=directory.keys():
             raise ValueError(f'Invalid edition choice for {pair}: {ids}')
-    payload = dict(mapBallots=ballot_targets,votingPicks=voting_picks,featured=pick_ids,ballotConfig=ballot_config,agentPrompt=agent_prompt,readingNotes=guidance,repo=REPO,domains=DOMAINS,nameGroups=groups,fieldLandmarks=landmarks,
+    if not set(retired)<=directory.keys() or not set(retired.values())<={'internal-suite','edition-range'}:
+        raise ValueError('Invalid directory retirement or reason')
+    public_links=set(placed)|set(pick_ids)|set(voting_picks)|set(catalog_cells.values())
+    for targets in [ballot_targets,groups['relatedCatalog']]:
+        public_links.update(slug for ids in targets.values() for slug in ids)
+    if public_links.intersection(retired):
+        raise ValueError('Retired edition is still promoted on the site')
+    # Membership in the original round, not publication in the directory,
+    # determines whether a retired edition still accepts edits in this campaign.
+    opening_file=ROOT/'vote-service/rounds'/(ballot_config['id']+'.json')
+    opening_ids=set(json.loads(opening_file.read_text())) if opening_file.exists() else set()
+    payload = dict(directoryArchive=retired,roundArchive=sorted(opening_ids.intersection(retired)),mapBallots=ballot_targets,votingPicks=voting_picks,featured=pick_ids,ballotConfig=ballot_config,agentPrompt=agent_prompt,readingNotes=guidance,repo=REPO,domains=DOMAINS,nameGroups=groups,fieldLandmarks=landmarks,
                    mapEvidence=evidence,mapCatalog=catalog_cells,marks=marks,catalog=[{k:x[k] for k in directory_fields if k in x} for x in directory.values()],names=names,months=months)
     scripts = ('language.js','app.js','parts.js','ballot.js','voting.js','cards.js','contribute.js','directory.js','names.js','trends.js','route.js')
     app = '\n'.join((ROOT/'web'/name).read_text() for name in scripts)
@@ -261,7 +279,7 @@ def render():
     html=html.replace('/* MARK */',mark).replace('/* MARK_URI */',mark_uri).replace('/* FONT */',font)
     html=html.replace('</head>','<!-- Bundled font notice:\n'+font_license.replace('--','—')+'\n-->\n</head>')
     localized_pages = editions(ROOT, html, payload)
-    outputs={**render_readmes(ROOT,payload,cat_rows,mark,md,link), **localized_pages}
+    outputs={**render_readmes(ROOT,payload,[r for r in cat_rows if r['slug'] not in retired],mark,md,link), **localized_pages}
     def slug(v):
         return 'squared' if v=='²' else re.sub(r'[^a-z0-9]+','-',v.lower()).strip('-')
     for prefix in prefixes:

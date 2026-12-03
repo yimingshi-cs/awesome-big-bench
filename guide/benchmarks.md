@@ -14,10 +14,10 @@ Benchmarks in the same field can ask a model to do very different things. Start 
 
 ## Field tables
 
-The tables describe 128 benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](https://yiming-shi.com/awesome-big-bench/#directory) opens on 63 editor’s picks. [All 637 entries](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) also include historical editions and evaluations cited in model releases.
+The tables describe 134 benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](https://yiming-shi.com/awesome-big-bench/#directory) opens on 67 editor’s picks. [All 637 entries](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) also include historical editions and evaluations cited in model releases.
 
 <a name="domain-coding"></a><a name="coding"></a>
-### Coding · 19
+### Coding · 20
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -27,6 +27,7 @@ The tables describe 128 benchmarks. Each name links to the original paper or pro
 | [HumanEval](<https://github.com/openai/human-eval>) | Python function signature, docstring and examples | Function implementation | [Unit-test success, summarized as pass@k](<https://github.com/openai/human-eval>) |
 | [MBPP](<https://github.com/google-research/google-research/tree/master/mbpp>) | Short Python task description and test assertions | Python program implementing the requested behavior | [Generated code run against unit tests](<https://arxiv.org/abs/2108.07732v1>) |
 | [CodeContests](<https://github.com/google-deepmind/code_contests>) | Programming problem with input/output specification | Complete runnable program | [Program output checked on test cases](<https://github.com/google-deepmind/code_contests>) |
+| [DS-1000](<https://arxiv.org/abs/2211.11501v1>) | A data science question with code context | A Python code snippet | [Run the supplied tests and applicable code constraints; report pass rates under the stated sampling setting.](<https://github.com/xlang-ai/DS-1000>) |
 | [EvalPlus](<https://evalplus.github.io/>) | Python synthesis prompts from the underlying benchmark | Python function implementations | [Pass@k under expanded functional test suites](<https://arxiv.org/abs/2305.01210v1>) |
 | [BIRD](<https://bird-bench.github.io/>) | Database, schema, question and external knowledge | Executable SQL query | [Execution accuracy and efficiency of correct queries](<https://arxiv.org/abs/2305.03111v1>) |
 | [SWE-bench](<https://www.swebench.com/>) | Repository snapshot and corresponding GitHub issue | Patch to the repository | [Required issue-fixing and regression tests must pass](<https://github.com/SWE-bench/SWE-bench/blob/main/swebench/harness/grading.py>) |
@@ -69,7 +70,7 @@ The tables describe 128 benchmarks. Each name links to the original paper or pro
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=CUA&scope=all)
 
 <a name="domain-reasoning"></a><a name="reasoning"></a>
-### Reasoning · 12
+### Reasoning · 14
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -83,13 +84,15 @@ The tables describe 128 benchmarks. Each name links to the original paper or pro
 | [OlympiadBench](<https://arxiv.org/abs/2402.14008>) | Olympiad problem, sometimes with a diagram | Mathematical or physical answer; some problems request proof | [Reported automatic accuracy covers non-proof final answers](<https://arxiv.org/abs/2402.14008v1>) |
 | [GameBench](<https://github.com/Joshuaclymer/GameBench>) | Game rules and the current state; most are text, Hive can use an image | A move or action for the current turn | [Aggregate pairwise game outcomes with a Bradley–Terry rating model.](<https://arxiv.org/abs/2406.06613>) |
 | [FrontierMath](<https://epoch.ai/frontiermath>) | Original advanced mathematics problem | Numerical answer or specified mathematical object | [Verification script checks the answer or its properties](<https://epoch.ai/frontiermath/tiers-1-4/the-benchmark>) |
+| [AIME 2024](<https://huggingface.co/datasets/HuggingFaceH4/aime_2024>) | A competition mathematics problem in text | An integer from 0 to 999 | [Exact integer-answer accuracy. Report sample count and distinguish pass@1 from majority voting.](<https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/aime>) |
 | [ARC-AGI-2](<https://arcprize.org/blog/announcing-arc-agi-2-and-arc-prize-2025>) | Example input/output grid pairs and a test input | Predicted output grid | [Dimensions and every cell must match the target](<https://arxiv.org/pdf/2505.11831v1>) |
+| [AIME 2025](<https://huggingface.co/datasets/MathArena/aime_2025>) | A competition mathematics problem in text | An integer from 0 to 999 | [Exact integer-answer accuracy. Report sample count and distinguish pass@1 from majority voting.](<https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/aime>) |
 | [ARC-AGI-3](<https://arcprize.org/arc-agi/3>) | Observations from an unfamiliar interactive environment | Actions that reach the level goals | [Relative Human Action Efficiency (RHAE), using human action baselines](<https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf>) |
 
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=Reasoning&scope=all)
 
 <a name="domain-multimodal"></a><a name="multimodal"></a>
-### Multimodal · 13
+### Multimodal · 16
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -100,10 +103,13 @@ The tables describe 128 benchmarks. Each name links to the original paper or pro
 | [POPE](<https://arxiv.org/abs/2305.10355>) | Image and yes/no object-presence question | Yes or no | [Accuracy, precision, recall, F1 and yes-answer rate](<https://arxiv.org/abs/2305.10355v1>) |
 | [MME](<https://arxiv.org/abs/2306.13394>) | Image and paired yes/no questions | Yes or no for each question | [Per-question accuracy plus accuracy requiring both answers correct](<https://arxiv.org/abs/2306.13394v1>) |
 | [MMBench](<https://github.com/open-compass/MMBench>) | Image, question and rotating multiple-choice options | One answer per rotation | [Correct across every rotation in CircularEval](<https://arxiv.org/pdf/2307.06281v1>) |
+| [MM-Vet](<https://arxiv.org/abs/2308.02490v1>) | An image and an open-ended question | A free-form text answer | [An evaluator grades the answer against reference requirements with partial credit; report the evaluator and version.](<https://github.com/yuweihao/MM-Vet>) |
 | [MathVista](<https://mathvista.github.io/>) | Visual math problem and optional answer choices | Choice or free-form mathematical answer | [Extracted answer normalized and matched to reference](<https://arxiv.org/abs/2310.02255v1>) |
+| [HallusionBench](<https://arxiv.org/abs/2310.14566v1>) | A visual question and its image condition | A yes/no judgement | [Compare answers to reference labels and check consistency across the question and figure groups.](<https://github.com/tianyi-lab/HallusionBench>) |
 | [MMMU](<https://mmmu-benchmark.github.io/>) | College-level subject question and associated visuals | Selected option or open-ended answer | [Choice accuracy or rule-based open-answer matching](<https://arxiv.org/pdf/2311.16502v1>) |
 | [MVBench](<https://github.com/OpenGVLab/Ask-Anything/tree/main/video_chat2>) | Video clip and multiple-choice temporal question | Selected answer choice | [Answer accuracy across temporal tasks](<https://arxiv.org/abs/2311.17005v1>) |
 | [OCRBench](<https://github.com/Yuliang-Liu/MultimodalOCR>) | An image and a question or recognition instruction | A text answer or transcription | [Count answers accepted by the official evaluator across its task categories.](<https://arxiv.org/abs/2305.07895>) |
+| [MMStar](<https://arxiv.org/abs/2403.20330v1>) | An image, question and answer choices | One answer choice | [Accuracy overall and by visual capability; text-only controls are a separate diagnostic.](<https://github.com/MMStar-Benchmark/MMStar>) |
 | [Video-MME](<https://video-mme.github.io/>) | Video and multiple-choice question; optional audio or subtitles | One selected answer | [Answer accuracy, broken down by video duration](<https://arxiv.org/pdf/2405.21075v1>) |
 | [LifeEval](<https://arxiv.org/abs/2603.00490>) | First-person video segment and question | Answer to the video question | [Answers scored against annotated choices, by capability](<https://arxiv.org/html/2603.00490v1>) |
 

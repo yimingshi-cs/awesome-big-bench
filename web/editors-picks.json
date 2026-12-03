@@ -8,7 +8,8 @@
     "spider-1-0",
     "spider-2-0-lite",
     "gamecraft-bench",
-    "bigcodebench"
+    "bigcodebench",
+    "ds-1000"
   ],
   "CUA": [
     "webarena",
@@ -32,7 +33,8 @@
     "game-arena",
     "math-500",
     "scienceworld",
-    "gpqa-diamond"
+    "gpqa-diamond",
+    "aime-2025"
   ],
   "Multimodal": [
     "mmmu",
@@ -40,7 +42,9 @@
     "video-mme",
     "docvqa",
     "ocrbench",
-    "librispeech"
+    "librispeech",
+    "mmstar",
+    "hallusionbench"
   ],
   "Embodied": [
     "alfred",

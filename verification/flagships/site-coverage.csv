@@ -1,5 +1,4 @@
 reported_family,on_site,matched_entries,labs,release_count,example_release,report_url
-AIME,not listed,,OpenAI; Anthropic; Google,26,GPT-5.5 Instant,https://openai.com/index/gpt-5-5-instant/
 Virology Capabilities Test,not listed,,OpenAI; Anthropic; Google,23,GPT-6.2 Astra and Sol,https://deploymentsafety.openai.com/gpt-6-2-astra-sol
 HealthBench Professional,not listed,,OpenAI; Anthropic; Google,20,GPT-6.2 Astra and Sol,https://deploymentsafety.openai.com/gpt-6-2-astra-sol
 CoT-Control,not listed,,OpenAI; Anthropic; Google,18,GPT-6.2 Astra and Sol,https://deploymentsafety.openai.com/gpt-6-2-astra-sol
@@ -369,6 +368,7 @@ ZeroBench,not listed,,Google,1,Gemini 2.5 Pro,https://arxiv.org/html/2507.06261v
 GPQA,yes,GPQA,OpenAI; Anthropic; Google,43,GPT-6.2 Astra and Sol,https://deploymentsafety.openai.com/gpt-6-2-astra-sol
 SWE-bench,yes,SWE-bench; SWE-bench Verified,OpenAI; Anthropic; Google,35,Claude Fable 5.2 / Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2
 Humanity’s Last Exam,yes,Humanity's Last Exam; Humanity’s Last Exam,OpenAI; Anthropic; Google,28,Claude Fable 5.2 / Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2
+AIME,yes,AIME 2024; AIME 2025,OpenAI; Anthropic; Google,26,GPT-5.5 Instant,https://openai.com/index/gpt-5-5-instant/
 MMMU,yes,MMMU,OpenAI; Anthropic; Google,25,Claude Opus 4.5,https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf#page=33
 Terminal-Bench,yes,Terminal-Bench,OpenAI; Anthropic; Google,24,Claude Fable 5.2 / Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2
 OSWorld,yes,OSWorld,OpenAI; Anthropic; Google,23,Claude Fable 5.2 / Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2

@@ -118,6 +118,22 @@ const root=path.resolve(__dirname,'..'), docs=path.join(root,'docs'), prefix='/a
     await page.locator('.ending-links a').last().click();
     await page.locator('.directory-name[data-slug="ref-mcp-atlas"]').waitFor();
     assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM ballots').get().n,0);
+    // Delisting must not erase a frozen voter's old link or allow a second vote.
+    await open('#browse?scope=all&q=CursorBench');await page.locator('#entries .empty-actions').waitFor();
+    assert.equal(await page.locator('.directory-name[data-slug^="cursorbench"]').count(),0);
+    await page.locator('nav [data-page=vote]').click();await page.fill('#vote-query','CursorBench');
+    await page.locator('#vote-search button').click();
+    await page.locator('.directory-name[data-slug="cursorbench-4-1"]').click();
+    await page.locator('#cell-info [data-entry="cursorbench-4-1"]').waitFor();
+    assert.match(await page.locator('#cell-info').innerText(),/Archived|已退出公开目录/);
+    const legacy=page.locator('#cell-info .ballot-options button');
+    await legacy.nth(0).click();await page.waitForFunction(()=>document.querySelector('#cell-info button[aria-pressed=true]'));
+    await open('#browse?entry=cursorbench-4-1');
+    await page.waitForFunction(()=>document.querySelector('#cell-info button[aria-pressed=true]'));
+    await legacy.nth(1).click();await page.waitForFunction(()=>document.querySelectorAll('#cell-info .ballot-options button')[1]?.getAttribute('aria-pressed')==='true');
+    assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM ballots').get().n,1);
+    await legacy.nth(2).click();await page.waitForFunction(()=>document.querySelector('#cell-info .ballot-remove')?.hidden);
+    assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM ballots').get().n,0);
     // A reload with a genuinely empty cache. One failed automatic retry, then
     // successful manual Retry, must still open the requested non-featured edition.
     optionalIndexFailures=2;indexRequests=0;

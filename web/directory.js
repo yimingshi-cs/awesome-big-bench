@@ -1,6 +1,6 @@
 // Filters and global date order can be shared. The default never collapses editions.
 function initDirectory(){
-  let domain='All domains',scope='featured',routeID=0,pendingEntry=null;
+  let domain='All domains',scope='featured',ballotView=false,routeID=0,pendingEntry=null;
   const chosen=new Set(featured);
   const security=new Set(['cwe-bench-v2','sec-bench-pro','webexploitbench-v12','cyberseceval']);
   const inDomain=(x,d)=>d==='All domains'||(d==='Cybersecurity'?security.has(x.slug):x.domain===d);
@@ -19,10 +19,16 @@ function initDirectory(){
     return loading;
   }
 
-  function pool(){return scope==='featured'?catalog.filter(x=>chosen.has(x.slug)):catalog;}
-  function syncScope(){for(const id of ['featured','all'])setPressed($('#scope-'+id),scope===id);}
+  function pool(){
+    if(scope==='featured')return catalog.filter(x=>chosen.has(x.slug));
+    return catalog.filter(x=>!Object.hasOwn(directoryArchive,x.slug)||(ballotView&&roundArchive.includes(x.slug)));
+  }
+  function syncScope(){
+    $('#scope-all').textContent=T(ballotView?'All ballot editions':'All entries');
+    for(const id of ['featured','all'])setPressed($('#scope-'+id),scope===id);}
   const order=$('#directory-order'),state=()=>{
     const p=new URLSearchParams(),q=$('#query').value.trim();
+    if(ballotView)p.set('ballot','1');
     if(domain!=='All domains')p.set('domain',domain);
     if(q)p.set('q',q);
     if(scope==='all'||q)p.set('scope',scope);
@@ -108,6 +114,7 @@ function initDirectory(){
   return params=>{
     const id=++routeID,entry=params.get('entry');
     pendingEntry=entry?{id,slug:entry}:null;
+    ballotView=params.get('ballot')==='1';
     scope=params.get('scope')==='featured'?'featured':(params.get('scope')==='all'||params.get('q')||entry&&!chosen.has(entry))?'all':'featured';
     // A specifically linked historical entry must still resolve when a shared
     // link also retains a Featured filter.

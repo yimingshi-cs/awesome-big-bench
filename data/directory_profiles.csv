@@ -127,3 +127,9 @@ math-500,MATH,Text,paper
 alfworld,ALFWorld,Text / Image,paper
 appworld,AppWorld,Text,paper
 scienceworld,ScienceWorld,Text,paper
+ds-1000,DS-1000,Text,paper
+mmstar,MMStar,Text + Image,paper
+mm-vet,MM-Vet,Text + Image,paper
+hallusionbench,HallusionBench,Text + Image,paper
+aime-2024,AIME,Text,public_record
+aime-2025,AIME,Text,public_record

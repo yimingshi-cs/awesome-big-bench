@@ -127,3 +127,9 @@ MATH-500,math-500,2023-05-31,https://arxiv.org/abs/2305.20050v1,,,Reasoning,,,,,
 ALFWorld,alfworld,2020-10-08,https://arxiv.org/abs/2010.03768v1,,,Embodied,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
 AppWorld,appworld,2024-07-26,https://arxiv.org/abs/2407.18901v1,,,CUA,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
 ScienceWorld,scienceworld,2022-03-14,https://arxiv.org/abs/2203.07540v1,,,Reasoning,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+DS-1000,ds-1000,2022-11-18,https://arxiv.org/abs/2211.11501v1,,,Coding,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MMStar,mmstar,2024-03-29,https://arxiv.org/abs/2403.20330v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+MM-Vet,mm-vet,2023-08-04,https://arxiv.org/abs/2308.02490v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+HallusionBench,hallusionbench,2023-10-23,https://arxiv.org/abs/2310.14566v1,,,Multimodal,,,,,verified,Date of the first arXiv submission of the paper describing this evaluation.
+AIME 2024,aime-2024,2025-01-23,https://huggingface.co/datasets/HuggingFaceH4/aime_2024/commit/58e32b4b387f34192acdacbdf602510c459a6525,,,Reasoning,,,,,verified,"Date of the cited dataset upload, not the exam date or the first model result."
+AIME 2025,aime-2025,2025-05-14,https://huggingface.co/datasets/MathArena/aime_2025/commit/67d1e87ac83090071842a6ee8b860c438cc07b9b,,,Reasoning,,,,,verified,"Date of the cited dataset upload, not the exam date or the first model result."

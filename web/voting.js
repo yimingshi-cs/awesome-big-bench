@@ -12,7 +12,7 @@ voteField.onchange=()=>{
 };
 $('#vote-search').onsubmit=e=>{
   e.preventDefault();const q=$('#vote-query').value.trim();
-  location.hash='browse?'+new URLSearchParams(q?{scope:'all',q}:{scope:'all'});
+  location.hash='browse?'+new URLSearchParams({scope:'all',ballot:'1',...(q?{q}:{})});
 };
 function leaveVotingPage(){
   if(!voteVisit)return;
@@ -22,7 +22,7 @@ function showVotingPage(params){
   leaveVotingPage();
   const visit={timer:null}, list=$('#vote-list'), status=$('#vote-round'), slots=[];
   voteVisit=visit;
-  const find=link(T('Search all {n} editions →',{n:catalogSize}),'#browse?scope=all&focus=search','vote-jump');
+  const find=link(T('Search all {n} editions →',{n:catalogSize+roundArchive.length}),'#browse?scope=all&ballot=1&focus=search','vote-jump');
   const tools=$('.vote-tools');tools.querySelector('.vote-jump')?.remove();tools.append(find);
   voteField.replaceChildren(new Option(T('All fields'),''));
   const rows=votingPicks.map(id=>recordsById.get(id));

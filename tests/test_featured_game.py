@@ -12,7 +12,7 @@ class FeaturedAndGame(unittest.TestCase):
     def test_reading_list_is_an_explicit_subset_and_full_catalog_is_preserved(self):
         featured=self.full['featured']
         self.assertTrue(0<len(featured)<self.full['catalogSize'])
-        self.assertEqual(self.full['catalogSize'],len(self.c))
+        self.assertEqual(self.full['catalogSize'],len(self.c.keys()-self.full['directoryArchive'].keys()))
         self.assertEqual(featured,self.zh['featured'])
         self.assertEqual({self.c[k]['domain'] for k in featured},set(self.full['domains']))
         self.assertTrue({'webvoyager','mteb','ocrbench','librispeech','rlbench','c-eval','spider-1-0','spider-2-0-lite'}<=set(featured))

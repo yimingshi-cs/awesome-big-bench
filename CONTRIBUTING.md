@@ -65,3 +65,5 @@ The comparison table and source details take inspiration from [Awesome CUA](http
 The original bench-and-grid mark is shared by the site and repository. Its mint/ink palette draws on [Dots Studio](https://studio.dots.ai/); [Manrope](web/assets/README.md) is locally bundled under the SIL OFL. No Dots artwork or trial fonts are used.
 
 The web and offline editions default to dark from 21:00 until 07:00 in the reader’s local time. The navigation appearance control can override or restore this schedule. Keep text and chart colors theme-aware; use the same Playwright environment to run `node tests/appearance.cjs` after changing visual styles.
+
+For editorial removals, see the [opening-cohort audit](verification/curation/opening-631-2026-12-03.md). Record a checkable exclusion reason in `data/directory-retirements.json`; remove promotional shortcuts, not release history, stable card IDs or votes. Featured and All entries both exclude retired editions. The separate ballot view retains any retired edition already in its frozen cohort.

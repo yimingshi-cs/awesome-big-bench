@@ -16,5 +16,7 @@
   {"family":"ARC-AGI","landmark":"arc-agi-3","versionPattern":"^ARC[- ]AGI[- ]3(?:$|[ (])"},
   {"family":"FrontierMath","landmark":"frontiermath"},
   {"family":"GraphWalks","landmark":"graphwalks"},
-  {"family":"SEC-bench Pro","landmark":"sec-bench-pro"}
+  {"family":"SEC-bench Pro","landmark":"sec-bench-pro"},
+  {"family": "AIME", "catalog": "aime-2024", "versionPattern": "^AIME\\s*(?:20|['‘’])24(?:$|\\s*\\()"},
+  {"family": "AIME", "catalog": "aime-2025", "versionPattern": "^AIME\\s*(?:20|['‘’])25(?:$|\\s*\\()"}
 ]

@@ -43,15 +43,15 @@ Aider Polyglot,Aider Polyglot,not listed,,Google,3,https://arxiv.org/html/2507.0
 Aider Polyglot,Aider polyglot (diff),not listed,,OpenAI,1,https://openai.com/index/introducing-gpt-5-for-developers/
 Aider Polyglot,Aider’s polyglot: diff,not listed,,OpenAI,1,https://openai.com/index/gpt-4-1/
 Aider Polyglot,Aider’s polyglot: whole,not listed,,OpenAI,1,https://openai.com/index/gpt-4-1/
-AIME,AIME,not listed,,Google,1,https://x.com/demishassabis/status/1881844417746632910
-AIME,AIME '24,not listed,,OpenAI,1,https://openai.com/index/gpt-4-1/
-AIME,AIME 2024,not listed,,OpenAI; Anthropic; Google,7,https://help.openai.com/en/articles/9624314-model-release-notes
-AIME,AIME 2024 (no tools),not listed,,OpenAI,1,https://openai.com/index/introducing-o3-and-o4-mini/
-AIME,AIME 2024 (pass @1),not listed,,OpenAI,1,https://openai.com/index/o1-and-new-tools-for-developers/
-AIME,AIME 2025,not listed,,OpenAI; Anthropic; Google,13,https://openai.com/index/gpt-5-5-instant/
-AIME,AIME 2025 (no tools),not listed,,OpenAI,3,https://openai.com/index/introducing-gpt-5-2/
-AIME,AIME ‘24 (math),not listed,,OpenAI,1,https://openai.com/index/introducing-gpt-4-5/
-AIME,AIME ’25 (no tools),not listed,,OpenAI,1,https://openai.com/index/introducing-gpt-5-for-developers/
+AIME,AIME,another edition in family,AIME 2024; AIME 2025,Google,1,https://x.com/demishassabis/status/1881844417746632910
+AIME,AIME '24,linked family / different label,AIME 2024,OpenAI,1,https://openai.com/index/gpt-4-1/
+AIME,AIME 2024,listed name,AIME 2024,OpenAI; Anthropic; Google,7,https://help.openai.com/en/articles/9624314-model-release-notes
+AIME,AIME 2024 (no tools),linked family / different label,AIME 2024,OpenAI,1,https://openai.com/index/introducing-o3-and-o4-mini/
+AIME,AIME 2024 (pass @1),linked family / different label,AIME 2024,OpenAI,1,https://openai.com/index/o1-and-new-tools-for-developers/
+AIME,AIME 2025,listed name,AIME 2025,OpenAI; Anthropic; Google,13,https://openai.com/index/gpt-5-5-instant/
+AIME,AIME 2025 (no tools),linked family / different label,AIME 2025,OpenAI,3,https://openai.com/index/introducing-gpt-5-2/
+AIME,AIME ‘24 (math),linked family / different label,AIME 2024,OpenAI,1,https://openai.com/index/introducing-gpt-4-5/
+AIME,AIME ’25 (no tools),linked family / different label,AIME 2025,OpenAI,1,https://openai.com/index/introducing-gpt-5-for-developers/
 AMC,AMC 10,not listed,,OpenAI,1,https://arxiv.org/pdf/2303.08774v1
 AMC,AMC 12,not listed,,OpenAI; Anthropic,2,https://assets.claude.com/c6a80a657af445f40e31afac050f3bf76d3b1404.pdf#page=7
 AMC 2022–23,AMC 2022–23,not listed,,Google,1,https://arxiv.org/html/2403.05530v5

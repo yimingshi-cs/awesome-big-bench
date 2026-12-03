@@ -74,6 +74,12 @@ function catalogCard(x,n=null){
   if(mark){const signature=el('div',null,'card-signature');signature.append(markImage(mark));header.prepend(signature);}
   const when=el('div',null,'card-date');when.append(dateLink(x));top.append(when);
   box.append(header);
+  if(Object.hasOwn(directoryArchive,x.slug)){
+    const archived=el('p',T(directoryArchive[x.slug]==='internal-suite'?
+      'Archived: the publisher describes this as an internal evaluation.':
+      'Archived: this record spans multiple versions, not one scoring protocol.'),'small');
+    box.append(archived);
+  }
   let protocol=null;
   if(x.origin!=='report'){
     protocol=el('dl',null,'task-pair');
@@ -91,7 +97,7 @@ function catalogCard(x,n=null){
     for(const record of nameGroups.secondarySources[pair]){const item=el('p');item.append(link(zh?record.zh:record.en,record.url,'related-use'));more.append(item);}
     box.append(more);
   }
-  box.append(benchmarkBallot(x,ballotConfig));
+  if(!Object.hasOwn(directoryArchive,x.slug)||roundArchive.includes(x.slug))box.append(benchmarkBallot(x,ballotConfig));
   reportDetails(box,mapEvidence.catalog[x.slug],'Release reports');
   box.append(sourceNotes(x,n,x.primary_url,guide,protocol));
   box.append(cardFooter(link(x.origin==='report'?T(x.protocol_url?'Protocol source':'Release evidence'):(guide?.action||T('Original source')),x.primary_url),contributionButton(x,n)));

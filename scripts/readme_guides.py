@@ -156,7 +156,7 @@ def render_readmes(root, payload, cat_rows, _mark, md, link):
     labels=json.loads((root/'web/locale/ui.zh.json').read_text())
     outputs={}
     counts={'COMBINATIONS':len(payload['names']),'TAKEN':sum(n['status']=='used' for n in payload['names']),
-            'COUNT':len(cat_rows),'FEATURED':len(payload['featured']),'DIRECTORY_COUNT':len(payload['catalog'])}
+            'COUNT':len(cat_rows),'FEATURED':len(payload['featured']),'DIRECTORY_COUNT':len(payload['catalog'])-len(payload['directoryArchive'])}
     for zh in (False, True):
         site='https://yiming-shi.com/awesome-big-bench/'+('zh/' if zh else '')
         sections=[]

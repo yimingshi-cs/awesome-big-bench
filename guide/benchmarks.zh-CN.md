@@ -14,10 +14,10 @@
 
 ## 分领域对照表
 
-这里整理了 128 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](https://yiming-shi.com/awesome-big-bench/zh/#directory)默认展示 63 条精选；[全部 637 条记录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
+这里整理了 134 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](https://yiming-shi.com/awesome-big-bench/zh/#directory)默认展示 67 条精选；[全部 637 条记录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
 
 <a name="domain-coding"></a><a name="coding"></a>
-### 编程 · 19
+### 编程 · 20
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -27,6 +27,7 @@
 | [HumanEval](<https://github.com/openai/human-eval>) | Python 函数签名、文档字符串和示例 | 函数实现 | [以 pass@k 汇总单元测试结果](<https://github.com/openai/human-eval>) |
 | [MBPP](<https://github.com/google-research/google-research/tree/master/mbpp>) | 简短的 Python 任务说明和测试断言 | 实现指定行为的 Python 程序 | [对生成的代码运行单元测试](<https://arxiv.org/abs/2108.07732v1>) |
 | [CodeContests](<https://github.com/google-deepmind/code_contests>) | 附输入输出规范的编程题 | 完整可运行的程序 | [用测试样例核对程序输出](<https://github.com/google-deepmind/code_contests>) |
+| [DS-1000](<https://arxiv.org/abs/2211.11501v1>) | 数据科学问题和代码上下文 | 一段 Python 代码 | [运行配套测试并检查适用的代码约束，按注明的采样设置报告通过率。](<https://github.com/xlang-ai/DS-1000>) |
 | [EvalPlus](<https://evalplus.github.io/>) | 原评测中的 Python 函数生成提示 | Python 函数实现 | [在扩充的功能测试集上计算 pass@k](<https://arxiv.org/abs/2305.01210v1>) |
 | [BIRD](<https://bird-bench.github.io/>) | 数据库、表结构、问题及外部知识 | 可执行的 SQL 查询 | [统计执行正确率，并衡量正确查询的效率](<https://arxiv.org/abs/2305.03111v1>) |
 | [SWE-bench](<https://www.swebench.com/>) | 仓库快照和对应的 GitHub issue | 仓库补丁 | [修复目标问题的测试以及回归测试均须通过](<https://github.com/SWE-bench/SWE-bench/blob/main/swebench/harness/grading.py>) |
@@ -69,7 +70,7 @@
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=CUA&scope=all)
 
 <a name="domain-reasoning"></a><a name="reasoning"></a>
-### 推理 · 12
+### 推理 · 14
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -83,13 +84,15 @@
 | [OlympiadBench](<https://arxiv.org/abs/2402.14008>) | 奥赛题，部分带图 | 数学或物理答案；部分题要求证明 | [自动评分的正确率仅涵盖非证明题的最终答案](<https://arxiv.org/abs/2402.14008v1>) |
 | [GameBench](<https://github.com/Joshuaclymer/GameBench>) | 游戏规则和当前局面；多数用文本，Hive 可使用图像 | 当前回合的一步行动 | [依据两两对战的结果，用 Bradley–Terry 模型估计相对实力。](<https://arxiv.org/abs/2406.06613>) |
 | [FrontierMath](<https://epoch.ai/frontiermath>) | 原创高等数学题 | 数值答案或指定的数学对象 | [用验证脚本检查答案或其性质](<https://epoch.ai/frontiermath/tiers-1-4/the-benchmark>) |
+| [AIME 2024](<https://huggingface.co/datasets/HuggingFaceH4/aime_2024>) | 文本形式的竞赛数学题 | 0 至 999 之间的整数 | [按最终整数答案计算准确率。注明采样次数，区分 pass@1 和多数投票。](<https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/aime>) |
 | [ARC-AGI-2](<https://arcprize.org/blog/announcing-arc-agi-2-and-arc-prize-2025>) | 几组输入与输出网格，以及一个测试输入 | 预测的输出网格 | [尺寸与每个单元格都要与目标网格一致](<https://arxiv.org/pdf/2505.11831v1>) |
+| [AIME 2025](<https://huggingface.co/datasets/MathArena/aime_2025>) | 文本形式的竞赛数学题 | 0 至 999 之间的整数 | [按最终整数答案计算准确率。注明采样次数，区分 pass@1 和多数投票。](<https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/aime>) |
 | [ARC-AGI-3](<https://arcprize.org/arc-agi/3>) | 来自陌生交互环境的观测 | 达到关卡目标的动作 | [以人类动作数为基准，计算相对人类动作效率（RHAE）](<https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf>) |
 
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=Reasoning&scope=all)
 
 <a name="domain-multimodal"></a><a name="multimodal"></a>
-### 多模态 · 13
+### 多模态 · 16
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -100,10 +103,13 @@
 | [POPE](<https://arxiv.org/abs/2305.10355>) | 一张图像及询问某物是否存在的是非题 | 是或否 | [统计准确率、精确率、召回率、F1 及回答「是」的比例](<https://arxiv.org/abs/2305.10355v1>) |
 | [MME](<https://arxiv.org/abs/2306.13394>) | 一张图像和一对是非题 | 对每个问题回答是或否 | [分别统计逐题正确率和两题均答对的比例](<https://arxiv.org/abs/2306.13394v1>) |
 | [MMBench](<https://github.com/open-compass/MMBench>) | 图像、问题及轮换顺序的选项 | 每次轮换后选一个答案 | [CircularEval 要求每种选项顺序都答对](<https://arxiv.org/pdf/2307.06281v1>) |
+| [MM-Vet](<https://arxiv.org/abs/2308.02490v1>) | 一张图像和一道开放式问题 | 自由文本回答 | [裁判模型对照参考要求给分，允许部分得分；报告时注明裁判及版本。](<https://github.com/yuweihao/MM-Vet>) |
 | [MathVista](<https://mathvista.github.io/>) | 带视觉信息的数学题，可能附有选项 | 所选选项或自由填写的数学答案 | [提取并标准化答案，与参考答案匹配](<https://arxiv.org/abs/2310.02255v1>) |
+| [HallusionBench](<https://arxiv.org/abs/2310.14566v1>) | 视觉问题及对应的图像条件 | 是或否的判断 | [对照参考标签判分，并检查同组问题与同组图像之间的回答一致性。](<https://github.com/tianyi-lab/HallusionBench>) |
 | [MMMU](<https://mmmu-benchmark.github.io/>) | 大学水平的学科题及相关视觉材料 | 所选选项或开放式回答 | [选择题计算正确率；开放题用规则进行答案匹配](<https://arxiv.org/pdf/2311.16502v1>) |
 | [MVBench](<https://github.com/OpenGVLab/Ask-Anything/tree/main/video_chat2>) | 视频片段及一道关于时序的选择题 | 所选答案 | [统计各项时序任务的回答正确率](<https://arxiv.org/abs/2311.17005v1>) |
 | [OCRBench](<https://github.com/Yuliang-Liu/MultimodalOCR>) | 图像和问题或识别指令 | 文字答案或转录 | [由官方评测器判断各类任务的回答是否命中参考答案，汇总得分。](<https://arxiv.org/abs/2305.07895>) |
+| [MMStar](<https://arxiv.org/abs/2403.20330v1>) | 图像、问题和备选答案 | 一个备选答案 | [按整体和视觉能力类别计算准确率；纯文本对照是独立诊断。](<https://github.com/MMStar-Benchmark/MMStar>) |
 | [Video-MME](<https://video-mme.github.io/>) | 视频及选择题，可附音频或字幕 | 一个选项 | [按视频时长分别报告回答正确率](<https://arxiv.org/pdf/2405.21075v1>) |
 | [LifeEval](<https://arxiv.org/abs/2603.00490>) | 第一人称视频片段和问题 | 对视频问题的回答 | [按能力分类，将回答与标注选项对照评分](<https://arxiv.org/html/2603.00490v1>) |
 

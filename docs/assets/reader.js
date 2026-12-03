@@ -6,7 +6,7 @@ function T(key,values={}){
 }
 
 'use strict';
-const {catalog, readingNotes, names, featured, votingPicks, catalogSize, seriesSizes, domains, repo, nameGroups, fieldLandmarks, mapEvidence, mapCatalog, mapBallots, marks, agentPrompt, ballotConfig, ui, parts} = JSON.parse(document.querySelector('#payload').textContent);
+const {catalog, readingNotes, names, featured, votingPicks, catalogSize, directoryArchive, roundArchive, seriesSizes, domains, repo, nameGroups, fieldLandmarks, mapEvidence, mapCatalog, mapBallots, marks, agentPrompt, ballotConfig, ui, parts} = JSON.parse(document.querySelector('#payload').textContent);
 let months=[];
 const $ = selector => document.querySelector(selector);
 function el(tag, text, cls) {
@@ -267,7 +267,7 @@ voteField.onchange=()=>{
 };
 $('#vote-search').onsubmit=e=>{
   e.preventDefault();const q=$('#vote-query').value.trim();
-  location.hash='browse?'+new URLSearchParams(q?{scope:'all',q}:{scope:'all'});
+  location.hash='browse?'+new URLSearchParams({scope:'all',ballot:'1',...(q?{q}:{})});
 };
 function leaveVotingPage(){
   if(!voteVisit)return;
@@ -277,7 +277,7 @@ function showVotingPage(params){
   leaveVotingPage();
   const visit={timer:null}, list=$('#vote-list'), status=$('#vote-round'), slots=[];
   voteVisit=visit;
-  const find=link(T('Search all {n} editions →',{n:catalogSize}),'#browse?scope=all&focus=search','vote-jump');
+  const find=link(T('Search all {n} editions →',{n:catalogSize+roundArchive.length}),'#browse?scope=all&ballot=1&focus=search','vote-jump');
   const tools=$('.vote-tools');tools.querySelector('.vote-jump')?.remove();tools.append(find);
   voteField.replaceChildren(new Option(T('All fields'),''));
   const rows=votingPicks.map(id=>recordsById.get(id));
@@ -408,6 +408,12 @@ function catalogCard(x,n=null){
   if(mark){const signature=el('div',null,'card-signature');signature.append(markImage(mark));header.prepend(signature);}
   const when=el('div',null,'card-date');when.append(dateLink(x));top.append(when);
   box.append(header);
+  if(Object.hasOwn(directoryArchive,x.slug)){
+    const archived=el('p',T(directoryArchive[x.slug]==='internal-suite'?
+      'Archived: the publisher describes this as an internal evaluation.':
+      'Archived: this record spans multiple versions, not one scoring protocol.'),'small');
+    box.append(archived);
+  }
   let protocol=null;
   if(x.origin!=='report'){
     protocol=el('dl',null,'task-pair');
@@ -425,7 +431,7 @@ function catalogCard(x,n=null){
     for(const record of nameGroups.secondarySources[pair]){const item=el('p');item.append(link(zh?record.zh:record.en,record.url,'related-use'));more.append(item);}
     box.append(more);
   }
-  box.append(benchmarkBallot(x,ballotConfig));
+  if(!Object.hasOwn(directoryArchive,x.slug)||roundArchive.includes(x.slug))box.append(benchmarkBallot(x,ballotConfig));
   reportDetails(box,mapEvidence.catalog[x.slug],'Release reports');
   box.append(sourceNotes(x,n,x.primary_url,guide,protocol));
   box.append(cardFooter(link(x.origin==='report'?T(x.protocol_url?'Protocol source':'Release evidence'):(guide?.action||T('Original source')),x.primary_url),contributionButton(x,n)));
@@ -583,7 +589,7 @@ contributeDialog.addEventListener('close',()=>{
 
 // Filters and global date order can be shared. The default never collapses editions.
 function initDirectory(){
-  let domain='All domains',scope='featured',routeID=0,pendingEntry=null;
+  let domain='All domains',scope='featured',ballotView=false,routeID=0,pendingEntry=null;
   const chosen=new Set(featured);
   const security=new Set(['cwe-bench-v2','sec-bench-pro','webexploitbench-v12','cyberseceval']);
   const inDomain=(x,d)=>d==='All domains'||(d==='Cybersecurity'?security.has(x.slug):x.domain===d);
@@ -602,10 +608,16 @@ function initDirectory(){
     return loading;
   }
 
-  function pool(){return scope==='featured'?catalog.filter(x=>chosen.has(x.slug)):catalog;}
-  function syncScope(){for(const id of ['featured','all'])setPressed($('#scope-'+id),scope===id);}
+  function pool(){
+    if(scope==='featured')return catalog.filter(x=>chosen.has(x.slug));
+    return catalog.filter(x=>!Object.hasOwn(directoryArchive,x.slug)||(ballotView&&roundArchive.includes(x.slug)));
+  }
+  function syncScope(){
+    $('#scope-all').textContent=T(ballotView?'All ballot editions':'All entries');
+    for(const id of ['featured','all'])setPressed($('#scope-'+id),scope===id);}
   const order=$('#directory-order'),state=()=>{
     const p=new URLSearchParams(),q=$('#query').value.trim();
+    if(ballotView)p.set('ballot','1');
     if(domain!=='All domains')p.set('domain',domain);
     if(q)p.set('q',q);
     if(scope==='all'||q)p.set('scope',scope);
@@ -691,6 +703,7 @@ function initDirectory(){
   return params=>{
     const id=++routeID,entry=params.get('entry');
     pendingEntry=entry?{id,slug:entry}:null;
+    ballotView=params.get('ballot')==='1';
     scope=params.get('scope')==='featured'?'featured':(params.get('scope')==='all'||params.get('q')||entry&&!chosen.has(entry))?'all':'featured';
     // A specifically linked historical entry must still resolve when a shared
     // link also retains a Featured filter.
@@ -935,6 +948,7 @@ function syncLanguageLinks(){
   if(page==='browse'){
     const d=$('#mobile-domain').value,q=$('#query').value.trim();
     if(visible==='directory'){
+      if(new URLSearchParams(location.hash.split('?')[1]).get('ballot')==='1')p.set('ballot','1');
       if(d&&d!=='All domains')p.set('domain',d);
       if(q)p.set('q',q);
       if($('#scope-all').getAttribute('aria-pressed')==='true')p.set('scope','all');
