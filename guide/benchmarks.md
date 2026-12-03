@@ -14,7 +14,7 @@ Benchmarks in the same field can ask a model to do very different things. Start 
 
 ## Field tables
 
-The tables describe 244 benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](https://yiming-shi.com/awesome-big-bench/#directory) opens on 75 editor’s picks. [All 762 entries](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) also include historical editions and evaluations cited in model releases.
+The tables describe 244 benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](https://yiming-shi.com/awesome-big-bench/#directory) opens on 79 editor’s picks. [All 762 entries](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) also include historical editions and evaluations cited in model releases.
 
 [Which benchmarks did each model release report?](../verification/model-cards/README.md)
 

@@ -37,7 +37,8 @@ function route(first=false){
   else if(params.get('contribute')==='1'){
     const sheet=$('#cell-info .detail-sheet'),n=sheet?.dataset.prefix?names.find(r=>r.prefix===sheet.dataset.prefix&&r.suffix===sheet.dataset.suffix):null;
     const x=recordsById.get(sheet?.dataset.entry);
-    showContribution(prContext(x,n),sheet?.querySelector('.copy-pr')||null,sheet?'manual':'add');
+    const unverified=!sheet&&page==='names'&&params.get('q');
+    showContribution(unverified?lookupPrompt(unverified):prContext(x,n),sheet?.querySelector('.copy-pr')||null,sheet?'manual':'add');
   }
   syncLanguageLinks();
   if(key==='browse')$('#directory').scrollIntoView({behavior:'instant'});
@@ -53,6 +54,7 @@ function syncLanguageLinks(){
   const p=new URLSearchParams();
   if(page==='names'&&sheet?.dataset.entry&&!sheet.dataset.prefix)page='browse';
   if(page==='names'){
+    const q=$('#name-lookup').dataset.query;if(q)p.set('q',q);
     if($('#names-field').value)p.set('field',$('#names-field').value);
     if(sheet?.dataset.prefix){p.set('prefix',sheet.dataset.prefix);p.set('suffix',sheet.dataset.suffix);if(sheet.dataset.entry&&sheet.querySelector('#ballot-edition'))p.set('edition',sheet.dataset.entry);if(cardDialog.hasAttribute('data-picker'))p.set('roll','1');}
   }

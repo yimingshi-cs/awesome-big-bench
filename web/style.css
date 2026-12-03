@@ -149,3 +149,13 @@ footer .shell{flex-wrap:wrap}.offline-download{margin-left:auto}
 .edition-choice select{width:100%;min-height:40px;font-size:15px}
 .ending-links{display:block;margin-top:4px;font-size:14px;color:var(--muted)}.ending-links a{color:var(--deep)}
 .directory-controls{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-bottom:15px}.directory-controls .directory-scope{margin:0}.release-filter{font-size:14px;color:var(--muted)}.release-filter select{max-width:min(60vw,290px)}.model-cards .links{flex-wrap:wrap;gap:6px 14px}
+
+/* Name lookup sits in the map toolbar; the full matrix stays visible. */
+#name-lookup{display:flex;align-items:stretch;border:1px solid var(--control-edge,#aebeb6);border-radius:7px;background:var(--surface,#fff);overflow:hidden;min-width:0}
+#name-lookup:focus-within{outline:2px solid var(--focus-ring,#175b4a);outline-offset:1px}
+#lookup-query{background:transparent;color:var(--ink);border:0;outline:0;min-width:0;width:clamp(145px,16vw,240px);font:inherit;padding:8px 10px}
+#name-lookup button{border:0;border-left:1px solid var(--rule);border-radius:0;background:var(--wash);color:var(--deep);padding:6px 12px;font:inherit;font-weight:650;white-space:nowrap}
+#lookup-result:not(:empty){display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 12px;padding:6px 0 10px;font-size:14px}
+#lookup-result a{font-weight:650}#name-map .lookup-hit{outline:3px solid var(--focus-ring,#175b4a);outline-offset:-3px}
+@media(max-width:800px){.map-tools{flex-wrap:wrap}.map-actions{flex-wrap:wrap}}
+@media(max-width:650px){.map-actions{width:100%}#name-lookup{flex:1 1 100%}#lookup-query{width:0;flex:1;font-size:16px}#name-lookup button{min-height:40px}}

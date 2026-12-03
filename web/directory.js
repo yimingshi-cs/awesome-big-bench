@@ -13,12 +13,7 @@ function initDirectory(){
   const searchText=s=>s.normalize('NFKC').toLowerCase().replace(/τ/g,'tau').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   let text=null,loading=null;
   function loadIndex(){
-    if(!loading)loading=readPart('directory-index').then(extra=>{
-      for(const [slug,row] of Object.entries(extra)){
-        const x=recordsById.get(slug);
-        if(x)Object.assign(x,row);
-        else{catalog.push(row);recordsById.set(slug,row);}
-      }
+    if(!loading)loading=fullCatalog().then(()=>{
       text=new Map(catalog.map(x=>[x.slug,searchText([x.name,x.display_name,x.series,x.slug,x.task,x.search_alias,displayDomain(x.domain),x.description,x.domain,x.modalities,x.input,x.output,x.assessment,readingNotes[x.slug]?.kind,...(x.aliases||[])].filter(Boolean).join(' '))]));
     }).catch(e=>{loading=null;throw e;});
     return loading;

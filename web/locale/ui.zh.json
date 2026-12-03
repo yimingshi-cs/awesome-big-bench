@@ -256,5 +256,13 @@
   "Model cards": "模型发布记录",
   "All benchmarks": "不限定模型",
   "Source table": "官方原表",
-  "No linked editions match these filters.": "当前筛选条件下没有已对上发布记录的版本。"
+  "No linked editions match these filters.": "当前筛选条件下没有已对上发布记录的版本。",
+  "Look up a benchmark name": "查询 benchmark 名字",
+  "Benchmark name": "输入 benchmark 名",
+  "Look up": "查名",
+  "See cell": "查看格子",
+  "In the directory": "目录已收录",
+  "No name check on record.": "还没查过这个名字。",
+  "Verify this candidate name: {name}": "请核查这个候选名字：{name}",
+  "Check public papers and project pages for this exact benchmark name. Record the sources and search date; propose a correction or addition only if supported.": "请在公开论文和项目官网核查是否有这个名字的 benchmark，记下来源和检索日期。有依据再提 PR 补充或纠错。"
 }

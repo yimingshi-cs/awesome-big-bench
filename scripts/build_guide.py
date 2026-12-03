@@ -268,11 +268,11 @@ def render():
     # determines whether a retired edition still accepts edits in this campaign.
     opening_file=ROOT/'vote-service/rounds'/(ballot_config['id']+'.json')
     opening_ids=set(json.loads(opening_file.read_text())) if opening_file.exists() else set()
-    release_cards, card_guides = compile_cards(ROOT, directory, retired)
+    release_cards, card_guides = compile_cards(ROOT, directory, retired, set(pick_ids))
     directory_fields.append('modelCards')
     payload = dict(releaseCards=release_cards,directoryArchive=retired,roundArchive=sorted(opening_ids.intersection(retired)),mapBallots=ballot_targets,votingPicks=voting_picks,featured=pick_ids,ballotConfig=ballot_config,agentPrompt=agent_prompt,readingNotes=guidance,repo=REPO,domains=DOMAINS,nameGroups=groups,fieldLandmarks=landmarks,
                    mapEvidence=evidence,mapCatalog=catalog_cells,marks=marks,catalog=[{k:x[k] for k in directory_fields if k in x} for x in directory.values()],names=names,months=months)
-    scripts = ('language.js','app.js','parts.js','ballot.js','voting.js','cards.js','contribute.js','directory.js','names.js','trends.js','route.js')
+    scripts = ('language.js','app.js','parts.js','ballot.js','voting.js','cards.js','contribute.js','directory.js','name_lookup.js','names.js','trends.js','route.js')
     app = '\n'.join((ROOT/'web'/name).read_text() for name in scripts)
     html = (ROOT/'web/page.html').read_text().replace('/* APPEARANCE */',(ROOT/'web/theme.js').read_text().strip()).replace('/* STYLE */','\n'.join((ROOT/'web'/css).read_text() for css in ('style.css','ballot.css','theme.css'))).replace('/* APP */',app)
     mark=(ROOT/'docs/bench-mark.svg').read_text().strip()

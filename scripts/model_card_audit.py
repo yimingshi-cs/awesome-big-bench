@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from urllib.parse import quote
 
 
-def compile_cards(root, directory, retired):
+def compile_cards(root, directory, retired, featured):
     base = root/'verification/model-cards'
     def read(name):
         with (base/name).open(encoding='utf8', newline='') as f:
@@ -57,6 +57,7 @@ def compile_cards(root, directory, retired):
                ('另核了 [GLM-5.4 官方发布](https://z.ai/blog/glm-5.4?lang=en)：其中有数字的基准对比图注明是 30B 消融实验，不归给 750B 旗舰。DeepSeek-V3.2 用论文而非图片；两项 DeepSeek Base 列与后训练模型分开。技术报告的非目标列、消融、脚注里的对照实验不在分母内。' if zh else 'Also checked the [GLM-5.4 launch](https://z.ai/blog/glm-5.4?lang=en): its scored benchmark figure is a 30B ablation, not a result for the 750B flagship. DeepSeek-V3.2 uses the technical report; the two DeepSeek Base columns are separate from post-trained models. This inventory covers the selected tables, not every appendix, ablation or footnote.'),'']
         lines += [('[第一轮新增版本与原始论文](additions-2026-12-03.csv)' if zh else '[First-pass editions and their original sources](additions-2026-12-03.csv)'), '']
         lines += [('[续查：新增版本、上一轮待核项去向及抽取范围](followup.md)' if zh else '[Follow-up: additions, earlier unresolved labels and extraction scope](followup.md)'),'']
+        lines += [('[待评精选](featured-review.csv)：本组来源中至少三家厂商报告过同一版本，但它还不在精选中。是否收录由编辑判断。' if zh else '[Featured review](featured-review.csv): editions reported by at least three publishers in this source set but not yet featured. Inclusion is an editorial decision.'),'']
         lines += [('| 厂商 | 目标模型 / 配置 | 结果记录 | 对上的目录版本 |' if zh else '| Publisher | Focal models / configurations | Observations | Distinct linked editions |'),'|---|---:|---:|---:|']
         for lab in labs:
             ids={s for s,v in meta.items() if v['lab']==lab}
@@ -83,4 +84,16 @@ def compile_cards(root, directory, retired):
     for label in sorted(mentions,key=lambda k:(-len(mentions[k]),k)):
         ids=sorted(mentions[label]);w.writerow([label,len(ids),'; '.join(sorted({meta[s]['lab'] for s in ids})),meta[ids[0]]['url']])
     outputs['verification/model-cards/review-queue.csv']=buf.getvalue()
+    # Repeated settings or generations from one lab count once for this edition.
+    pending=[]
+    for slug,refs in usage.items():
+        used_by=sorted({meta[s]['lab'] for s in refs})
+        if slug not in featured and len(used_by)>=3:
+            pending.append((slug,used_by))
+    buf=io.StringIO(newline='');w=csv.writer(buf,lineterminator='\n')
+    w.writerow(['edition','field','publishers','reported_by','directory_card'])
+    for slug,labs_using in sorted(pending,key=lambda x:(-len(x[1]),x[0])):
+        w.writerow([directory[slug]['display_name'],directory[slug]['domain'],len(labs_using),
+                    '; '.join(labs_using),'https://yiming-shi.com/awesome-big-bench/#browse?entry='+slug])
+    outputs['verification/model-cards/featured-review.csv']=buf.getvalue()
     return meta,outputs

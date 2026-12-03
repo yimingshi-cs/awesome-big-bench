@@ -129,6 +129,20 @@ function readPart(key){
   promise.then(done,done);return promise;
 }
 
+// Shared by directory filters and the home lookup. No catalog request on first paint.
+let fullCatalogPromise;
+function fullCatalog(){
+  if(!fullCatalogPromise)fullCatalogPromise=readPart('directory-index').then(extra=>{
+    for(const [slug,row] of Object.entries(extra)){
+      const x=recordsById.get(slug);
+      if(x)Object.assign(x,row);
+      else{catalog.push(row);recordsById.set(slug,row);}
+    }
+    return catalog;
+  }).catch(e=>{fullCatalogPromise=null;throw e;});
+  return fullCatalogPromise;
+}
+
 function ballotEndpoint(config){
   const u=new URL(config.api);
   const local=['localhost','127.0.0.1','[::1]'].includes(location.hostname);
@@ -610,12 +624,7 @@ function initDirectory(){
   const searchText=s=>s.normalize('NFKC').toLowerCase().replace(/τ/g,'tau').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   let text=null,loading=null;
   function loadIndex(){
-    if(!loading)loading=readPart('directory-index').then(extra=>{
-      for(const [slug,row] of Object.entries(extra)){
-        const x=recordsById.get(slug);
-        if(x)Object.assign(x,row);
-        else{catalog.push(row);recordsById.set(slug,row);}
-      }
+    if(!loading)loading=fullCatalog().then(()=>{
       text=new Map(catalog.map(x=>[x.slug,searchText([x.name,x.display_name,x.series,x.slug,x.task,x.search_alias,displayDomain(x.domain),x.description,x.domain,x.modalities,x.input,x.output,x.assessment,readingNotes[x.slug]?.kind,...(x.aliases||[])].filter(Boolean).join(' '))]));
     }).catch(e=>{loading=null;throw e;});
     return loading;
@@ -733,6 +742,71 @@ function initDirectory(){
   };
 }
 
+// Ignore spelling separators, not identity-bearing symbols (RefCOCO and RefCOCO+ differ).
+function lookupKey(s){
+  return s.normalize('NFKC').toLowerCase().replace(/τ/g,'tau').replace(/[’‘]/g,"'").replace(/[\s_\p{Pd}]+/gu,'');
+}
+function lookupPrompt(name){
+  return T('Verify this candidate name: {name}',{name})+'\n'+T('Check public papers and project pages for this exact benchmark name. Record the sources and search date; propose a correction or addition only if supported.');
+}
+function initNameLookup(locate){
+  const form=$('#name-lookup'),input=$('#lookup-query'),out=$('#lookup-result');
+  let ticket=0;
+  form.querySelector('button').disabled=false;
+  function clear(){
+    ticket++;delete form.dataset.query;out.replaceChildren();
+    $('.lookup-hit')?.classList.remove('lookup-hit');
+  }
+  function putURL(raw){
+    const params=new URLSearchParams();if(raw)params.set('q',raw);
+    if($('#names-field').value)params.set('field',$('#names-field').value);
+    history.replaceState(history.state,'','#names'+(params.size?'?'+params:''));
+  }
+  async function find(scroll=true){
+    clear();
+    const raw=input.value.trim();if(!raw)return;
+    form.dataset.query=raw;
+    const key=lookupKey(raw),id=ticket,n=names.find(x=>lookupKey(x.name)===key);
+    if(n){
+      const reveal=(move=true)=>locate(n,move);
+      out.append(el('b',n.name),el('span',n.status==='used'?T('Taken'):T('Checked {date}',{date:n.checked_on})+' · '+T('Looks open')),
+        button(T('See cell'),()=>reveal().click(),'subtle'));
+      reveal(scroll);
+      if(scroll)putURL(raw);return;
+    }
+    out.textContent=T('Loading directory…');
+    try{
+      const records=await fullCatalog();
+      if(id!==ticket||$('#names').hidden)return;
+      const exact=s=>!!s&&lookupKey(s)===key;
+      const hits=records.filter(x=>!Object.hasOwn(directoryArchive,x.slug)&&[x.name,x.display_name,x.series,...(x.aliases||[])].some(exact))
+        .sort((a,b)=>Number(exact(b.display_name))-Number(exact(a.display_name))||b.date.localeCompare(a.date)||a.name.localeCompare(b.name));
+      out.replaceChildren();
+      if(hits.length){
+        out.append(el('span',T('In the directory')));
+        for(const x of hits){
+          const a=link(x.display_name||x.name,recordUrl(x));
+          a.setAttribute('aria-haspopup','dialog');
+          a.onclick=e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();openEdition(x,a);}};
+          out.append(a);
+        }
+      }else{
+        const copy=button(T('Copy PR prompt'),()=>copyContribution(copy,lookupPrompt(raw)),'subtle');
+        out.append(el('span',T('No name check on record.')),copy);
+      }
+    }catch{
+      if(id===ticket&&!$('#names').hidden)out.replaceChildren(el('span',T('Directory could not be loaded.')),button(T('Retry'),()=>find(false),'subtle'));
+    }
+  }
+  form.onsubmit=e=>{e.preventDefault();putURL(input.value.trim());find();};
+  input.oninput=()=>{const was=form.dataset.query;clear();if(was)putURL('');};
+  return {clear(){input.value='';clear();putURL('');},restore(raw,run){
+    clear();input.value=raw;
+    if(raw&&run)find(false);
+    else if(raw)form.dataset.query=raw;
+  }};
+}
+
 // Complete matrix: absence of a data row is a build error, not a grey verdict.
 function initNames(){
   const fields=Object.entries(nameGroups.fields), families=Object.entries(nameGroups.endings);
@@ -809,7 +883,15 @@ function initNames(){
     const go={ArrowRight:Math.min(base+w-1,i+1),ArrowLeft:Math.max(base,i-1),ArrowDown:Math.min(cells.length-1,i+w),ArrowUp:Math.max(0,i-w),Home:base,End:base+w-1}[e.key];
     if(go===undefined)return;e.preventDefault();cells[go].focus();
   });
-  chooser.onchange=draw;
+  const lookup=initNameLookup((n,move)=>{
+    const matches=c=>c.dataset.prefix===n.prefix&&c.dataset.suffix===n.suffix;
+    if(!cells.some(matches)){chooser.value='';draw();}
+    const cell=cells.find(matches);
+    cell.classList.add('lookup-hit');
+    if(move){cell.focus({preventScroll:true});cell.scrollIntoView({block:'center',inline:'center'});}
+    return cell;
+  });
+  chooser.onchange=()=>{lookup.clear();draw();};
   function refill(except=null){
     bag=cells.filter(b=>b.classList.contains('no')).map(b=>map.get(b.dataset.prefix+'|'+b.dataset.suffix)).filter(n=>namePair(n)!==except);
     for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]];}
@@ -825,6 +907,7 @@ function initNames(){
   return params=>{
     const f=params.get('field')||'', prefix=params.get('prefix'), suffix=params.get('suffix');
     if([...chooser.options].some(o=>o.value===f)&&chooser.value!==f){chooser.value=f;draw();}
+    lookup.restore(params.get('q')||'',!prefix);
     if(prefix&&suffix){
       const b=cells.find(c=>c.dataset.prefix===prefix&&c.dataset.suffix===suffix);
       if(b){
@@ -946,7 +1029,8 @@ function route(first=false){
   else if(params.get('contribute')==='1'){
     const sheet=$('#cell-info .detail-sheet'),n=sheet?.dataset.prefix?names.find(r=>r.prefix===sheet.dataset.prefix&&r.suffix===sheet.dataset.suffix):null;
     const x=recordsById.get(sheet?.dataset.entry);
-    showContribution(prContext(x,n),sheet?.querySelector('.copy-pr')||null,sheet?'manual':'add');
+    const unverified=!sheet&&page==='names'&&params.get('q');
+    showContribution(unverified?lookupPrompt(unverified):prContext(x,n),sheet?.querySelector('.copy-pr')||null,sheet?'manual':'add');
   }
   syncLanguageLinks();
   if(key==='browse')$('#directory').scrollIntoView({behavior:'instant'});
@@ -962,6 +1046,7 @@ function syncLanguageLinks(){
   const p=new URLSearchParams();
   if(page==='names'&&sheet?.dataset.entry&&!sheet.dataset.prefix)page='browse';
   if(page==='names'){
+    const q=$('#name-lookup').dataset.query;if(q)p.set('q',q);
     if($('#names-field').value)p.set('field',$('#names-field').value);
     if(sheet?.dataset.prefix){p.set('prefix',sheet.dataset.prefix);p.set('suffix',sheet.dataset.suffix);if(sheet.dataset.entry&&sheet.querySelector('#ballot-edition'))p.set('edition',sheet.dataset.entry);if(cardDialog.hasAttribute('data-picker'))p.set('roll','1');}
   }

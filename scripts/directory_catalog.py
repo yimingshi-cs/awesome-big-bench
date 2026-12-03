@@ -88,8 +88,12 @@ def assemble_directory(cat, profiles, reported, editions, domains, check_url, ar
         # Some related editions (CWE-bench v2 vs v1) have different identities;
         # only a reviewed family or normalized exact name absorbs the reference.
         found=list(dict.fromkeys(([by_name[ident]] if ident in by_name else [])+([by_display[ident]] if ident in by_display else [])+alias.get(ident,[])))
+        k='ref-'+slug_for(f)
+        if k in found and k in strict:
+            # Upgrading a reference in place must not renumber other reports'
+            # cached evidence packets. Keep its original inventory position.
+            directory[k]=directory.pop(k)
         if not found:
-            k='ref-'+slug_for(f)
             if not k[4:] or k in directory:raise ValueError('Unresolved report identifier: '+f)
             project=r['protocol_url'] or r['date_url']
             directory[k]=dict(slug=k,name=f,display_name=f,series=r.get('series') or f,domain=r['domain'],modalities=r['modalities'],task=r['task'],
