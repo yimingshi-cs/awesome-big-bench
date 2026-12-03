@@ -10,7 +10,8 @@
     "gamecraft-bench",
     "bigcodebench",
     "ds-1000",
-    "nl2repo-bench"
+    "nl2repo-bench",
+    "cruxeval"
   ],
   "CUA": [
     "webarena",
@@ -22,7 +23,8 @@
     "browsecomp",
     "harness-bench",
     "appworld",
-    "browsecomp-zh"
+    "browsecomp-zh",
+    "osworld-g"
   ],
   "Reasoning": [
     "gsm8k",
@@ -74,7 +76,8 @@
     "mle-bench",
     "paperbench",
     "re-bench",
-    "terminal-bench-science"
+    "terminal-bench-science",
+    "mls-bench-lite"
   ],
   "RSI": [
     "posttrainbench-1-2",
@@ -88,6 +91,7 @@
     "ifeval",
     "humanitys-last-exam",
     "gdpval",
-    "chatbot-arena"
+    "chatbot-arena",
+    "wmt24-plus-plus"
   ]
 }

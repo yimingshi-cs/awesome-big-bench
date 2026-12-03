@@ -187,3 +187,59 @@ seal-0,SealQA,Text,paper
 cluewsc,CLUE,Text,paper
 claw-eval,Claw-Eval,Text / Image / Video,paper
 jobbench,JobBench,Text + Image,paper
+mls-bench-lite,MLS-Bench,Text,paper
+odinw-13,ODinW-13,Text + Image,paper
+refspatial-bench,RefSpatial-Bench,Text + Image,paper
+onemillion-bench,$OneMillion-Bench,Text,paper
+handbook-md,HANDBOOK.md,Text,paper
+motionbench,MotionBench,Text + Video,paper
+pmc-vqa,PMC-VQA,Text + Image,paper
+slake,SLAKE,Text + Image,paper
+wmt24-plus-plus,WMT24++,Text,paper
+medxpertqa-mm,MedXpertQA,Text + Image,paper
+prbench-finance,PRBench,Text,paper
+prbench-legal,PRBench,Text,paper
+plawbench,PLawBench,Text,paper
+spreadsheetbench-2,SpreadsheetBench,Text,paper
+countbench,CountBench,Text + Image,paper
+refcoco,RefCOCO series,Text + Image,paper
+refcoco-plus,RefCOCO series,Text + Image,paper
+refcocog,RefCOCO series,Text + Image,paper
+mmbench-video,MMBench-Video,Text + Video,paper
+muirbench,MuirBench,Text + Image,paper
+mmt-bench,MMT-Bench,Text + Image,paper
+ocrbench-v2,OCRBench,Text + Image,paper
+tempcompass,TempCompass,Text + Video,paper
+screenspot,ScreenSpot,Text + Image,paper
+osworld-g,OSWorld-G,Text + Image,paper
+aitz,AITZ,Text + Image,paper
+androidcontrol,AndroidControl,Text + Image,paper
+mm-browsecomp,MM-BrowseComp,Text + Image,paper
+design2code,Design2Code,Text + Image,paper
+webquest,WebQuest,Text + Image,paper
+omnispatial,OmniSpatial,Text + Image,paper
+ref-l4,Ref-L4,Text + Image,paper
+c3,C3,Text,paper
+ccpm,CCPM,Text,paper
+cmrc-2018,CMRC-2018,Text,paper
+tydi-qa,TyDi QA,Text,paper
+arc-easy,ARC-Easy,Text,paper
+minif2f,miniF2F,Text,paper
+cruxeval,CRUXEval,Text,paper
+swe-fficiency,SWE-fficiency,Text,paper
+swe-atlas-qna,SWE Atlas,Text,paper
+swe-atlas-test-writing,SWE Atlas,Text,paper
+bankertoolbench,BankerToolBench,Text,paper
+cl-bench,CL-bench,Text,paper
+loca-bench,LOCA-bench,Text,paper
+swe-refactor-bench,SWE Refactor Bench,Text,paper
+humaneval-plus,HumanEval,Text,paper
+multipl-e,MultiPL-E,Text,paper
+vsi-bench,VSI-Bench,Text + Video,paper
+visulogic,VisuLogic,Text + Image,paper
+mathverse,MathVerse,Text + Image,paper
+mia-bench,MIA-Bench,Text + Image,paper
+charades-sta,Charades-STA,Text + Video,paper
+saas-bench,SaaS-Bench,Text,paper
+omni3d,Omni3D,Text + Image,paper
+mm-mt-bench,MM-MT-Bench,Text + Image,paper

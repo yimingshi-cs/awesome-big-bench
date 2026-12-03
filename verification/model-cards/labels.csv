@@ -1,18 +1,32 @@
 reported_label,status,target
-$OneMillion-Bench (expert score),review,
+$OneMillion-Bench (expert score),linked,onemillion-bench
 AA-Briefcase (Elo),linked,ref-aa-briefcase
 AA-Briefcase v1.1 (Elo-score),family,AA-Briefcase
+AA-Index (Est.),family,Artificial Analysis Intelligence Index
 AA-LCR,linked,aa-lcr
+AA-Omniscience accuracy,linked,ref-aa-omniscience
+AA-Omniscience non-hallucination,linked,ref-aa-omniscience
+AGIEval (Acc.),linked,agieval
 AGIEval (EM),linked,agieval
+AI2D,linked,ref-ai2d
 AI2D_TEST,linked,ref-ai2d
 AIME 2024 (Pass@1),linked,aime-2024
 AIME 2025,linked,aime-2025
 AIME 2025 (Pass@1),linked,aime-2025
 AIME 2026,linked,aime-2026
 AIME 2026 I,family,AIME
+AIME 24,linked,aime-2024
+AIME-25,linked,aime-2025
 AIME25,linked,aime-2025
+AIME25 (no tools),linked,aime-2025
+AIME25 (with tools),linked,aime-2025
 AIME26,linked,aime-2026
+AITZ_EM,linked,aitz
+AMC,linked,ref-amc
 APEX-Agents,family,APEX-Agents
+ARC-Challenge (Acc.),linked,ref-arc-challenge
+ARC-Easy (Acc.),linked,arc-easy
+ARKitScenes,linked,omni3d
 Agent's Last Exam (Pass@1),family,Agents’ Last Exam
 Agents' Last Exam,family,Agents’ Last Exam
 Agents' Last Exam (ALE-CLI),family,Agents’ Last Exam
@@ -20,16 +34,33 @@ Agents' Last Exam (ALL),family,Agents’ Last Exam
 Agents' Last Exam (CLI),family,Agents’ Last Exam
 Agents' Last Exam (Pass / Score),family,Agents’ Last Exam
 Agents’ Last Exam,family,Agents’ Last Exam
+Aider,review,
+Aider-Edit (Acc.),review,
 Aider-Polyglot (Acc.),linked,ref-aider-polyglot
 AlpacaEval2.0 (LC-winrate),linked,alpacaeval-2
-AndroidBench,review,
+Android Control High_EM,linked,androidcontrol
+Android Control Low_EM,linked,androidcontrol
+AndroidBench,linked,android-bench
 AndroidWorld,linked,androidworld
+AndroidWorld_SR,linked,androidworld
 Apex (Pass@1),linked,ref-matharena-apex
 Apex Bench v1.1,review,
 Apex Shortlist (Pass@1),family,MathArena Apex
+Apex-Agents,family,APEX-Agents
+Apex-Shortlist (no tools),family,MathArena Apex
+Apex-Shortlist (with tools),family,MathArena Apex
+Arena-Hard V2 (winrate),linked,arena-hard-v2
+Arena-Hard v2,linked,arena-hard-v2
 Arena-Hard v2$,linked,arena-hard-v2
-ArenaHard (GPT-4-1106),review,
-Automation Bench-AA,review,
+Arena-Hard-V2,linked,arena-hard-v2
+Arena-Hard-V2 (Average),linked,arena-hard-v2
+Arena-Hard-V2 (Creative Writing),linked,arena-hard-v2
+Arena-Hard-V2 (Hard Prompt),linked,arena-hard-v2
+ArenaHard (GPT-4-1106),family,Arena-Hard
+Artificial Analysis,family,Artificial Analysis Intelligence Index
+Artificial Analysis Coding Agent Index,linked,ref-artificial-analysis-coding-agent-index
+Artificial Analysis Intelligence Index v5,linked,aa-intelligence-index-5-0
+Automation Bench-AA,linked,automationbench-aa
 Automation-Bench (Pass@1),linked,automationbench
 Automation-Bench v1.0.6,family,AutomationBench
 AutomationBench,linked,automationbench
@@ -38,15 +69,24 @@ AutomationBench (Public),linked,automationbench
 AutomationBench (v1.0.6),family,AutomationBench
 BBEH (EM),linked,bbeh
 BBH (EM),linked,big-bench-hard
+BFCL V3,linked,bfcl-v3
+BFCL v2,linked,bfcl-v2
+BFCL v4,linked,bfcl-v4
 BFCL-V4,linked,bfcl-v4
 BFCL-v3,linked,bfcl-v3
+BIRD Bench,linked,bird
+BLINK,linked,ref-blink
+BLINK (Val),linked,ref-blink
 BabyVision,linked,babyvision
 BabyVision (w/ python),linked,babyvision
 BabyVision (w/tools),linked,babyvision
+BabyVision (with tools),linked,babyvision
 BabyVision w/ python,linked,babyvision
 BabyVision w/ tools (Pass@1),linked,babyvision
+BankerToolBench,linked,bankertoolbench
 BenchCAD w/ tools,family,BenchCAD
 BenchCAD w/o tools,family,BenchCAD
+BigCodeBench,linked,bigcodebench
 BigCodeBench (Pass@1),linked,bigcodebench
 BioMysteryBench,scope-excluded,
 BrowseComp,linked,browsecomp
@@ -54,46 +94,69 @@ BrowseComp (Agent Swarm),linked,browsecomp
 BrowseComp (Pass@1),linked,browsecomp
 BrowseComp (w/ Context Manage),linked,browsecomp
 BrowseComp (w/ctx manage),linked,browsecomp
+BrowseComp with Search,linked,browsecomp
 BrowseComp-ZH,linked,browsecomp-zh
 BrowseComp-Zh,linked,browsecomp-zh
 BrowseComp-zh,linked,browsecomp-zh
 BrowseCompZh (Pass@1),linked,browsecomp-zh
 Business Operation (Internal),internal,
 C-Eval,linked,c-eval
+C-Eval (Acc.),linked,c-eval
 C-Eval (EM),linked,c-eval
 C-SimpleQA (Correct),linked,chinese-simpleqa
+C3 (Acc.),linked,c3
 CC-OCR,linked,cc-ocr
+CCPM (Acc.),linked,ccpm
+CC_OCR,linked,cc-ocr
 CFEval,review,
+CL-bench,linked,cl-bench
 CLUEWSC (EM),linked,cluewsc
+CMMLU (Acc.),linked,cmmlu
 CMMLU (EM),linked,cmmlu
+CMRC (EM),linked,cmrc-2018
 CMath (EM),linked,cmath
 CNMO 2024 (Pass@1),review,
+CRUXEval,linked,cruxeval
+CRUXEval-I (Acc.),linked,cruxeval
+CRUXEval-O (Acc.),linked,cruxeval
+CSimpleQA,linked,chinese-simpleqa
 CVBench (EM),linked,cv-bench
 CharXiv (RQ),linked,ref-charxiv-reasoning
 CharXiv (RQ) (w/ python),linked,ref-charxiv-reasoning
 CharXiv (RQ) w/ python,linked,ref-charxiv-reasoning
+CharXiv RQ,linked,ref-charxiv-reasoning
 CharXiv(RQ),linked,ref-charxiv-reasoning
+CharXiv_Val-Reasoning,linked,ref-charxiv-reasoning
+CharadesSTA,linked,charades-sta
+ChartMimic_v2_Direct,review,
+ChartMuseum,linked,ref-chartmuseum
+ChartQA,linked,chartqa
+ChartQAPro,linked,ref-chartqapro
+ChartQA_TEST,linked,chartqa
 ChartoGraphy w/ python,linked,ref-chartography
 Chartography (w/tools),linked,ref-chartography
 Chartography w/ tools (Pass@1),linked,ref-chartography
 Chinese-SimpleQA (Pass@1),linked,chinese-simpleqa
 Claw Eval (pass@3),linked,claw-eval
 Claw Eval (pass^3),linked,claw-eval
+Claw-Eval,linked,claw-eval
 Claw-Eval Avg,linked,claw-eval
 Claw-Eval Pass^3,linked,claw-eval
-CoWorkBench,review,
+CoWorkBench,internal,
 CodeForces (Rating),linked,ref-codeforces
 Codeforces (Percentile),linked,ref-codeforces
 Codeforces (Rating),linked,ref-codeforces
-CorpFin v2,review,
-CorpusQA 1M (ACC),review,
-CountBench,review,
-Creative Writing v3,review,
+CorpFin v2,linked,corpfin-v2
+CorpusQA 1M (ACC),linked,corpusqa-1m
+CountBench,linked,countbench
+Creative Writing v3,linked,creative-writing-v3
 CritPt,linked,ref-critpt
+CritPt (no tools),linked,ref-critpt
 CyberGym,scope-excluded,
 CyberGym (Pass@1),scope-excluded,
 Cybergym,scope-excluded,
 "DECK-Arena (Internal, Elo-score)",internal,
+DRACO,linked,ref-draco
 DROP (3-shot F1),linked,ref-drop
 DROP (F1),linked,ref-drop
 DSBench-FullStack †,internal,
@@ -109,41 +172,62 @@ DeepSearchQA (F1),linked,ref-deepsearchqa
 DeepSearchQA (accuracy),linked,ref-deepsearchqa
 DeepSearchQA (f1-score),linked,ref-deepsearchqa
 "Design Bench (Internal, Elo-score)",internal,
+Design2Code,linked,design2code
+DocVQA,linked,docvqa
 DocVQA (LLM-Judge),linked,docvqa
+DocVQA (test),linked,docvqa
+DocVQA_TEST,linked,docvqa
+DocVQA_VAL,linked,docvqa
 DynaMath,linked,dynamath
 ERQA,linked,ref-erqa
+EgoSchema,linked,ref-egoschema
 EmbSpatialBench,linked,embspatial-bench
 ExploitBench,scope-excluded,
 ExploitGym,scope-excluded,
 ExploitGym (2h / 6h),scope-excluded,
 ExploitGym (Pass@1),scope-excluded,
-FACTS Parametric (EM),review,
+FACTS Parametric (EM),linked,facts-parametric
 FRAMES (Acc.),linked,frames
 FinSearchComp-T3,linked,finsearchcomp
 FinSearchCompT2&T3,linked,finsearchcomp
 Finance Agent v2,linked,finance-agent-2-0
+Flame-React-Eval,review,
 Frames,linked,frames
 Frontier Finance,linked,ref-frontierfinance
 FrontierSWE,family,FrontierSWE
 FrontierSWE (Dominance),family,FrontierSWE
 GDP.pdf,linked,ref-gdp-pdf
+GDP.pdf AA,linked,ref-gdp-pdf
 GDP.pdf w/ python,linked,ref-gdp-pdf
+GDPVal,linked,gdpval
+GDPVal-AA-V2,linked,gdpval-aa-2-0
+GDPval rubrics,family,GDPval
+GDPval-AA,family,GDPval-AA
 GDPval-AA (Elo),family,GDPval-AA
 GDPval-AA v2,linked,gdpval-aa-2-0
 GDPval-AA v2 (Elo),linked,gdpval-aa-2-0
 GDPval-AA v2.1 (Elo-score),linked,gdpval-aa-2-1
 GPQA,family,GPQA
+GPQA (no tools),family,GPQA
+GPQA (with tools),family,GPQA
 GPQA Diamond,linked,gpqa-diamond
+GPQA Diamond (CoT),linked,gpqa-diamond
 GPQA Diamond (Pass@1),linked,gpqa-diamond
+GPQA-D,linked,gpqa-diamond
 GPQA-Diamond,linked,gpqa-diamond
+"GPQA-Diamond (5-shot, no CoT)",linked,gpqa-diamond
 GPQA-Diamond (Pass@1),linked,gpqa-diamond
 GSM8K (EM),linked,gsm8k
+General Prompts,scope-excluded,
 Global PIQA,linked,ref-global-piqa
-HANDBOOK.md,review,
+HANDBOOK.md,linked,handbook-md
 HLE,linked,humanitys-last-exam
 HLE (Pass@1),linked,humanitys-last-exam
 HLE (Text-only),linked,humanitys-last-exam
+HLE (no tools),linked,humanitys-last-exam
 HLE (w/ Tools),linked,humanitys-last-exam
+HLE (with tools),linked,humanitys-last-exam
+HLE (without tools),linked,humanitys-last-exam
 HLE (wo / w tools),linked,humanitys-last-exam
 HLE w/ Tools,linked,humanitys-last-exam
 HLE w/ tool,linked,humanitys-last-exam
@@ -163,50 +247,94 @@ HMMT Feb 25,linked,hmmt-feb-2025
 HMMT Feb 26,linked,hmmt-feb-2026
 HMMT Feb. 2025,linked,hmmt-feb-2025
 HMMT Feb. 2026,linked,hmmt-feb-2026
+HMMT Feb25 (no tools),linked,hmmt-feb-2025
+HMMT Feb25 (with tools),linked,hmmt-feb-2025
 HMMT Nov 2025 (Pass@1),linked,hmmt-nov-2025
 HMMT Nov 25,linked,hmmt-nov-2025
 HMMT Nov. 2025,linked,hmmt-nov-2025
+HMMT-25,family,HMMT
 HMMT25,family,HMMT
+Hallusion Bench,linked,hallusionbench
 HallusionBench,linked,hallusionbench
 Harvey Lab-AA,linked,ref-harvey-lab-aa
 Harvey Legal Agent,linked,ref-harvey-legal-agent-benchmark
 HealthBench,family,HealthBench
+HellaSwag (Acc.),linked,ref-hellaswag
 HellaSwag (EM),linked,ref-hellaswag
+HumanEval,linked,humaneval
 HumanEval (Pass@1),linked,humaneval
+HumanEval+,linked,humaneval-plus
+HumanEval-Mul (Pass@1),family,HumanEval
 Hypersim,review,
 IF-Eval (Prompt Strict),linked,ifeval
 IFBench,linked,ifbench
+IFBench (prompt loose),linked,ifbench
+IFBench (prompt),linked,ifbench
 IFEval,linked,ifeval
+IMO 2025,family,IMO
 IMO-AnswerBench,linked,imo-answerbench
 IMOAnswerBench,linked,imo-answerbench
 IMOAnswerBench (Pass@1),linked,imo-answerbench
+IMOAnswerBench (no tools),linked,imo-answerbench
+IMOAnswerBench (with tools),linked,imo-answerbench
 INCLUDE,linked,ref-include
+IOI 2025,review,
+InfoVQA,linked,ref-infographicvqa
 InfoVQA (val),linked,ref-infographicvqa
+InfoVQA_TEST,linked,ref-infographicvqa
 JobBench,linked,jobbench
+KernelBench Hard,review,
 Kimi Code Bench 2.0,internal,
 Kimi Code Bench 2.0 (Internal),internal,
 Kimi Code Bench 3.0 Long-horizon (Internal),internal,
 "Kimi Hallu Bench Hard w/ tools (Internal, lower is better)",internal,
 "Kimi Hallu Bench w/o tools (Internal, lower is better)",internal,
+LCB,family,LiveCodeBench
+LCBV5,linked,livecodebench-v5
+LCBV6 (25.02 - 25.05),linked,livecodebench-v6
+LMArena Elo,linked,chatbot-arena
+LOCA-Bench (256k),linked,loca-bench
+LOCA-Bench 256K,linked,loca-bench
 LVBench,linked,ref-lvbench
-Legal Research Bench,review,
+Legal Research Bench,linked,legal-research-bench
 LingoQA,linked,lingoqa
+LiveBench 2024-11-25,family,LiveBench
 LiveBench 20241125,family,LiveBench
+LiveBench1125,family,LiveBench
+LiveCodeBench,family,LiveCodeBench
+LiveCodeBench (10/01/2024-02/01/2025),family,LiveCodeBench
 LiveCodeBench (Pass@1),family,LiveCodeBench
 LiveCodeBench (Pass@1-COT),family,LiveCodeBench
+LiveCodeBench (no CoT),family,LiveCodeBench
+LiveCodeBench (v5 2024-07↔2024-12),linked,livecodebench-v5
+LiveCodeBench (v6 2025-08–2025-05),linked,livecodebench-v6
 LiveCodeBench (v6),linked,livecodebench-v6
 LiveCodeBench v6,linked,livecodebench-v6
 LiveCodeBench v6 (25.02-25.05),linked,livecodebench-v6
+LiveCodeBench-Base (Pass@1),family,LiveCodeBench
 LiveCodeBench-v6,linked,livecodebench-v6
 LiveCodeBenchV6,linked,livecodebench-v6
+LiveSQLBench,linked,livesqlbench-base-full-v1
 LongBench v2,linked,longbench-v2
+LongBench v2 (Acc.),linked,longbench-v2
 LongBench-V2 (EM),linked,longbench-v2
 LongVideoBench,linked,longvideobench
 Longbench v2,linked,longbench-v2
+Longbench v2 (≤ 1M),linked,longbench-v2
 Longform Writing,review,
+MATH,linked,math
+MATH (CoT),linked,math
 MATH (EM),linked,math
+MATH 500,linked,math-500
+MATH-500 (EM),linked,math-500
 MATH-500 (Pass@1),linked,math-500
-MAXIFE,review,
+MATH-Vision (Pass@1),linked,math-vision
+MAXIFE,linked,maxife
+MBPP,linked,mbpp
+MBPP (Pass@1),linked,mbpp
+MBPP EvalPlus (base),linked,mbpp
+MBPP+,linked,mbpp-plus
+MCP Atlas,linked,ref-mcp-atlas
 MCP-Atlas,linked,ref-mcp-atlas
 MCP-Atlas (Public Set),linked,ref-mcp-atlas
 MCP-Mark,linked,mcpmark
@@ -216,116 +344,239 @@ MCPAtlas (Pass@1),linked,ref-mcp-atlas
 MCPAtlas Public (Pass@1),linked,ref-mcp-atlas
 MCPMark,linked,mcpmark
 MCPMark-Verified,family,MCPMark
+MGSM,linked,ref-mgsm
 MGSM (EM),linked,ref-mgsm
-MLS-Bench-Lite,review,
+MIABench,linked,mia-bench
+MLE-Bench lite,family,MLE-bench
+MLS-Bench-Lite,linked,mls-bench-lite
 MLVU,linked,mlvu
 MLVU (M-Avg),linked,mlvu
-MMBenchEN-DEV-v1.1,family,MMBench
+MLVU_M-Avg_dev,linked,mlvu
+MM-ClawBench,review,
+MMBench,linked,mmbench
+MMBench V1.1,linked,mmbench-v1-1
+MMBench V1.1 (CN),linked,mmbench-v1-1
+MMBench-EN-v1.1 (Acc),linked,mmbench-v1-1
+MMBench-V1.1,linked,mmbench-v1-1
+MMBench-Video,linked,mmbench-video
+MMBenchEN-DEV-v1.1,linked,mmbench-v1-1
+MMBench_DEV_EN_V11,linked,mmbench-v1-1
+MMBench_EN_V1.1_dev,linked,mmbench-v1-1
+MMBrowseComp,linked,mm-browsecomp
+MME,linked,mme
+MMLU,linked,mmlu
+MMLU (8-lang average),family,MMLU
+MMLU (Acc.),linked,mmlu
+MMLU (CoT),linked,mmlu
 MMLU (EM),linked,mmlu
 MMLU (Pass@1),linked,mmlu
+MMLU Pro,linked,mmlu-pro
+MMLU Pro (CoT),linked,mmlu-pro
 MMLU-Pro,linked,mmlu-pro
+MMLU-Pro (Acc.),linked,mmlu-pro
 MMLU-Pro (EM),linked,mmlu-pro
 MMLU-ProX,linked,mmlu-prox
+MMLU-ProX (avg en/de/fr/es/it/ja/zh/hi/pt/ko),linked,mmlu-prox
+MMLU-ProX (avg over langs),linked,mmlu-prox
 MMLU-Redux,linked,mmlu-redux
+MMLU-Redux (Acc.),linked,mmlu-redux
 MMLU-Redux (EM),linked,mmlu-redux
+MMLongBench-128K,review,
+MMLongBench-DOC (Acc),linked,mmlongbench-doc
 MMLongBench-Doc,linked,mmlongbench-doc
 MMMLU,linked,ref-mmmlu
 MMMLU (EM),linked,ref-mmmlu
+MMMLU-non-English (Acc.),linked,ref-mmmlu
 MMMU,linked,mmmu
+MMMU (Val),linked,mmmu
+"MMMU (val, Pass@1)",linked,mmmu
+MMMU Pro^,linked,ref-mmmu-pro
 MMMU-Pro,linked,ref-mmmu-pro
 MMMU-Pro (EM),linked,ref-mmmu-pro
+MMMU-Pro (Pass@1),linked,ref-mmmu-pro
 MMMU-Pro (w/ python),linked,ref-mmmu-pro
 MMMU-Pro w/ python,linked,ref-mmmu-pro
+MMMU_Pro,linked,ref-mmmu-pro
+MMMU_VAL,linked,mmmu
+MMMUval,linked,mmmu
 MMStar,linked,mmstar
+MMStar (Acc),linked,mmstar
+MMT-Bench,linked,mmt-bench
 MMVU,linked,mmvu
+MMVU (Pass@1),linked,mmvu
+MMVet (Acc),linked,mm-vet
+MMVet_turbo,review,
+MM_MT_Bench,linked,mm-mt-bench
 MRCR 1M (MMR),family,OpenAI MRCR
 MRCR v2 256K (8-needle),family,OpenAI MRCR
+MTOB (full book) eng-\>kgv/kgv-\>eng,linked,ref-machine-translation-from-one-book-mtob
+MTOB (half book) eng-\>kgv/kgv-\>eng,linked,ref-machine-translation-from-one-book-mtob
+MUIRBENCH,linked,muirbench
 MVBench,linked,mvbench
 MathArena Apex (Pass@1),linked,ref-matharena-apex
+MathVerse_mini,linked,mathverse
 MathVision,linked,math-vision
 MathVision (w/ python),linked,math-vision
+MathVision_FULL,linked,math-vision
+MathVista,linked,mathvista
 MathVista (mini),linked,mathvista
+MathVista_MINI,linked,mathvista
+MathVista_MINI (Pass@1),linked,mathvista
+MathVista_mini,linked,mathvista
 Mathvista(mini),linked,mathvista
-MedXpertQA-MM,review,
-MotionBench,review,
+MedXpertQA-MM,linked,medxpertqa-mm
+MiniF2F pass@1,linked,minif2f
+MiniF2F pass@32,linked,minif2f
+MobileMiniWob++_SR,review,
+MotionBench,linked,motionbench
+Multi-Challenge,linked,ref-multichallenge
+Multi-SWE Bench,linked,multi-swe-bench
+Multi-SWE-Bench,linked,multi-swe-bench
 Multi-SWE-bench,linked,multi-swe-bench
 MultiChallenge,linked,ref-multichallenge
 MultiIF,linked,ref-multi-if
 MultiLoKo (EM),linked,multiloko
 MultiLoKo (LLM-Judge),linked,multiloko
+MultiPL-E,linked,multipl-e
+Multilingual Prompts,scope-excluded,
 NL2Repo,linked,nl2repo-bench
 NL2Repo-Bench,linked,nl2repo-bench
 NL2Repo-Bench (Score),linked,nl2repo-bench
-NOVA-63,review,
+NOVA-63,linked,nova-63
+NaturalQuestions (EM),linked,ref-natural-questions
 Nuscene,review,
+OCR-Bench_v2 (CN),linked,ocrbench-v2
+OCR-Bench_v2 (EN),linked,ocrbench-v2
 OCRBench,linked,ocrbench
-ODInW13,review,
+OCRBench (Acc),linked,ocrbench
+OCRBench-V2(en/zh),linked,ocrbench-v2
+OCRBenchV2(en/ch),linked,ocrbench-v2
+ODInW13,linked,odinw-13
+ODinW13,linked,odinw-13
 OJ-Bench (cpp),linked,ojbench
 OJBench,linked,ojbench
 OJBench (cpp),linked,ojbench
 OJBench (python),linked,ojbench
+OSWorld,family,OSWorld
 OSWorld 2.0,linked,osworld-2
 OSWorld V2.1,linked,osworld-2-1
+OSWorld-G (Acc),linked,osworld-g
 OSWorld-Verified,linked,osworld-verified
+OSWorldG,linked,osworld-g
 OfficeQA Pro,linked,ref-officeqa-pro
 OfficeQA Pro v2,family,OfficeQA
 OmniDocBench,family,OmniDocBench
 OmniDocBench 1.5,linked,ref-omnidocbench-1-5
 OmniDocBench1.5,linked,ref-omnidocbench-1-5
-PLawBench,review,
-PMC-VQA,review,
-PRBench-Finance,review,
-PRBench-Legal,review,
+OmniScience Accuracy,linked,ref-aa-omniscience
+OmniScience Non-Hallucination,linked,ref-aa-omniscience
+OmniSpatial,linked,omnispatial
+PIQA (Acc.),linked,ref-piqa
+PLawBench,linked,plawbench
+PMC-VQA,linked,pmc-vqa
+PRBench-Finance,linked,prbench-finance
+PRBench-Legal,linked,prbench-legal
 PaperBench,linked,paperbench
 PerceptionBench,linked,perceptionbench
+PerceptionTest_test,linked,ref-perception-test
+Pile-test (BPB),review,
+PinchBench,linked,pinchbench
 PolyMATH,linked,polymath
+PostTrain Bench v1.1,linked,posttrainbench-1-1
 PostTrain Bench v1.2,linked,posttrainbench-1-2
 PostTrainBench,family,PostTrainBench
+ProfBench (Search),review,
 Program Bench,linked,ref-programbench
 ProgramBench,linked,ref-programbench
 ProgramBench (Almost Solved),linked,ref-programbench
 ProgramBench (Almost@1),linked,ref-programbench
 QwenClawBench,internal,
-QwenQoderBench,review,
-QwenReactBench,review,
-QwenSVGBench,review,
-QwenSWEBench,review,
+QwenQoderBench,internal,
+QwenReactBench,internal,
+QwenSVGBench,internal,
+QwenSWEBench,internal,
 QwenWebBench,internal,
+RACE-High (Acc.),linked,ref-race
+RACE-Middle (Acc.),linked,ref-race
+RULER (1M),linked,ruler
+RULER @ 1M,linked,ruler
+RULER @ 256k,linked,ruler
+RULER @ 512k,linked,ruler
+RULER-100@1M,family,RULER
+RULER-100@256k,family,RULER
+RULER-100@512k,family,RULER
 RealWorldQA,linked,ref-realworldqa
-RefCOCO(avg),review,
-RefCOCO-avg (Acc@0.5),review,
-RefSpatialBench,review,
+RealWorldQA (Acc),linked,ref-realworldqa
+Ref-L4-test,linked,ref-l4
+RefCOCO,linked,refcoco
+RefCOCO(avg),family,RefCOCO series
+RefCOCO+,linked,refcoco-plus
+RefCOCO-avg (Acc@0.5),family,RefCOCO series
+RefCOCO-avg (val),family,RefCOCO series
+RefCOCO_avg,family,RefCOCO series
+RefCOCOg,linked,refcocog
+RefSpatialBench,linked,refspatial-bench
 ResearchRubrics,linked,researchrubrics
+RoboSpatialHome,review,
 SEC-Bench Pro (Pass@1),scope-excluded,
-SLAKE,review,
+SIFO,review,
+SIFO-multiturn,review,
+SLAKE,linked,slake
 SUNRGBD,review,
+SVG-Bench,internal,
+SWE Atlas-QnA,linked,swe-atlas-qna
+SWE Atlas-Test Writing,linked,swe-atlas-test-writing
+SWE Bench Multilingual,linked,swe-bench-multilingual
+SWE Bench Pro,family,SWE-bench
+SWE Bench Verified,linked,swe-bench-verified
 SWE Marathon v1.1,family,SWE-Marathon
+SWE Multilingual,linked,swe-bench-multilingual
 SWE Multilingual (Resolved),linked,swe-bench-multilingual
 SWE Pro (Resolved),family,SWE-bench
+SWE Refactor Bench,linked,swe-refactor-bench
 SWE Verified (Resolved),linked,swe-bench-verified
+SWE-Bench (Codex),family,SWE-bench
+SWE-Bench (OpenCode),family,SWE-bench
+SWE-Bench (OpenHands),family,SWE-bench
 SWE-Bench Multilingual,linked,swe-bench-multilingual
+SWE-Bench Multilingual (OpenHands),linked,swe-bench-multilingual
 SWE-Bench Pro,family,SWE-bench
 SWE-Bench Verified,linked,swe-bench-verified
+SWE-Bench verified,linked,swe-bench-verified
+SWE-Dev,review,
 SWE-Marathon,linked,swe-marathon
 SWE-Marathon (v1.1),family,SWE-Marathon
 SWE-bench Multilingual,linked,swe-bench-multilingual
 SWE-bench Pro,family,SWE-bench
 SWE-bench Verified,linked,swe-bench-verified
-SaaS-Bench,review,
+SWE-fficiency,linked,swe-fficiency
+SaaS-Bench,linked,saas-bench
+Scale AI Multi Challenge,linked,ref-multichallenge
+Scale AI Multi-Challenge,linked,ref-multichallenge
 SciCode,linked,scicode
+SciCode (subtask),linked,scicode
+ScreenSpot,linked,screenspot
 ScreenSpot Pro,linked,ref-screenspot-pro
+ScreenSpot-Pro (Acc),linked,ref-screenspot-pro
+ScreenSpot-V2 (Acc),linked,screenspot-v2
 Seal-0,linked,seal-0
 SecCodeBench,scope-excluded,
 Simple-QA verified (EM),linked,ref-simpleqa-verified
+SimpleQA,linked,ref-simpleqa
 SimpleQA (Correct),linked,ref-simpleqa
+SimpleQA (exact match),linked,ref-simpleqa
 SimpleQA-Verified (EM),linked,ref-simpleqa-verified
 SimpleQA-Verified (Pass@1),linked,ref-simpleqa-verified
 SimpleVQA,linked,simplevqa
 SkillsBench,linked,skillsbench
 SkillsBench Avg5,linked,skillsbench
-SpreadsheetBench 2,family,SpreadsheetBench
+SpreadsheetBench 2,linked,spreadsheetbench-2
+SpreadsheetBench-v1,linked,ref-spreadsheetbench
 SuperGPQA,linked,supergpqa
 SuperGPQA (EM),linked,supergpqa
+SysBench,review,
+TAU-Airline,linked,tau-bench
+TAU-Retail,linked,tau-bench
 TAU1-Airline,linked,tau-bench
 TAU1-Retail,linked,tau-bench
 TAU2-Airline,linked,tau2-bench
@@ -333,6 +584,15 @@ TAU2-Bench,linked,tau2-bench
 TAU2-Retail,linked,tau2-bench
 TAU2-Telecom,linked,tau2-bench
 TAU3-Bench,linked,tau3-bench
+Tau3 Banking,linked,tau3-bench
+TauBench V2,linked,tau2-bench
+TauBench V2 (Airline),linked,tau2-bench
+TauBench V2 (Average),linked,tau2-bench
+TauBench V2 (Retail),linked,tau2-bench
+TauBench V2 (Telecom),linked,tau2-bench
+TauBench V3,linked,tau3-bench
+TempCompass_overall,linked,tempcompass
+Terminal Bench (hard subset),family,Terminal-Bench
 Terminal Bench 2,linked,terminal-bench-2-0
 Terminal Bench 2.0,linked,terminal-bench-2-0
 Terminal Bench 2.0 (Acc),linked,terminal-bench-2-0
@@ -340,6 +600,8 @@ Terminal Bench 2.1,linked,terminal-bench-2-1
 Terminal Bench 2.1 (Best Reported Harness),linked,terminal-bench-2-1
 Terminal Bench 2.1 (Terminus-2),linked,terminal-bench-2-1
 Terminal Bench 3.0,linked,terminal-bench-3-0
+Terminal Bench 4.0,linked,terminal-bench-4-0
+Terminal Bench Core 2.0,linked,terminal-bench-2-0
 Terminal Bench Hard,family,Terminal-Bench
 Terminal-Bench,family,Terminal-Bench
 Terminal-Bench 2.0,linked,terminal-bench-2-0
@@ -353,6 +615,7 @@ Terminal-Bench 3.0 (Pass@1),linked,terminal-bench-3-0
 Terminal-Bench 4.0,linked,terminal-bench-4-0
 Terminal-Bench 4.0 (Pass@1),linked,terminal-bench-4-0
 Terminal-Bench-Science 0.1,family,Terminal-Bench-Science
+TextVQA,linked,ref-textvqa
 Tool Decathlon,linked,toolathlon
 Tool-Decathlon,linked,toolathlon
 Tool-Decathlon (Pass@1),linked,toolathlon
@@ -361,30 +624,56 @@ Toolathlon (Pass@1),linked,toolathlon
 Toolathlon Verified,linked,toolathlon-verified
 Toolathlon Verified (Pass@1),linked,toolathlon-verified
 Toolathlon-Verified,linked,toolathlon-verified
+TreeBench,review,
 TriviaQA (EM),linked,ref-triviaqa
+TydiQA,linked,tydi-qa
+USAMO 2026,family,USAMO
+UniSvg,review,
 V*,linked,ref-v-bench
 V* (w/ python),linked,ref-v-bench
+VIBE-Pro,review,
+VIBE-V2,internal,
 VITA-Bench,linked,vitabench
+VSI-Bench,linked,vsi-bench
+Vals.ai Financial Agent 1.1,linked,finance-agent-1-1
 Vending Bench 2,family,Vending-Bench
 Video-MME (w. sub),linked,video-mme
+Video-MME (w/ sub.),linked,video-mme
+Video-MME(w/o sub),linked,video-mme
+Video-MMMU,linked,ref-video-mmmu
 VideoMME,linked,video-mme
+VideoMME (w/ sub),linked,video-mme
+VideoMME w sub.,linked,video-mme
+VideoMME w/o sub.,linked,video-mme
 VideoMME(w sub.),linked,video-mme
 VideoMME(w/o sub.),linked,video-mme
 VideoMMMU,linked,ref-video-mmmu
-WMT24++,review,
+VideoMMMU (Pass@1),linked,ref-video-mmmu
+VisuLogic,linked,visulogic
+WMT24++,linked,wmt24-plus-plus
+WMT24++ (en-\>xx),linked,wmt24-plus-plus
+WMT24++ (en→xx),linked,wmt24-plus-plus
 We-Math,linked,we-math
+WeMath,linked,we-math
+WebArena (vision),family,WebArena
+WebVoyager,linked,webvoyager
+Webquest-MultiQA,linked,webquest
+Webquest-SingleQA,linked,webquest
 WideSearch,linked,widesearch
 WideSearch (item-f1 Agent Swarm),linked,widesearch
 WideSearch (item-f1),linked,widesearch
+WinoGrande (Acc.),linked,ref-winogrande
 WinoGrande (EM),linked,ref-winogrande
 WorkSpaceBench,review,
 WorldVQA,linked,worldvqa
 WorldVQA ForceAnswer,linked,worldvqa
 WritingBench,linked,writingbench
+YC-Bench,review,
 ZEROBench,linked,ref-zerobench
 ZEROBench_sub,linked,ref-zerobench
 ZeroBench,linked,ref-zerobench
 ZeroBench (pass@5),linked,ref-zerobench
+ZeroBench (sub),linked,ref-zerobench
 ZeroBench (w/ tools),linked,ref-zerobench
 ZeroBench-main (w/tools),linked,ref-zerobench
 ZeroBench-main w/ tools (Pass@5),linked,ref-zerobench

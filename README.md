@@ -24,7 +24,7 @@ Mint means we found a benchmark with that name; dark green marks use in an OpenA
 
 <a name="choose-a-benchmark-by-the-task"></a><a name="benchmark-directory"></a><a name="domain-coding"></a><a name="coding"></a><a name="domain-cua"></a><a name="cua"></a><a name="domain-reasoning"></a><a name="reasoning"></a><a name="domain-multimodal"></a><a name="multimodal"></a><a name="domain-embodied"></a><a name="embodied"></a><a name="domain-safety"></a><a name="safety"></a><a name="domain-long-context"></a><a name="long-context--memory"></a><a name="domain-ai-research"></a><a name="autoresearch"></a><a name="domain-rsi"></a><a name="rsi"></a><a name="domain-general"></a><a name="general"></a>
 
-[All 691 editions](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) · [Field tables on GitHub](guide/benchmarks.md)
+[All 762 editions](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) · [Field tables on GitHub](guide/benchmarks.md)
 
 <a name="add-or-correct-a-record"></a><a name="contribute-with-your-agent"></a>
 

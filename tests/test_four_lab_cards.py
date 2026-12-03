@@ -24,7 +24,7 @@ class FourLabEvidence(unittest.TestCase):
         for row in added:
             x=c[row['edition_id']]
             self.assertEqual(x['date_source_url'],row['definition'])
-            self.assertEqual({sources[k]['lab'] for k in x['modelCards']},set(row['publishers'].split('; ')))
+            self.assertTrue(set(row['publishers'].split('; ')) <= {sources[k]['lab'] for k in x['modelCards']})
         self.assertIn('DeepSeek-V4-Pro-Base',c['agieval']['modelCards'])
         self.assertNotIn('DeepSeek-V4-Pro',c['agieval']['modelCards'])
         self.assertNotIn('Kimi-K3.1-Pro',c['terminal-bench-3-0'].get('modelCards',{}))

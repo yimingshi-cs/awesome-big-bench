@@ -1,0 +1,41 @@
+previous_label,outcome_for_previous_observations,target,reason,evidence
+MLS-Bench-Lite,linked,mls-bench-lite,Named protocol and public definition checked.,https://arxiv.org/abs/2605.08678v1
+ODInW13,linked,odinw-13,Named protocol and public definition checked.,https://arxiv.org/abs/2112.03857v1
+RefCOCO(avg),family,RefCOCO series,"Related RefCOCO family, not an exact score for RefCOCO, RefCOCO+ or RefCOCOg individually.",https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md
+RefSpatialBench,linked,refspatial-bench,Named protocol and public definition checked.,https://arxiv.org/abs/2506.04308v1
+$OneMillion-Bench (expert score),linked,onemillion-bench,Named protocol and public definition checked.,https://arxiv.org/abs/2603.07980v1
+AndroidBench,linked,android-bench,Named protocol and public definition checked.,https://github.com/android-bench/android-bench/blob/main/docs/tech_report.md
+Apex Bench v1.1,review,,The update supplies a score but no protocol link identifying Mercor APEX-Agents vs MathArena Apex; do not infer from the score.,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md
+ArenaHard (GPT-4-1106),family,Arena-Hard,Judge name is not an edition; do not attach this to v2.,https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md
+Automation Bench-AA,linked,automationbench-aa,Kimi cites AA’s partner run on a private subset of the public AutomationBench protocol; not the public Zapier run.,https://artificialanalysis.ai/evaluations/automationbench-aa/
+CFEval,review,,"A Codeforces-style rating does not identify the contest window, tasks or a CodeElo edition.",https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md
+CNMO 2024 (Pass@1),review,,"The model report specifies the year and aggregation, but no verified task manifest/grader for this edition.",https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md
+CoWorkBench,internal,,Publisher explicitly calls this in-house.,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/4f885e51d6bbfee5866446d56d3f96f336c39723/README.md#L328
+CorpFin v2,linked,corpfin-v2,Named protocol and public definition checked.,https://www.vals.ai/benchmarks/corp_fin_v2
+CorpusQA 1M (ACC),linked,corpusqa-1m,Named protocol and public definition checked.,https://huggingface.co/datasets/Tongyi-Zhiwen/CorpusQA
+CountBench,linked,countbench,Named protocol and public definition checked.,https://arxiv.org/abs/2302.12066v1
+Creative Writing v3,linked,creative-writing-v3,Named protocol and public definition checked.,https://eqbench.com/creative_writing.html
+FACTS Parametric (EM),linked,facts-parametric,Named protocol and public definition checked.,https://deepmind.google/blog/facts-benchmark-suite-systematically-evaluating-the-factuality-of-large-language-models/
+HANDBOOK.md,linked,handbook-md,Named protocol and public definition checked.,https://arxiv.org/abs/2607.25398v1
+Hypersim,review,,"A dataset with several possible tasks. Omni3D is explicit for Qwen3-VL, not established for the older Qwen3.5 row.",https://arxiv.org/html/2511.21631v1#S5.SS5
+Legal Research Bench,linked,legal-research-bench,Named protocol and public definition checked.,https://www.vals.ai/benchmarks/legal_research
+Longform Writing,review,,A thinking budget is documented; it does not establish a public suite or the LongWriter identity.,https://huggingface.co/moonshotai/Kimi-K2-Thinking/blob/a51ccc050d73dab088bf7b0e2dd9b30ae85a4e55/README.md
+MAXIFE,linked,maxife,Named protocol and public definition checked.,https://aclanthology.org/2025.acl-long.698/
+MedXpertQA-MM,linked,medxpertqa-mm,Named protocol and public definition checked.,https://arxiv.org/abs/2501.18362v1
+MotionBench,linked,motionbench,Named protocol and public definition checked.,https://arxiv.org/abs/2501.02955v1
+NOVA-63,linked,nova-63,Named protocol and public definition checked.,https://aclanthology.org/2025.emnlp-main.364/
+Nuscene,review,,"A dataset name with no confirmed mapping from this card to a nuScenes task, split and metric.",https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md
+PLawBench,linked,plawbench,Named protocol and public definition checked.,https://arxiv.org/abs/2601.16669v1
+PMC-VQA,linked,pmc-vqa,Named protocol and public definition checked.,https://arxiv.org/abs/2305.10415v1
+PRBench-Finance,linked,prbench-finance,Named protocol and public definition checked.,https://arxiv.org/abs/2511.11562v1
+PRBench-Legal,linked,prbench-legal,Named protocol and public definition checked.,https://arxiv.org/abs/2511.11562v1
+QwenQoderBench,internal,,Publisher explicitly calls this in-house.,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/4f885e51d6bbfee5866446d56d3f96f336c39723/README.md#L328
+QwenReactBench,internal,,Publisher explicitly calls this in-house.,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/4f885e51d6bbfee5866446d56d3f96f336c39723/README.md#L328
+QwenSVGBench,internal,,Publisher explicitly calls this in-house.,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/4f885e51d6bbfee5866446d56d3f96f336c39723/README.md#L328
+QwenSWEBench,internal,,Publisher explicitly calls this in-house.,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/4f885e51d6bbfee5866446d56d3f96f336c39723/README.md#L328
+RefCOCO-avg (Acc@0.5),family,RefCOCO series,Do not distribute this aggregate score to the three underlying versions.,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md
+SLAKE,linked,slake,Named protocol and public definition checked.,https://arxiv.org/abs/2102.09542v1
+SUNRGBD,review,,Qwen3-VL documents the Omni3D setting; the earlier Qwen3.5 row does not establish the same evaluation.,https://arxiv.org/html/2511.21631v1#S5.SS5
+SaaS-Bench,linked,saas-bench,"Kimi K3 technical report, bibliography [109], identifies the computer-use paper (2605.15777), not coding benchmark 2605.17526.",https://arxiv.org/html/2607.24653v2#bib.bib106
+WMT24++,linked,wmt24-plus-plus,Named protocol and public definition checked.,https://arxiv.org/abs/2502.12404v1
+WorkSpaceBench,review,,Named in the source; insufficient evidence for the exact public suite and grading protocol.,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/4f885e51d6bbfee5866446d56d3f96f336c39723/README.md

@@ -411,5 +411,1561 @@
         "label": 0
       }
     ]
+  },
+  {
+    "id": "MiniMax-M3.1-Flash",
+    "lab": "MiniMax",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/blob/ce7f4df87d2e05262f5775f373dac4772f134041/README.md",
+    "raw": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/resolve/ce7f4df87d2e05262f5775f373dac4772f134041/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "label": 0,
+        "header": "MiniMax M3.1 Flash"
+      }
+    ]
+  },
+  {
+    "id": "MiniMax-M2.5",
+    "lab": "MiniMax",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/blob/36f171c15db66576b4b40a4011eb77fe9ac770c2/README.md",
+    "raw": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/36f171c15db66576b4b40a4011eb77fe9ac770c2/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "label": 0,
+        "header": "MiniMax-M2.5"
+      }
+    ]
+  },
+  {
+    "id": "Kimi-K2-Instruct-0905",
+    "lab": "Moonshot AI",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905/blob/ac6c49f04883bd0a0598b790693a72061c676629/README.md",
+    "raw": "https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905/resolve/ac6c49f04883bd0a0598b790693a72061c676629/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": 2,
+        "label": 0,
+        "setting_col": 1,
+        "header": "K2-Instruct-0905"
+      }
+    ]
+  },
+  {
+    "id": "Kimi-VL-A3B-Thinking-2506",
+    "lab": "Moonshot AI",
+    "url": "https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking-2506/blob/aa1730989e7558695b44ee493623e03bd325a994/README.md",
+    "raw": "https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking-2506/resolve/aa1730989e7558695b44ee493623e03bd325a994/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": -1,
+        "label": 0,
+        "header": "Kimi-VL-A3B-Thinking-2506"
+      },
+      {
+        "table": 1,
+        "column": 1,
+        "label": 0,
+        "header": "Kimi-VL-A3B-Thinking-2506"
+      },
+      {
+        "table": 2,
+        "column": 1,
+        "label": 0,
+        "header": "Kimi-VL-A3B-Thinking-2506"
+      }
+    ]
+  },
+  {
+    "id": "Qwen2.5-VL-72B-Instruct",
+    "lab": "Qwen",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/blob/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+    "raw": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct/resolve/89c86200743eec961a297729e7990e8f2ddbc4c5/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": -1,
+        "label": 0,
+        "header": "Qwen2.5-VL-72B"
+      },
+      {
+        "table": 1,
+        "column": -1,
+        "label": 0,
+        "header": "Qwen2.5VL-72B"
+      },
+      {
+        "table": 2,
+        "column": -1,
+        "label": 0,
+        "header": "Qwen2.5VL-72B"
+      }
+    ]
+  },
+  {
+    "id": "Llama-3.3-70B-Instruct",
+    "lab": "Meta",
+    "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct/blob/6f6073b423013f6a7d4d9f39144961bfbfbc386b/README.md",
+    "raw": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct/resolve/6f6073b423013f6a7d4d9f39144961bfbfbc386b/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 2,
+        "column": 6,
+        "label": 1,
+        "setting_col": 3,
+        "header": "Llama-3.3 70B Instruct"
+      }
+    ]
+  },
+  {
+    "id": "NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+    "lab": "NVIDIA",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md",
+    "raw": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/resolve/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "column": 1,
+        "label": 0,
+        "header": "NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+      }
+    ],
+    "display": "Nemotron 3 Nano"
+  },
+  {
+    "id": "NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+    "lab": "NVIDIA",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md",
+    "raw": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/resolve/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": 1,
+        "label": 0,
+        "subrows": {
+          "Airline": "TauBench V2",
+          "Retail": "TauBench V2",
+          "Telecom": "TauBench V2",
+          "Average": "TauBench V2"
+        },
+        "header": "Nemotron 3 Super"
+      }
+    ],
+    "display": "Nemotron 3 Super"
+  },
+  {
+    "id": "NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "lab": "NVIDIA",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16/blob/77df655d5e9f8362164ed14dd8b48f8bce657498/README.md",
+    "raw": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16/resolve/77df655d5e9f8362164ed14dd8b48f8bce657498/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": 1,
+        "label": 0,
+        "subrows": {
+          "Airline": "TauBench V3",
+          "Retail": "TauBench V3",
+          "Telecom": "TauBench V3",
+          "Banking": "TauBench V3",
+          "Average": "TauBench V3",
+          "without web search": "Vals.ai Financial Agent 1.1",
+          "with web search": "Vals.ai Financial Agent 1.1"
+        },
+        "header": "N-3-Ultra 550B-A55B"
+      }
+    ],
+    "display": "Nemotron 3 Ultra"
+  },
+  {
+    "id": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+    "lab": "NVIDIA",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/blob/e0590ed2f3a564fd99725d9d891cb09deb7cc201/README.md",
+    "raw": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/resolve/e0590ed2f3a564fd99725d9d891cb09deb7cc201/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": -1,
+        "label": 0,
+        "header": "Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2)"
+      }
+    ],
+    "display": "Nemotron 3.5 Bolt (24 GB)"
+  },
+  {
+    "id": "Llama-4-Maverick-Base",
+    "lab": "Meta",
+    "url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct/blob/73d14711bcc77c16df3470856949c3764056b617/README.md",
+    "raw": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct/resolve/73d14711bcc77c16df3470856949c3764056b617/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 2,
+        "column": -1,
+        "label": 1,
+        "header_row": 1,
+        "setting_col": 3,
+        "header": "Llama 4 Maverick"
+      }
+    ],
+    "file": "Llama-4-Maverick-17B-128E-Instruct.md",
+    "display": "Llama 4 Maverick (Base)"
+  },
+  {
+    "id": "Llama-4-Maverick-Instruct",
+    "lab": "Meta",
+    "url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct/blob/73d14711bcc77c16df3470856949c3764056b617/README.md",
+    "raw": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct/resolve/73d14711bcc77c16df3470856949c3764056b617/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 3,
+        "column": -1,
+        "label": 1,
+        "header_row": 1,
+        "setting_col": 3,
+        "header": "Llama 4 Maverick"
+      }
+    ],
+    "file": "Llama-4-Maverick-17B-128E-Instruct.md",
+    "display": "Llama 4 Maverick (Instruct)"
+  },
+  {
+    "id": "Devstral-2-123B-Instruct-2512",
+    "lab": "Mistral AI",
+    "url": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512/blob/9e1ea36ef022e0eeee598f0edbd27a54b8e09334/README.md",
+    "raw": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512/resolve/9e1ea36ef022e0eeee598f0edbd27a54b8e09334/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "header": "Devstral 2",
+        "across": [
+          [
+            2,
+            "SWE Bench Verified",
+            "SWE Bench Verified",
+            ""
+          ],
+          [
+            3,
+            "SWE Bench Multilingual",
+            "SWE Bench Multilingual",
+            ""
+          ],
+          [
+            4,
+            "Terminal Bench 2",
+            "Terminal Bench 2",
+            ""
+          ]
+        ]
+      }
+    ],
+    "display": "Devstral 2"
+  },
+  {
+    "id": "Mistral-Large-4-1T-A52B",
+    "lab": "Mistral AI",
+    "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/6c0166e17ab8a3d504ff1553804abec9fb0993dc/README.md",
+    "raw": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/6c0166e17ab8a3d504ff1553804abec9fb0993dc/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "header": "Mistral Large 4",
+        "attested": [
+          [
+            "ML4 scores **48%**",
+            "Artificial Analysis Coding Agent Index",
+            "publisher cites AA"
+          ],
+          [
+            "Mistral Large 4 scores **26**",
+            "Artificial Analysis Intelligence Index v5",
+            "publisher cites AA"
+          ]
+        ]
+      }
+    ],
+    "display": "Mistral Large 4"
+  },
+  {
+    "id": "DeepSeek-V3-Base",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/e815299b0bcbac849fa540c768ef21845365c9eb/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-V3/resolve/e815299b0bcbac849fa540c768ef21845365c9eb/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 1,
+        "column": -1,
+        "label": 1,
+        "header": "DeepSeek-V3"
+      }
+    ],
+    "file": "DeepSeek-V3.md"
+  },
+  {
+    "id": "DeepSeek-V3-Chat",
+    "lab": "DeepSeek",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/e815299b0bcbac849fa540c768ef21845365c9eb/README.md",
+    "raw": "https://huggingface.co/deepseek-ai/DeepSeek-V3/resolve/e815299b0bcbac849fa540c768ef21845365c9eb/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 2,
+        "column": -1,
+        "label": 1,
+        "header": "DeepSeek V3"
+      }
+    ],
+    "file": "DeepSeek-V3.md"
+  },
+  {
+    "id": "GLM-4.5",
+    "lab": "Z.ai",
+    "url": "https://arxiv.org/html/2508.06471v1",
+    "raw": "https://arxiv.org/html/2508.06471v1",
+    "extension": ".html",
+    "tables": [
+      {
+        "table": 5,
+        "column": 1,
+        "label": 0,
+        "grid": true,
+        "skip_labels": [
+          "Average"
+        ],
+        "fragment": "S4.T3.13",
+        "header": "GLM- 4.5"
+      },
+      {
+        "table": 6,
+        "column": 1,
+        "label": 0,
+        "grid": true,
+        "skip_labels": [
+          "Average"
+        ],
+        "fragment": "S4.T4.13",
+        "header": "GLM- 4.5"
+      },
+      {
+        "table": 7,
+        "column": 1,
+        "label": 0,
+        "grid": true,
+        "skip_labels": [
+          "Average"
+        ],
+        "fragment": "S4.T5.7",
+        "header": "GLM- 4.5"
+      },
+      {
+        "table": 8,
+        "column": 1,
+        "label": 0,
+        "grid": true,
+        "skip_labels": [
+          "Average"
+        ],
+        "fragment": "S4.T6.7",
+        "header": "GLM- 4.5"
+      }
+    ]
+  },
+  {
+    "id": "Qwen3-VL-235B-A22B-Thinking",
+    "lab": "Qwen",
+    "url": "https://arxiv.org/html/2511.21631v1",
+    "raw": "https://arxiv.org/html/2511.21631v1",
+    "extension": ".html",
+    "tables": [
+      {
+        "table": 3,
+        "column": 2,
+        "label": 1,
+        "grid": true,
+        "fragment": "S5.T3.4",
+        "header": "Qwen3-VL 235B-A22B Thinking"
+      }
+    ],
+    "file": "Qwen3-VL.html"
+  },
+  {
+    "id": "DeepSeek-VL2",
+    "lab": "DeepSeek",
+    "url": "https://arxiv.org/html/2412.10302v1",
+    "raw": "https://arxiv.org/html/2412.10302v1",
+    "extension": ".html",
+    "tables": [
+      {
+        "table": 2,
+        "grid": true,
+        "header": "DeepSeek-VL2",
+        "across": [
+          [
+            4,
+            "DocVQA",
+            "DocVQA",
+            "(test)"
+          ],
+          [
+            5,
+            "ChartQA",
+            "ChartQA",
+            "(test)"
+          ],
+          [
+            6,
+            "InfoVQA",
+            "InfoVQA",
+            "(test)"
+          ],
+          [
+            7,
+            "TextVQA",
+            "TextVQA",
+            "(val)"
+          ],
+          [
+            8,
+            "OCRBench",
+            "OCRBench",
+            ""
+          ]
+        ],
+        "fragment": "S4.T3.6.1"
+      },
+      {
+        "table": 3,
+        "grid": true,
+        "header": "DeepSeek-VL2",
+        "across": [
+          [
+            2,
+            "MMStar",
+            "MMStar",
+            ""
+          ],
+          [
+            3,
+            "AI2D",
+            "AI2D",
+            "(test)"
+          ],
+          [
+            4,
+            "MMMU",
+            "MMMU",
+            "(val)"
+          ],
+          [
+            5,
+            "MME",
+            "MME",
+            ""
+          ],
+          [
+            6,
+            "MMBench",
+            "MMBench",
+            "(sum)"
+          ],
+          [
+            7,
+            "MMBench",
+            "MMBench",
+            "(en test)"
+          ],
+          [
+            8,
+            "MMBench-V1.1",
+            "MMBench-V1.1",
+            "(cn test)"
+          ],
+          [
+            9,
+            "MMT-Bench",
+            "MMT-Bench",
+            ""
+          ],
+          [
+            10,
+            "RealWorldQA",
+            "RealWorldQA",
+            ""
+          ],
+          [
+            11,
+            "MathVista",
+            "MathVista",
+            "(testmini)"
+          ]
+        ],
+        "fragment": "S5.T4.6.1"
+      },
+      {
+        "table": 4,
+        "grid": true,
+        "header": "DeepSeek-VL2",
+        "across": [
+          [
+            1,
+            "RefCOCO",
+            "RefCOCO",
+            "val"
+          ],
+          [
+            2,
+            "RefCOCO",
+            "RefCOCO",
+            "testA"
+          ],
+          [
+            3,
+            "RefCOCO",
+            "RefCOCO",
+            "testB"
+          ],
+          [
+            4,
+            "RefCOCO+",
+            "RefCOCO+",
+            "val"
+          ],
+          [
+            5,
+            "RefCOCO+",
+            "RefCOCO+",
+            "testA"
+          ],
+          [
+            6,
+            "RefCOCO+",
+            "RefCOCO+",
+            "testB"
+          ],
+          [
+            7,
+            "RefCOCOg",
+            "RefCOCOg",
+            "val"
+          ],
+          [
+            8,
+            "RefCOCOg",
+            "RefCOCOg",
+            "test"
+          ]
+        ],
+        "fragment": "S5.T5.4.1"
+      }
+    ]
+  },
+  {
+    "id": "Qwen2.5-Coder-7B-Instruct",
+    "lab": "Qwen",
+    "url": "https://arxiv.org/html/2409.12186v1",
+    "raw": "https://arxiv.org/html/2409.12186v1",
+    "extension": ".html",
+    "tables": [
+      {
+        "table": 14,
+        "grid": true,
+        "header": "Qwen2.5-Coder-7B-Instruct",
+        "across": [
+          [
+            2,
+            "HumanEval",
+            "HumanEval",
+            "HE"
+          ],
+          [
+            3,
+            "HumanEval",
+            "HumanEval+",
+            "HE+"
+          ],
+          [
+            4,
+            "MBPP",
+            "MBPP",
+            "MBPP"
+          ],
+          [
+            5,
+            "MBPP",
+            "MBPP+",
+            "MBPP+"
+          ],
+          [
+            6,
+            "BigCodeBench",
+            "BigCodeBench",
+            "Full"
+          ],
+          [
+            7,
+            "BigCodeBench",
+            "BigCodeBench",
+            "Hard"
+          ],
+          [
+            8,
+            "LiveCodeBench",
+            "LiveCodeBench",
+            "Pass@1"
+          ]
+        ],
+        "fragment": "S7.T13.2.1"
+      },
+      {
+        "table": 16,
+        "grid": true,
+        "header": "Qwen2.5-Coder-7B-Instruct",
+        "across": [
+          [
+            2,
+            "CRUXEval",
+            "CRUXEval",
+            "Input-CoT"
+          ],
+          [
+            3,
+            "CRUXEval",
+            "CRUXEval",
+            "Output-CoT"
+          ]
+        ],
+        "fragment": "S7.T15.2.1"
+      },
+      {
+        "table": 17,
+        "grid": true,
+        "header": "Qwen2.5-Coder-7B-Instruct",
+        "across": [
+          [
+            2,
+            "Aider",
+            "Aider",
+            "Pass@1"
+          ],
+          [
+            3,
+            "Aider",
+            "Aider",
+            "Pass@2"
+          ]
+        ],
+        "fragment": "S7.T16.2"
+      }
+    ],
+    "file": "Qwen2.5-Coder-32B-Instruct.html"
+  },
+  {
+    "id": "MiniMax-M3",
+    "lab": "MiniMax",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/8f11016727d9e05be3ca12d45ce8ad88ccb2bafe/README.md",
+    "raw": "https://huggingface.co/MiniMaxAI/MiniMax-M3/resolve/8f11016727d9e05be3ca12d45ce8ad88ccb2bafe/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "header": "MiniMax-M3",
+        "attested": [
+          [
+            "figures/benchmark.jpeg",
+            "SWE-Bench Verified",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "SWE-Bench Pro",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "Terminal Bench 2.1",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "SWE Atlas-QnA",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "NL2Repo",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "SWE Atlas-Test Writing",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "SWE-fficiency",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "LiveSQLBench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "CL-bench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "VIBE-V2",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "SVG-Bench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "PostTrainBench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "KernelBench Hard",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "PaperBench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "BrowseComp",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "DRACO",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "GDPval rubrics",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "BankerToolBench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "OfficeQA Pro",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "SpreadsheetBench-v1",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "YC-Bench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "LOCA-Bench (256k)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "MCP Atlas",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "Apex-Agents",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "Claw-Eval",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "OSWorld-Verified",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "OmniDocBench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "MMMU-Pro",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "Video-MMMU",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "VideoMME (w/ sub)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "IMO 2025",
+            "reviewed figure, focal column"
+          ],
+          [
+            "figures/benchmark.jpeg",
+            "USAMO 2026",
+            "reviewed figure, focal column"
+          ]
+        ],
+        "asset_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3/resolve/8f11016727d9e05be3ca12d45ce8ad88ccb2bafe/figures/benchmark.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "GLM-4.6V",
+    "lab": "Z.ai",
+    "url": "https://huggingface.co/zai-org/GLM-4.6V/blob/4e2d47eb0b41c5280d8294b17cef9e94fdcfff46/README.md",
+    "raw": "https://huggingface.co/zai-org/GLM-4.6V/resolve/4e2d47eb0b41c5280d8294b17cef9e94fdcfff46/README.md",
+    "extension": ".md",
+    "tables": [
+      {
+        "table": 0,
+        "header": "GLM-4.6V",
+        "attested": [
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MMBench V1.1",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MMBench V1.1 (CN)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MMStar",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "BLINK (Val)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MUIRBENCH",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MMMU (Val)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MMMU_Pro",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "VideoMMMU",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MathVista",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "AI2D",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "DynaMath",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "WeMath",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "ZeroBench (sub)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MMBrowseComp",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "Design2Code",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "Flame-React-Eval",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "OSWorld",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "AndroidWorld",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "WebVoyager",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "Webquest-SingleQA",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "Webquest-MultiQA",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MMLongBench-Doc",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "MMLongBench-128K",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "LVBench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "OCRBench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "OCR-Bench_v2 (EN)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "OCR-Bench_v2 (CN)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "ChartQAPro",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "ChartMuseum",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "CharXiv_Val-Reasoning",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "OmniSpatial",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "RefCOCO-avg (val)",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "TreeBench",
+            "reviewed figure, focal column"
+          ],
+          [
+            "![GLM-4.6V Benchmarks]",
+            "Ref-L4-test",
+            "reviewed figure, focal column"
+          ]
+        ],
+        "asset_url": "https://raw.githubusercontent.com/zai-org/GLM-V/e111410bc94b90fe19703ec89e07919b6cbbc49b/resources/bench_46v.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "Mistral-Large-3-Base",
+    "file": "Mistral-Large-3-675B-Instruct-2512.md",
+    "lab": "Mistral AI",
+    "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512/blob/51330c9da67945183568346369a07be224e5e1b0/README.md",
+    "raw": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512/resolve/51330c9da67945183568346369a07be224e5e1b0/README.md",
+    "extension": ".md",
+    "display": "Mistral Large 3 (Base)",
+    "tables": [
+      {
+        "table": 0,
+        "header": "Mistral Large 3 (Base)",
+        "attested": [
+          [
+            "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/IrPlvUUD-5-Phwi9QSevh.png",
+            "MMLU (8-lang average)",
+            "reviewed base-model figure"
+          ],
+          [
+            "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/IrPlvUUD-5-Phwi9QSevh.png",
+            "GPQA-Diamond (5-shot, no CoT)",
+            "reviewed base-model figure"
+          ],
+          [
+            "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/IrPlvUUD-5-Phwi9QSevh.png",
+            "SimpleQA (exact match)",
+            "reviewed base-model figure"
+          ],
+          [
+            "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/IrPlvUUD-5-Phwi9QSevh.png",
+            "AMC",
+            "reviewed base-model figure"
+          ],
+          [
+            "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/IrPlvUUD-5-Phwi9QSevh.png",
+            "LiveCodeBench (no CoT)",
+            "reviewed base-model figure"
+          ]
+        ],
+        "asset_url": "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/IrPlvUUD-5-Phwi9QSevh.png"
+      }
+    ]
+  },
+  {
+    "id": "Mistral-Large-3-675B-Instruct-2512",
+    "file": "Mistral-Large-3-675B-Instruct-2512.md",
+    "lab": "Mistral AI",
+    "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512/blob/51330c9da67945183568346369a07be224e5e1b0/README.md",
+    "raw": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512/resolve/51330c9da67945183568346369a07be224e5e1b0/README.md",
+    "extension": ".md",
+    "display": "Mistral Large 3 (Instruct)",
+    "tables": [
+      {
+        "table": 0,
+        "header": "Mistral Large 3 (Instruct)",
+        "attested": [
+          [
+            "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/fDFEymz4HZNsqFARB4u9Y.png",
+            "General Prompts",
+            "third-party human comparison"
+          ],
+          [
+            "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/fDFEymz4HZNsqFARB4u9Y.png",
+            "Multilingual Prompts",
+            "third-party human comparison"
+          ]
+        ],
+        "asset_url": "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/fDFEymz4HZNsqFARB4u9Y.png"
+      },
+      {
+        "table": 1,
+        "header": "Mistral Large 3 (Instruct)",
+        "attested": [
+          [
+            "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/eMdaAPcjOo8VyoGyFKxrE.png",
+            "LMArena Elo",
+            "publisher cites arena"
+          ]
+        ],
+        "asset_url": "https://cdn-uploads.huggingface.co/production/uploads/64161701107962562e9b1006/eMdaAPcjOo8VyoGyFKxrE.png"
+      }
+    ]
+  },
+  {
+    "id": "MiniMax-M2.7",
+    "file": "MiniMax-M2.7.md",
+    "lab": "MiniMax",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7/blob/0a6536713b0b03f3be97494e5cf8d22f668a3164/README.md",
+    "raw": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7/resolve/0a6536713b0b03f3be97494e5cf8d22f668a3164/README.md",
+    "extension": ".md",
+    "display": "MiniMax M2.7",
+    "tables": [
+      {
+        "table": 0,
+        "header": "MiniMax M2.7",
+        "attested": [
+          [
+            "figures/benchmark_overview.png",
+            "SWE Bench Pro",
+            "reviewed focal bars"
+          ],
+          [
+            "figures/benchmark_overview.png",
+            "Multi-SWE Bench",
+            "reviewed focal bars"
+          ],
+          [
+            "figures/benchmark_overview.png",
+            "VIBE-Pro",
+            "reviewed focal bars"
+          ],
+          [
+            "figures/benchmark_overview.png",
+            "MLE-Bench lite",
+            "reviewed focal bars"
+          ],
+          [
+            "figures/benchmark_overview.png",
+            "GDPval-AA",
+            "reviewed focal bars"
+          ],
+          [
+            "figures/benchmark_overview.png",
+            "Toolathlon",
+            "reviewed focal bars"
+          ],
+          [
+            "figures/benchmark_overview.png",
+            "MM-ClawBench",
+            "reviewed focal bars"
+          ],
+          [
+            "figures/benchmark_overview.png",
+            "Artificial Analysis",
+            "reviewed focal bars"
+          ]
+        ],
+        "asset_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7/resolve/0a6536713b0b03f3be97494e5cf8d22f668a3164/figures/benchmark_overview.png"
+      },
+      {
+        "table": 1,
+        "header": "MiniMax M2.7",
+        "attested": [
+          [
+            "On SWE-Pro, M2.7 achieved",
+            "SWE Multilingual",
+            "additional reported coding results"
+          ],
+          [
+            "On SWE-Pro, M2.7 achieved",
+            "Terminal Bench 2",
+            "additional reported coding results"
+          ],
+          [
+            "On SWE-Pro, M2.7 achieved",
+            "NL2Repo",
+            "additional reported coding results"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Qwen3-VL-235B-A22B-Instruct",
+    "file": "Qwen3-VL-235B-A22B-Instruct.md",
+    "lab": "Qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md",
+    "raw": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/resolve/710c13861be6c466e66de3f484069440b8f31389/README.md",
+    "extension": ".md",
+    "display": "Qwen3-VL 235B Instruct",
+    "tables": [
+      {
+        "table": 0,
+        "header": "Qwen3-VL 235B Instruct",
+        "attested": [
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MMMU_VAL",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MMMU_Pro",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MathVista_mini",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MathVision",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MathVerse_mini",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "VisuLogic",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MMBench_EN_V1.1_dev",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "RealWorldQA",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MMStar",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "SimpleVQA",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "HallusionBench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MM_MT_Bench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MIABench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MMLongBench-Doc",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "DocVQA_TEST",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "InfoVQA_TEST",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "AI2D_TEST",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "OCRBench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "OCRBenchV2(en/ch)",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "CC_OCR",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "CharXiv(RQ)",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "RefCOCO_avg",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "CountBench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "ODinW13",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "ARKitScenes",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "Hypersim",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "SUNRGBD",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "BLINK",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MUIRBENCH",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "ERQA",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "VSI-Bench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "EmbSpatialBench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "RefSpatialBench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "RoboSpatialHome",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "Video-MME(w/o sub)",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "MLVU",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "LVBench",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "CharadesSTA",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "VideoMMMU",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "ScreenSpot",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "ScreenSpot Pro",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "OSWorldG",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "AndroidWorld",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "Design2Code",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "ChartMimic_v2_Direct",
+            "reviewed multimodal figure"
+          ],
+          [
+            "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg",
+            "UniSvg",
+            "reviewed multimodal figure"
+          ]
+        ],
+        "asset_url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg"
+      },
+      {
+        "table": 1,
+        "header": "Qwen3-VL 235B Instruct",
+        "attested": [
+          [
+            "table_nothinking_text.jpg",
+            "MMLU",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "MMLU-Pro",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "MMLU-Redux",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "SuperGPQA",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "SimpleQA",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "CSimpleQA",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "AIME25",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "HMMT25",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "LiveBench1125",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "LCBV5",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "LCBV6 (25.02 - 25.05)",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "MultiPL-E",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "SIFO",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "SIFO-multiturn",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "IFEval",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "Arena-Hard v2",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "Creative Writing v3",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "WritingBench",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "BFCL-v3",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "MultiIF",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "MMLU-ProX",
+            "reviewed text figure"
+          ],
+          [
+            "table_nothinking_text.jpg",
+            "INCLUDE",
+            "reviewed text figure"
+          ]
+        ],
+        "asset_url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_text.jpg"
+      }
+    ]
   }
 ]

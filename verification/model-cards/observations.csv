@@ -656,3 +656,518 @@ Qwen3-235B-A22B-Thinking-2507,1,75,Qwen3-235B-A22B-Thinking-2507,MultiIF,
 Qwen3-235B-A22B-Thinking-2507,1,76,Qwen3-235B-A22B-Thinking-2507,MMLU-ProX,
 Qwen3-235B-A22B-Thinking-2507,1,77,Qwen3-235B-A22B-Thinking-2507,INCLUDE,
 Qwen3-235B-A22B-Thinking-2507,1,78,Qwen3-235B-A22B-Thinking-2507,PolyMATH,
+MiniMax-M3.1-Flash,1,68,MiniMax M3.1 Flash,Automation-Bench v1.0.6,
+MiniMax-M3.1-Flash,1,78,MiniMax M3.1 Flash,BankerToolBench,
+MiniMax-M3.1-Flash,1,88,MiniMax M3.1 Flash,GDP.pdf AA,
+MiniMax-M3.1-Flash,1,98,MiniMax M3.1 Flash,Terminal Bench 4.0,
+MiniMax-M3.1-Flash,1,108,MiniMax M3.1 Flash,LOCA-Bench 256K,
+MiniMax-M3.1-Flash,1,118,MiniMax M3.1 Flash,Agents’ Last Exam,
+MiniMax-M3.1-Flash,1,128,MiniMax M3.1 Flash,OSWorld 2.0,
+MiniMax-M3.1-Flash,1,138,MiniMax M3.1 Flash,PostTrain Bench v1.1,
+MiniMax-M3.1-Flash,1,148,MiniMax M3.1 Flash,DeepSWE v1.1,
+MiniMax-M3.1-Flash,1,158,MiniMax M3.1 Flash,NL2Repo-Bench,
+MiniMax-M3.1-Flash,1,168,MiniMax M3.1 Flash,SWE Refactor Bench,
+MiniMax-M3.1-Flash,1,178,MiniMax M3.1 Flash,CyberGym,
+MiniMax-M3.1-Flash,1,188,MiniMax M3.1 Flash,BabyVision (with tools),
+MiniMax-M3.1-Flash,1,198,MiniMax M3.1 Flash,HLE (without tools),
+MiniMax-M3.1-Flash,1,208,MiniMax M3.1 Flash,CharXiv RQ,
+MiniMax-M2.5,1,256,MiniMax-M2.5,AIME25,
+MiniMax-M2.5,1,257,MiniMax-M2.5,GPQA-D,
+MiniMax-M2.5,1,258,MiniMax-M2.5,HLE w/o tools,
+MiniMax-M2.5,1,259,MiniMax-M2.5,SciCode,
+MiniMax-M2.5,1,260,MiniMax-M2.5,IFBench,
+MiniMax-M2.5,1,261,MiniMax-M2.5,AA-LCR,
+Kimi-K2-Instruct-0905,2,71,K2-Instruct-0905,SWE-Bench verified,ACC
+Kimi-K2-Instruct-0905,2,72,K2-Instruct-0905,SWE-Bench Multilingual,ACC
+Kimi-K2-Instruct-0905,2,73,K2-Instruct-0905,Multi-SWE-Bench,ACC
+Kimi-K2-Instruct-0905,2,74,K2-Instruct-0905,Terminal-Bench,ACC
+Kimi-K2-Instruct-0905,2,75,K2-Instruct-0905,SWE-Dev,ACC
+Kimi-VL-A3B-Thinking-2506,1,47,Kimi-VL-A3B-Thinking-2506,MMBench-EN-v1.1 (Acc),
+Kimi-VL-A3B-Thinking-2506,1,48,Kimi-VL-A3B-Thinking-2506,RealWorldQA (Acc),
+Kimi-VL-A3B-Thinking-2506,1,49,Kimi-VL-A3B-Thinking-2506,OCRBench (Acc),
+Kimi-VL-A3B-Thinking-2506,1,50,Kimi-VL-A3B-Thinking-2506,MMStar (Acc),
+Kimi-VL-A3B-Thinking-2506,1,51,Kimi-VL-A3B-Thinking-2506,MMVet (Acc),
+Kimi-VL-A3B-Thinking-2506,1,53,Kimi-VL-A3B-Thinking-2506,"MMMU (val, Pass@1)",
+Kimi-VL-A3B-Thinking-2506,1,54,Kimi-VL-A3B-Thinking-2506,MMMU-Pro (Pass@1),
+Kimi-VL-A3B-Thinking-2506,1,56,Kimi-VL-A3B-Thinking-2506,MATH-Vision (Pass@1),
+Kimi-VL-A3B-Thinking-2506,1,57,Kimi-VL-A3B-Thinking-2506,MathVista_MINI (Pass@1),
+Kimi-VL-A3B-Thinking-2506,1,59,Kimi-VL-A3B-Thinking-2506,VideoMMMU (Pass@1),
+Kimi-VL-A3B-Thinking-2506,1,60,Kimi-VL-A3B-Thinking-2506,MMVU (Pass@1),
+Kimi-VL-A3B-Thinking-2506,1,61,Kimi-VL-A3B-Thinking-2506,Video-MME (w/ sub.),
+Kimi-VL-A3B-Thinking-2506,1,63,Kimi-VL-A3B-Thinking-2506,ScreenSpot-Pro (Acc),
+Kimi-VL-A3B-Thinking-2506,1,64,Kimi-VL-A3B-Thinking-2506,ScreenSpot-V2 (Acc),
+Kimi-VL-A3B-Thinking-2506,1,65,Kimi-VL-A3B-Thinking-2506,OSWorld-G (Acc),
+Kimi-VL-A3B-Thinking-2506,1,67,Kimi-VL-A3B-Thinking-2506,MMLongBench-DOC (Acc),
+Kimi-VL-A3B-Thinking-2506,2,78,Kimi-VL-A3B-Thinking-2506,MMBench-EN-v1.1 (Acc),
+Kimi-VL-A3B-Thinking-2506,2,79,Kimi-VL-A3B-Thinking-2506,RealWorldQA (Acc),
+Kimi-VL-A3B-Thinking-2506,2,80,Kimi-VL-A3B-Thinking-2506,OCRBench (Acc),
+Kimi-VL-A3B-Thinking-2506,2,81,Kimi-VL-A3B-Thinking-2506,MMStar (Acc),
+Kimi-VL-A3B-Thinking-2506,2,82,Kimi-VL-A3B-Thinking-2506,MMVet (Acc),
+Kimi-VL-A3B-Thinking-2506,2,84,Kimi-VL-A3B-Thinking-2506,"MMMU (val, Pass@1)",
+Kimi-VL-A3B-Thinking-2506,2,85,Kimi-VL-A3B-Thinking-2506,MMMU-Pro (Pass@1),
+Kimi-VL-A3B-Thinking-2506,2,86,Kimi-VL-A3B-Thinking-2506,MATH-Vision (Pass@1),
+Kimi-VL-A3B-Thinking-2506,2,87,Kimi-VL-A3B-Thinking-2506,MathVista_MINI (Pass@1),
+Kimi-VL-A3B-Thinking-2506,2,89,Kimi-VL-A3B-Thinking-2506,VideoMMMU (Pass@1),
+Kimi-VL-A3B-Thinking-2506,2,90,Kimi-VL-A3B-Thinking-2506,MMVU (Pass@1),
+Kimi-VL-A3B-Thinking-2506,2,91,Kimi-VL-A3B-Thinking-2506,Video-MME (w/ sub.),
+Kimi-VL-A3B-Thinking-2506,2,93,Kimi-VL-A3B-Thinking-2506,ScreenSpot-Pro (Acc),
+Kimi-VL-A3B-Thinking-2506,2,94,Kimi-VL-A3B-Thinking-2506,ScreenSpot-V2 (Acc),
+Kimi-VL-A3B-Thinking-2506,2,95,Kimi-VL-A3B-Thinking-2506,OSWorld-G (Acc),
+Kimi-VL-A3B-Thinking-2506,2,97,Kimi-VL-A3B-Thinking-2506,MMLongBench-DOC (Acc),
+Kimi-VL-A3B-Thinking-2506,3,104,Kimi-VL-A3B-Thinking-2506,MMLU,
+Kimi-VL-A3B-Thinking-2506,3,105,Kimi-VL-A3B-Thinking-2506,MMLU-Pro,
+Kimi-VL-A3B-Thinking-2506,3,106,Kimi-VL-A3B-Thinking-2506,MATH,
+Kimi-VL-A3B-Thinking-2506,3,107,Kimi-VL-A3B-Thinking-2506,GPQA-Diamond,
+Qwen2.5-VL-72B-Instruct,1,60,Qwen2.5-VL-72B,MMMUval,
+Qwen2.5-VL-72B-Instruct,1,61,Qwen2.5-VL-72B,MMMU_Pro,
+Qwen2.5-VL-72B-Instruct,1,62,Qwen2.5-VL-72B,MathVista_MINI,
+Qwen2.5-VL-72B-Instruct,1,63,Qwen2.5-VL-72B,MathVision_FULL,
+Qwen2.5-VL-72B-Instruct,1,64,Qwen2.5-VL-72B,Hallusion Bench,
+Qwen2.5-VL-72B-Instruct,1,65,Qwen2.5-VL-72B,MMBench_DEV_EN_V11,
+Qwen2.5-VL-72B-Instruct,1,66,Qwen2.5-VL-72B,AI2D_TEST,
+Qwen2.5-VL-72B-Instruct,1,67,Qwen2.5-VL-72B,ChartQA_TEST,
+Qwen2.5-VL-72B-Instruct,1,68,Qwen2.5-VL-72B,DocVQA_VAL,
+Qwen2.5-VL-72B-Instruct,1,69,Qwen2.5-VL-72B,MMStar,
+Qwen2.5-VL-72B-Instruct,1,70,Qwen2.5-VL-72B,MMVet_turbo,
+Qwen2.5-VL-72B-Instruct,1,71,Qwen2.5-VL-72B,OCRBench,
+Qwen2.5-VL-72B-Instruct,1,72,Qwen2.5-VL-72B,OCRBench-V2(en/zh),
+Qwen2.5-VL-72B-Instruct,1,73,Qwen2.5-VL-72B,CC-OCR,
+Qwen2.5-VL-72B-Instruct,2,79,Qwen2.5VL-72B,VideoMME w/o sub.,
+Qwen2.5-VL-72B-Instruct,2,80,Qwen2.5VL-72B,VideoMME w sub.,
+Qwen2.5-VL-72B-Instruct,2,81,Qwen2.5VL-72B,MVBench,
+Qwen2.5-VL-72B-Instruct,2,82,Qwen2.5VL-72B,MMBench-Video,
+Qwen2.5-VL-72B-Instruct,2,83,Qwen2.5VL-72B,LVBench,
+Qwen2.5-VL-72B-Instruct,2,84,Qwen2.5VL-72B,EgoSchema,
+Qwen2.5-VL-72B-Instruct,2,85,Qwen2.5VL-72B,PerceptionTest_test,
+Qwen2.5-VL-72B-Instruct,2,86,Qwen2.5VL-72B,MLVU_M-Avg_dev,
+Qwen2.5-VL-72B-Instruct,2,87,Qwen2.5VL-72B,TempCompass_overall,
+Qwen2.5-VL-72B-Instruct,3,94,Qwen2.5VL-72B,ScreenSpot,
+Qwen2.5-VL-72B-Instruct,3,95,Qwen2.5VL-72B,ScreenSpot Pro,
+Qwen2.5-VL-72B-Instruct,3,96,Qwen2.5VL-72B,AITZ_EM,
+Qwen2.5-VL-72B-Instruct,3,97,Qwen2.5VL-72B,Android Control High_EM,
+Qwen2.5-VL-72B-Instruct,3,98,Qwen2.5VL-72B,Android Control Low_EM,
+Qwen2.5-VL-72B-Instruct,3,99,Qwen2.5VL-72B,AndroidWorld_SR,
+Qwen2.5-VL-72B-Instruct,3,100,Qwen2.5VL-72B,MobileMiniWob++_SR,
+Qwen2.5-VL-72B-Instruct,3,101,Qwen2.5VL-72B,OSWorld,
+Llama-3.3-70B-Instruct,3,231,Llama-3.3 70B Instruct,MMLU (CoT),macro_avg/acc
+Llama-3.3-70B-Instruct,3,232,Llama-3.3 70B Instruct,MMLU Pro (CoT),macro_avg/acc
+Llama-3.3-70B-Instruct,3,233,Llama-3.3 70B Instruct,IFEval,
+Llama-3.3-70B-Instruct,3,234,Llama-3.3 70B Instruct,GPQA Diamond (CoT),acc
+Llama-3.3-70B-Instruct,3,235,Llama-3.3 70B Instruct,HumanEval,pass@1
+Llama-3.3-70B-Instruct,3,236,Llama-3.3 70B Instruct,MBPP EvalPlus (base),pass@1
+Llama-3.3-70B-Instruct,3,237,Llama-3.3 70B Instruct,MATH (CoT),sympy_intersection_score
+Llama-3.3-70B-Instruct,3,238,Llama-3.3 70B Instruct,BFCL v2,overall_ast_summary/macro_avg/valid
+Llama-3.3-70B-Instruct,3,239,Llama-3.3 70B Instruct,MGSM,em
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,112,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,MMLU-Pro,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,114,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,AIME25 (no tools),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,115,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,AIME25 (with tools),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,116,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,GPQA (no tools),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,117,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,GPQA (with tools),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,118,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,LiveCodeBench (v6 2025-08–2025-05),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,119,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,SciCode (subtask),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,120,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,HLE (no tools),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,121,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,HLE (with tools),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,122,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,MiniF2F pass@1,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,123,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,MiniF2F pass@32,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,125,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Terminal Bench (hard subset),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,126,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,SWE-Bench (OpenHands),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,127,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,TauBench V2 (Airline),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,128,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,TauBench V2 (Retail),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,129,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,TauBench V2 (Telecom),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,130,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,TauBench V2 (Average),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,131,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,BFCL v4,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,133,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,IFBench (prompt),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,134,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Scale AI Multi Challenge,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,135,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Arena-Hard-V2 (Hard Prompt),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,136,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Arena-Hard-V2 (Creative Writing),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,137,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,Arena-Hard-V2 (Average),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,139,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,AA-LCR,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,140,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,RULER-100@256k,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,141,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,RULER-100@512k,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,142,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,RULER-100@1M,
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,144,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,MMLU-ProX (avg over langs),
+NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,1,145,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,WMT24++ (en-\>xx),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,121,Nemotron 3 Super,MMLU-Pro,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,123,Nemotron 3 Super,AIME25 (no tools),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,124,Nemotron 3 Super,HMMT Feb25 (no tools),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,125,Nemotron 3 Super,HMMT Feb25 (with tools),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,126,Nemotron 3 Super,GPQA (no tools),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,127,Nemotron 3 Super,GPQA (with tools),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,128,Nemotron 3 Super,LiveCodeBench (v5 2024-07↔2024-12),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,129,Nemotron 3 Super,SciCode (subtask),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,130,Nemotron 3 Super,HLE (no tools),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,131,Nemotron 3 Super,HLE (with tools),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,133,Nemotron 3 Super,Terminal Bench (hard subset),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,134,Nemotron 3 Super,Terminal Bench Core 2.0,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,135,Nemotron 3 Super,SWE-Bench (OpenHands),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,136,Nemotron 3 Super,SWE-Bench (OpenCode),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,137,Nemotron 3 Super,SWE-Bench (Codex),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,138,Nemotron 3 Super,SWE-Bench Multilingual (OpenHands),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,140,Nemotron 3 Super,TauBench V2,Airline
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,141,Nemotron 3 Super,TauBench V2,Retail
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,142,Nemotron 3 Super,TauBench V2,Telecom
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,143,Nemotron 3 Super,TauBench V2,Average
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,144,Nemotron 3 Super,BrowseComp with Search,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,145,Nemotron 3 Super,BIRD Bench,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,147,Nemotron 3 Super,IFBench (prompt),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,148,Nemotron 3 Super,Scale AI Multi-Challenge,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,149,Nemotron 3 Super,Arena-Hard-V2,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,151,Nemotron 3 Super,AA-LCR,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,152,Nemotron 3 Super,RULER @ 256k,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,153,Nemotron 3 Super,RULER @ 512k,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,154,Nemotron 3 Super,RULER @ 1M,
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,156,Nemotron 3 Super,MMLU-ProX (avg over langs),
+NVIDIA-Nemotron-3-Super-120B-A12B-BF16,2,157,Nemotron 3 Super,WMT24++ (en→xx),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,121,N-3-Ultra 550B-A55B,Terminal Bench 2.1,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,122,N-3-Ultra 550B-A55B,GDPVal,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,123,N-3-Ultra 550B-A55B,SWE-Bench Verified,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,124,N-3-Ultra 550B-A55B,SWE-Bench Multilingual,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,125,N-3-Ultra 550B-A55B,ProfBench (Search),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,126,N-3-Ultra 550B-A55B,PinchBench,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,128,N-3-Ultra 550B-A55B,TauBench V3,Airline
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,129,N-3-Ultra 550B-A55B,TauBench V3,Retail
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,130,N-3-Ultra 550B-A55B,TauBench V3,Telecom
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,131,N-3-Ultra 550B-A55B,TauBench V3,Banking
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,132,N-3-Ultra 550B-A55B,TauBench V3,Average
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,133,N-3-Ultra 550B-A55B,BrowseComp,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,135,N-3-Ultra 550B-A55B,Vals.ai Financial Agent 1.1,without web search
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,136,N-3-Ultra 550B-A55B,Vals.ai Financial Agent 1.1,with web search
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,138,N-3-Ultra 550B-A55B,IOI 2025,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,139,N-3-Ultra 550B-A55B,LiveCodeBench (v6),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,140,N-3-Ultra 550B-A55B,IMOAnswerBench (no tools),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,141,N-3-Ultra 550B-A55B,IMOAnswerBench (with tools),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,142,N-3-Ultra 550B-A55B,Apex-Shortlist (no tools),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,143,N-3-Ultra 550B-A55B,Apex-Shortlist (with tools),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,144,N-3-Ultra 550B-A55B,GPQA (no tools),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,145,N-3-Ultra 550B-A55B,SciCode (subtask),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,146,N-3-Ultra 550B-A55B,HLE (no tools),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,147,N-3-Ultra 550B-A55B,HLE (with tools),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,148,N-3-Ultra 550B-A55B,CritPt (no tools),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,149,N-3-Ultra 550B-A55B,MMLU-Pro,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,150,N-3-Ultra 550B-A55B,OmniScience Accuracy,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,151,N-3-Ultra 550B-A55B,OmniScience Non-Hallucination,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,153,N-3-Ultra 550B-A55B,IFBench (prompt loose),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,154,N-3-Ultra 550B-A55B,Multi-Challenge,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,156,N-3-Ultra 550B-A55B,AA-LCR,
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,157,N-3-Ultra 550B-A55B,RULER (1M),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,158,N-3-Ultra 550B-A55B,Longbench v2 (≤ 1M),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,160,N-3-Ultra 550B-A55B,MMLU-ProX (avg en/de/fr/es/it/ja/zh/hi/pt/ko),
+NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,2,161,N-3-Ultra 550B-A55B,WMT24++ (en→xx),
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,136,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),GDPVal-AA-V2,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,137,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),Terminal-Bench 2.1,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,138,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),Tau3 Banking,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,139,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),HLE (no tools),
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,140,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),AA-Omniscience accuracy,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,141,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),SciCode,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,142,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),GPQA Diamond,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,143,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),AA-LCR,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,144,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),AA-Omniscience non-hallucination,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,145,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),PinchBench,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,146,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),MCP-Atlas,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,147,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),BrowseComp,
+NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,2,148,Nemotron 3.5 Bolt 74B-A9B-24GB (IQ2),WebArena (vision),
+Llama-4-Maverick-Base,3,253,Llama 4 Maverick,MMLU,macro_avg/acc_char
+Llama-4-Maverick-Base,3,254,Llama 4 Maverick,MMLU-Pro,macro_avg/em
+Llama-4-Maverick-Base,3,255,Llama 4 Maverick,MATH,em_maj1@1
+Llama-4-Maverick-Base,3,256,Llama 4 Maverick,MBPP,pass@1
+Llama-4-Maverick-Base,3,257,Llama 4 Maverick,TydiQA,average/f1
+Llama-4-Maverick-Base,3,258,Llama 4 Maverick,ChartQA,relaxed_accuracy
+Llama-4-Maverick-Base,3,259,Llama 4 Maverick,DocVQA,anls
+Llama-4-Maverick-Instruct,4,266,Llama 4 Maverick,MMMU,accuracy
+Llama-4-Maverick-Instruct,4,267,Llama 4 Maverick,MMMU Pro^,accuracy
+Llama-4-Maverick-Instruct,4,268,Llama 4 Maverick,MathVista,accuracy
+Llama-4-Maverick-Instruct,4,269,Llama 4 Maverick,ChartQA,relaxed_accuracy
+Llama-4-Maverick-Instruct,4,270,Llama 4 Maverick,DocVQA (test),anls
+Llama-4-Maverick-Instruct,4,271,Llama 4 Maverick,LiveCodeBench (10/01/2024-02/01/2025),pass@1
+Llama-4-Maverick-Instruct,4,272,Llama 4 Maverick,MMLU Pro,macro_avg/acc
+Llama-4-Maverick-Instruct,4,273,Llama 4 Maverick,GPQA Diamond,accuracy
+Llama-4-Maverick-Instruct,4,274,Llama 4 Maverick,MGSM,average/em
+Llama-4-Maverick-Instruct,4,275,Llama 4 Maverick,MTOB (half book) eng-\>kgv/kgv-\>eng,chrF
+Llama-4-Maverick-Instruct,4,276,Llama 4 Maverick,MTOB (full book) eng-\>kgv/kgv-\>eng,chrF
+Devstral-2-123B-Instruct-2512,1,35,Devstral 2,SWE Bench Verified,
+Devstral-2-123B-Instruct-2512,1,35,Devstral 2,SWE Bench Multilingual,
+Devstral-2-123B-Instruct-2512,1,35,Devstral 2,Terminal Bench 2,
+Mistral-Large-4-1T-A52B,1,105,Mistral Large 4,Artificial Analysis Coding Agent Index,publisher cites AA
+Mistral-Large-4-1T-A52B,1,111,Mistral Large 4,Artificial Analysis Intelligence Index v5,publisher cites AA
+DeepSeek-V3-Base,2,122,DeepSeek-V3,Pile-test (BPB),
+DeepSeek-V3-Base,2,123,DeepSeek-V3,BBH (EM),
+DeepSeek-V3-Base,2,124,DeepSeek-V3,MMLU (Acc.),
+DeepSeek-V3-Base,2,125,DeepSeek-V3,MMLU-Redux (Acc.),
+DeepSeek-V3-Base,2,126,DeepSeek-V3,MMLU-Pro (Acc.),
+DeepSeek-V3-Base,2,127,DeepSeek-V3,DROP (F1),
+DeepSeek-V3-Base,2,128,DeepSeek-V3,ARC-Easy (Acc.),
+DeepSeek-V3-Base,2,129,DeepSeek-V3,ARC-Challenge (Acc.),
+DeepSeek-V3-Base,2,130,DeepSeek-V3,HellaSwag (Acc.),
+DeepSeek-V3-Base,2,131,DeepSeek-V3,PIQA (Acc.),
+DeepSeek-V3-Base,2,132,DeepSeek-V3,WinoGrande (Acc.),
+DeepSeek-V3-Base,2,133,DeepSeek-V3,RACE-Middle (Acc.),
+DeepSeek-V3-Base,2,134,DeepSeek-V3,RACE-High (Acc.),
+DeepSeek-V3-Base,2,135,DeepSeek-V3,TriviaQA (EM),
+DeepSeek-V3-Base,2,136,DeepSeek-V3,NaturalQuestions (EM),
+DeepSeek-V3-Base,2,137,DeepSeek-V3,AGIEval (Acc.),
+DeepSeek-V3-Base,2,138,DeepSeek-V3,HumanEval (Pass@1),
+DeepSeek-V3-Base,2,139,DeepSeek-V3,MBPP (Pass@1),
+DeepSeek-V3-Base,2,140,DeepSeek-V3,LiveCodeBench-Base (Pass@1),
+DeepSeek-V3-Base,2,141,DeepSeek-V3,CRUXEval-I (Acc.),
+DeepSeek-V3-Base,2,142,DeepSeek-V3,CRUXEval-O (Acc.),
+DeepSeek-V3-Base,2,143,DeepSeek-V3,GSM8K (EM),
+DeepSeek-V3-Base,2,144,DeepSeek-V3,MATH (EM),
+DeepSeek-V3-Base,2,145,DeepSeek-V3,MGSM (EM),
+DeepSeek-V3-Base,2,146,DeepSeek-V3,CMath (EM),
+DeepSeek-V3-Base,2,147,DeepSeek-V3,CLUEWSC (EM),
+DeepSeek-V3-Base,2,148,DeepSeek-V3,C-Eval (Acc.),
+DeepSeek-V3-Base,2,149,DeepSeek-V3,CMMLU (Acc.),
+DeepSeek-V3-Base,2,150,DeepSeek-V3,CMRC (EM),
+DeepSeek-V3-Base,2,151,DeepSeek-V3,C3 (Acc.),
+DeepSeek-V3-Base,2,152,DeepSeek-V3,CCPM (Acc.),
+DeepSeek-V3-Base,2,153,DeepSeek-V3,MMMLU-non-English (Acc.),
+DeepSeek-V3-Chat,3,176,DeepSeek V3,MMLU (EM),
+DeepSeek-V3-Chat,3,177,DeepSeek V3,MMLU-Redux (EM),
+DeepSeek-V3-Chat,3,178,DeepSeek V3,MMLU-Pro (EM),
+DeepSeek-V3-Chat,3,179,DeepSeek V3,DROP (3-shot F1),
+DeepSeek-V3-Chat,3,180,DeepSeek V3,IF-Eval (Prompt Strict),
+DeepSeek-V3-Chat,3,181,DeepSeek V3,GPQA-Diamond (Pass@1),
+DeepSeek-V3-Chat,3,182,DeepSeek V3,SimpleQA (Correct),
+DeepSeek-V3-Chat,3,183,DeepSeek V3,FRAMES (Acc.),
+DeepSeek-V3-Chat,3,184,DeepSeek V3,LongBench v2 (Acc.),
+DeepSeek-V3-Chat,3,185,DeepSeek V3,HumanEval-Mul (Pass@1),
+DeepSeek-V3-Chat,3,186,DeepSeek V3,LiveCodeBench (Pass@1-COT),
+DeepSeek-V3-Chat,3,187,DeepSeek V3,LiveCodeBench (Pass@1),
+DeepSeek-V3-Chat,3,188,DeepSeek V3,Codeforces (Percentile),
+DeepSeek-V3-Chat,3,189,DeepSeek V3,SWE Verified (Resolved),
+DeepSeek-V3-Chat,3,190,DeepSeek V3,Aider-Edit (Acc.),
+DeepSeek-V3-Chat,3,191,DeepSeek V3,Aider-Polyglot (Acc.),
+DeepSeek-V3-Chat,3,192,DeepSeek V3,AIME 2024 (Pass@1),
+DeepSeek-V3-Chat,3,193,DeepSeek V3,MATH-500 (EM),
+DeepSeek-V3-Chat,3,194,DeepSeek V3,CNMO 2024 (Pass@1),
+DeepSeek-V3-Chat,3,195,DeepSeek V3,CLUEWSC (EM),
+DeepSeek-V3-Chat,3,196,DeepSeek V3,C-Eval (EM),
+DeepSeek-V3-Chat,3,197,DeepSeek V3,C-SimpleQA (Correct),
+GLM-4.5,6,1143,GLM- 4.5,TAU-Retail,
+GLM-4.5,6,1155,GLM- 4.5,TAU-Airline,
+GLM-4.5,6,1167,GLM- 4.5,BFCL V3,
+GLM-4.5,6,1179,GLM- 4.5,BrowseComp,
+GLM-4.5,7,1383,GLM- 4.5,MMLU Pro,
+GLM-4.5,7,1393,GLM- 4.5,AIME 24,
+GLM-4.5,7,1403,GLM- 4.5,MATH 500,
+GLM-4.5,7,1413,GLM- 4.5,SciCode,
+GLM-4.5,7,1423,GLM- 4.5,GPQA,
+GLM-4.5,7,1433,GLM- 4.5,HLE,
+GLM-4.5,7,1443,GLM- 4.5,LCB,
+GLM-4.5,7,1453,GLM- 4.5,AA-Index (Est.),
+GLM-4.5,8,1519,GLM- 4.5,SWE-bench Verified,
+GLM-4.5,8,1530,GLM- 4.5,Terminal-Bench,
+GLM-4.5,9,1652,GLM- 4.5,MMLU,
+GLM-4.5,9,1694,GLM- 4.5,SimpleQA,
+GLM-4.5,9,1736,GLM- 4.5,IFEval,
+GLM-4.5,9,1778,GLM- 4.5,SysBench,
+GLM-4.5,9,1820,GLM- 4.5,MultiChallenge,
+Qwen3-VL-235B-A22B-Thinking,4,1249,Qwen3-VL 235B-A22B Thinking,MMLU-Pro,
+Qwen3-VL-235B-A22B-Thinking,4,1256,Qwen3-VL 235B-A22B Thinking,MMLU-Redux,
+Qwen3-VL-235B-A22B-Thinking,4,1262,Qwen3-VL 235B-A22B Thinking,GPQA,
+Qwen3-VL-235B-A22B-Thinking,4,1268,Qwen3-VL 235B-A22B Thinking,SuperGPQA,
+Qwen3-VL-235B-A22B-Thinking,4,1274,Qwen3-VL 235B-A22B Thinking,AIME-25,
+Qwen3-VL-235B-A22B-Thinking,4,1281,Qwen3-VL 235B-A22B Thinking,HMMT-25,
+Qwen3-VL-235B-A22B-Thinking,4,1288,Qwen3-VL 235B-A22B Thinking,LiveBench 2024-11-25,
+Qwen3-VL-235B-A22B-Thinking,4,1295,Qwen3-VL 235B-A22B Thinking,LiveCodeBench v6,
+Qwen3-VL-235B-A22B-Thinking,4,1302,Qwen3-VL 235B-A22B Thinking,CFEval,
+Qwen3-VL-235B-A22B-Thinking,4,1309,Qwen3-VL 235B-A22B Thinking,OJBench,
+Qwen3-VL-235B-A22B-Thinking,4,1316,Qwen3-VL 235B-A22B Thinking,IFEval,
+Qwen3-VL-235B-A22B-Thinking,4,1329,Qwen3-VL 235B-A22B Thinking,Arena-Hard V2 (winrate),
+Qwen3-VL-235B-A22B-Thinking,4,1335,Qwen3-VL 235B-A22B Thinking,Creative Writing v3,
+Qwen3-VL-235B-A22B-Thinking,4,1341,Qwen3-VL 235B-A22B Thinking,WritingBench,
+Qwen3-VL-235B-A22B-Thinking,4,1347,Qwen3-VL 235B-A22B Thinking,BFCL-v3,
+Qwen3-VL-235B-A22B-Thinking,4,1354,Qwen3-VL 235B-A22B Thinking,TAU2-Retail,
+Qwen3-VL-235B-A22B-Thinking,4,1360,Qwen3-VL 235B-A22B Thinking,TAU2-Airline,
+Qwen3-VL-235B-A22B-Thinking,4,1366,Qwen3-VL 235B-A22B Thinking,TAU2-Telecom,
+Qwen3-VL-235B-A22B-Thinking,4,1372,Qwen3-VL 235B-A22B Thinking,MultiIF,
+Qwen3-VL-235B-A22B-Thinking,4,1379,Qwen3-VL 235B-A22B Thinking,MMLU-ProX,
+Qwen3-VL-235B-A22B-Thinking,4,1385,Qwen3-VL 235B-A22B Thinking,INCLUDE,
+Qwen3-VL-235B-A22B-Thinking,4,1391,Qwen3-VL 235B-A22B Thinking,PolyMATH,
+DeepSeek-VL2,3,1135,DeepSeek-VL2,DocVQA,(test)
+DeepSeek-VL2,3,1135,DeepSeek-VL2,ChartQA,(test)
+DeepSeek-VL2,3,1135,DeepSeek-VL2,InfoVQA,(test)
+DeepSeek-VL2,3,1135,DeepSeek-VL2,TextVQA,(val)
+DeepSeek-VL2,3,1135,DeepSeek-VL2,OCRBench,
+DeepSeek-VL2,4,1538,DeepSeek-VL2,MMStar,
+DeepSeek-VL2,4,1538,DeepSeek-VL2,AI2D,(test)
+DeepSeek-VL2,4,1538,DeepSeek-VL2,MMMU,(val)
+DeepSeek-VL2,4,1538,DeepSeek-VL2,MME,
+DeepSeek-VL2,4,1538,DeepSeek-VL2,MMBench,(sum)
+DeepSeek-VL2,4,1538,DeepSeek-VL2,MMBench,(en test)
+DeepSeek-VL2,4,1538,DeepSeek-VL2,MMBench-V1.1,(cn test)
+DeepSeek-VL2,4,1538,DeepSeek-VL2,MMT-Bench,
+DeepSeek-VL2,4,1538,DeepSeek-VL2,RealWorldQA,
+DeepSeek-VL2,4,1538,DeepSeek-VL2,MathVista,(testmini)
+DeepSeek-VL2,5,1752,DeepSeek-VL2,RefCOCO,val
+DeepSeek-VL2,5,1752,DeepSeek-VL2,RefCOCO,testA
+DeepSeek-VL2,5,1752,DeepSeek-VL2,RefCOCO,testB
+DeepSeek-VL2,5,1752,DeepSeek-VL2,RefCOCO+,val
+DeepSeek-VL2,5,1752,DeepSeek-VL2,RefCOCO+,testA
+DeepSeek-VL2,5,1752,DeepSeek-VL2,RefCOCO+,testB
+DeepSeek-VL2,5,1752,DeepSeek-VL2,RefCOCOg,val
+DeepSeek-VL2,5,1752,DeepSeek-VL2,RefCOCOg,test
+Qwen2.5-Coder-7B-Instruct,15,1828,Qwen2.5-Coder-7B-Instruct,HumanEval,HE
+Qwen2.5-Coder-7B-Instruct,15,1828,Qwen2.5-Coder-7B-Instruct,HumanEval+,HE+
+Qwen2.5-Coder-7B-Instruct,15,1828,Qwen2.5-Coder-7B-Instruct,MBPP,MBPP
+Qwen2.5-Coder-7B-Instruct,15,1828,Qwen2.5-Coder-7B-Instruct,MBPP+,MBPP+
+Qwen2.5-Coder-7B-Instruct,15,1828,Qwen2.5-Coder-7B-Instruct,BigCodeBench,Full
+Qwen2.5-Coder-7B-Instruct,15,1828,Qwen2.5-Coder-7B-Instruct,BigCodeBench,Hard
+Qwen2.5-Coder-7B-Instruct,15,1828,Qwen2.5-Coder-7B-Instruct,LiveCodeBench,Pass@1
+Qwen2.5-Coder-7B-Instruct,17,2098,Qwen2.5-Coder-7B-Instruct,CRUXEval,Input-CoT
+Qwen2.5-Coder-7B-Instruct,17,2098,Qwen2.5-Coder-7B-Instruct,CRUXEval,Output-CoT
+Qwen2.5-Coder-7B-Instruct,18,2178,Qwen2.5-Coder-7B-Instruct,Aider,Pass@1
+Qwen2.5-Coder-7B-Instruct,18,2178,Qwen2.5-Coder-7B-Instruct,Aider,Pass@2
+MiniMax-M3,1,44,MiniMax-M3,SWE-Bench Verified,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,SWE-Bench Pro,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,Terminal Bench 2.1,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,SWE Atlas-QnA,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,NL2Repo,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,SWE Atlas-Test Writing,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,SWE-fficiency,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,LiveSQLBench,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,CL-bench,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,VIBE-V2,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,SVG-Bench,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,PostTrainBench,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,KernelBench Hard,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,PaperBench,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,BrowseComp,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,DRACO,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,GDPval rubrics,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,BankerToolBench,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,OfficeQA Pro,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,SpreadsheetBench-v1,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,YC-Bench,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,LOCA-Bench (256k),"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,MCP Atlas,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,Apex-Agents,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,Claw-Eval,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,OSWorld-Verified,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,OmniDocBench,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,MMMU-Pro,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,Video-MMMU,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,VideoMME (w/ sub),"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,IMO 2025,"reviewed figure, focal column"
+MiniMax-M3,1,44,MiniMax-M3,USAMO 2026,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MMBench V1.1,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MMBench V1.1 (CN),"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MMStar,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,BLINK (Val),"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MUIRBENCH,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MMMU (Val),"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MMMU_Pro,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,VideoMMMU,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MathVista,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,AI2D,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,DynaMath,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,WeMath,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,ZeroBench (sub),"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MMBrowseComp,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,Design2Code,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,Flame-React-Eval,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,OSWorld,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,AndroidWorld,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,WebVoyager,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,Webquest-SingleQA,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,Webquest-MultiQA,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MMLongBench-Doc,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,MMLongBench-128K,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,LVBench,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,OCRBench,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,OCR-Bench_v2 (EN),"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,OCR-Bench_v2 (CN),"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,ChartQAPro,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,ChartMuseum,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,CharXiv_Val-Reasoning,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,OmniSpatial,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,RefCOCO-avg (val),"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,TreeBench,"reviewed figure, focal column"
+GLM-4.6V,1,36,GLM-4.6V,Ref-L4-test,"reviewed figure, focal column"
+Mistral-Large-3-Base,1,84,Mistral Large 3 (Base),MMLU (8-lang average),reviewed base-model figure
+Mistral-Large-3-Base,1,84,Mistral Large 3 (Base),"GPQA-Diamond (5-shot, no CoT)",reviewed base-model figure
+Mistral-Large-3-Base,1,84,Mistral Large 3 (Base),SimpleQA (exact match),reviewed base-model figure
+Mistral-Large-3-Base,1,84,Mistral Large 3 (Base),AMC,reviewed base-model figure
+Mistral-Large-3-Base,1,84,Mistral Large 3 (Base),LiveCodeBench (no CoT),reviewed base-model figure
+Mistral-Large-3-675B-Instruct-2512,1,86,Mistral Large 3 (Instruct),General Prompts,third-party human comparison
+Mistral-Large-3-675B-Instruct-2512,1,86,Mistral Large 3 (Instruct),Multilingual Prompts,third-party human comparison
+Mistral-Large-3-675B-Instruct-2512,2,88,Mistral Large 3 (Instruct),LMArena Elo,publisher cites arena
+MiniMax-M2.7,1,73,MiniMax M2.7,SWE Bench Pro,reviewed focal bars
+MiniMax-M2.7,1,73,MiniMax M2.7,Multi-SWE Bench,reviewed focal bars
+MiniMax-M2.7,1,73,MiniMax M2.7,VIBE-Pro,reviewed focal bars
+MiniMax-M2.7,1,73,MiniMax M2.7,MLE-Bench lite,reviewed focal bars
+MiniMax-M2.7,1,73,MiniMax M2.7,GDPval-AA,reviewed focal bars
+MiniMax-M2.7,1,73,MiniMax M2.7,Toolathlon,reviewed focal bars
+MiniMax-M2.7,1,73,MiniMax M2.7,MM-ClawBench,reviewed focal bars
+MiniMax-M2.7,1,73,MiniMax M2.7,Artificial Analysis,reviewed focal bars
+MiniMax-M2.7,2,92,MiniMax M2.7,SWE Multilingual,additional reported coding results
+MiniMax-M2.7,2,92,MiniMax M2.7,Terminal Bench 2,additional reported coding results
+MiniMax-M2.7,2,92,MiniMax M2.7,NL2Repo,additional reported coding results
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MMMU_VAL,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MMMU_Pro,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MathVista_mini,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MathVision,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MathVerse_mini,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,VisuLogic,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MMBench_EN_V1.1_dev,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,RealWorldQA,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MMStar,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,SimpleVQA,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,HallusionBench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MM_MT_Bench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MIABench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MMLongBench-Doc,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,DocVQA_TEST,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,InfoVQA_TEST,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,AI2D_TEST,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,OCRBench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,OCRBenchV2(en/ch),reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,CC_OCR,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,CharXiv(RQ),reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,RefCOCO_avg,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,CountBench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,ODinW13,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,ARKitScenes,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,Hypersim,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,SUNRGBD,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,BLINK,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MUIRBENCH,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,ERQA,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,VSI-Bench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,EmbSpatialBench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,RefSpatialBench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,RoboSpatialHome,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,Video-MME(w/o sub),reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,MLVU,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,LVBench,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,CharadesSTA,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,VideoMMMU,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,ScreenSpot,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,ScreenSpot Pro,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,OSWorldG,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,AndroidWorld,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,Design2Code,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,ChartMimic_v2_Direct,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,1,61,Qwen3-VL 235B Instruct,UniSvg,reviewed multimodal figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,MMLU,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,MMLU-Pro,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,MMLU-Redux,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,SuperGPQA,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,SimpleQA,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,CSimpleQA,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,AIME25,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,HMMT25,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,LiveBench1125,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,LCBV5,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,LCBV6 (25.02 - 25.05),reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,MultiPL-E,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,SIFO,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,SIFO-multiturn,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,IFEval,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,Arena-Hard v2,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,Creative Writing v3,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,WritingBench,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,BFCL-v3,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,MultiIF,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,MMLU-ProX,reviewed text figure
+Qwen3-VL-235B-A22B-Instruct,2,64,Qwen3-VL 235B Instruct,INCLUDE,reviewed text figure
