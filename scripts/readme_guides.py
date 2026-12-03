@@ -60,7 +60,7 @@ def cover(payload, compact, zh):
     pl.rect(1, 1, width-2, height-2, 'panel', 13)
     pl.parts.append('<style>svg{--cover-mint:#a7e7d7}</style>')
     left = 19 if compact else 30
-    pl.text(left, 57 if compact else 91, title, 41 if compact else 58, 'serif cream', 500, tracking=-1.3)
+    pl.text(left, 57 if compact else 91, title, 40 if compact else 48, 'serif cream', 500, tracking=-1.3)
     pl.text(left, 86 if compact else 131,
             (f'{len(prefixes)} 个前缀 × {cols} 个后缀' if zh else f'{len(prefixes)} prefixes × {cols} endings'),
             17 if compact else 22, 'tag')
@@ -75,7 +75,7 @@ def cover(payload, compact, zh):
         found = [p for p in prefixes if (p,end) in used]
         pl.text(x,y,'–'+end,17 if compact else 20,'cream',600)
         tx = x + (74 if compact else 88)
-        step = (width-69-tx)/len(prefixes)
+        step = (width-(69 if compact else 83)-tx)/len(prefixes)
         for j,prefix in enumerate(prefixes):
             match = (prefix,end) in used
             pl.rect(tx+j*step, y-14, step-2, 15, 'cover-mint' if match else 'panel',
