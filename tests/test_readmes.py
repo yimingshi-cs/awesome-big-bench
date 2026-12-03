@@ -23,7 +23,10 @@ class BilingualReadmes(unittest.TestCase):
             # Lead with the trend, keep the linked product preview, then let a reader
             # copy one complete prompt without navigating to the web app.
             intro, trend = text.split(f'](docs/masthead-trend{suffix}.svg)', 1)
-            self.assertNotIn('<picture>', intro)
+            self.assertIn(f'<a href="https://yiming-shi.com/{stem}#names"><picture>', intro)
+            self.assertIn(f'docs/readme-cover-compact{suffix}.svg', intro)
+            self.assertIn(f'docs/readme-cover{suffix}.svg', intro)
+            self.assertNotIn(f'docs/masthead{suffix}.svg', intro)
             self.assertNotIn('## ', intro)
             self.assertIn('](#contribute-with-your-agent)', intro)
             self.assertIn('edition=swe-bench"><picture>', trend)
@@ -79,6 +82,14 @@ class BilingualReadmes(unittest.TestCase):
                     state = 'deep' if key in reported else 'mint' if row['status']=='used' else 'cell'
                     self.assertEqual(g.attrib['data-state'],state)
                     self.assertEqual([t.text for t in g.findall('{*}text')], [{'deep':'◆','mint':'•','cell':'–'}[state], row['name']])
+            for compact in ['', '-compact']:
+                cover = ET.parse(ROOT/f'docs/readme-cover{compact}{suffix}.svg')
+                labels = [el.text for el in cover.findall('.//{*}text')]
+                for ending in ('Bench','Exam'):
+                    group = [r for r in names.values() if r['suffix']==ending]
+                    hits = sum(r['status']=='used' for r in group)
+                    self.assertIn(f'{hits}/{len(group)}', labels)
+                self.assertIn('Awesome Big Bench', labels)
             trend = ET.parse(ROOT/f'docs/masthead-trend{suffix}.svg')
             labels = [el.text for el in trend.findall('.//{*}text')]
             for year in range(2020,2027):
