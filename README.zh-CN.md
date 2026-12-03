@@ -1,12 +1,14 @@
 [English](README.md)
 
-<a name="awesome-big-bench"></a><a name="where-to-start"></a>
+<a name="where-to-start"></a>
 
-<h1 align="center"><a href="https://yiming-shi.com/awesome-big-bench/zh/#names"><picture><source media="(max-width: 760px)" srcset="docs/readme-cover-compact.zh-CN.svg"><img src="docs/readme-cover.zh-CN.svg" width="100%" alt="Awesome Big Bench：Bench 和 Exam 两列的起名查重记录"></picture></a></h1>
+<h1 align="center"><img src="docs/bench-mark.svg" width="38" alt=""> Awesome Big Bench</h1>
 
-给 benchmark 起名，先查有没有重名。也可以按任务查 631 个版本，看各自怎么打分。
+<p align="center"><strong>按任务找 benchmark，看每个版本测什么、怎么打分，直接读原论文。</strong></p>
 
-**[查名字](https://yiming-shi.com/awesome-big-bench/zh/#names)** · [按任务选榜](https://yiming-shi.com/awesome-big-bench/zh/#directory) · [让 Agent 提 PR](#contribute-with-your-agent)
+<p align="center"><a href="https://yiming-shi.com/awesome-big-bench/zh/#directory">浏览目录</a> · <a href="https://yiming-shi.com/awesome-big-bench/zh/#names">起名查重</a> · <a href="#contribute-with-your-agent">用 Agent 提 PR</a></p>
+
+<p align="center"><a href="https://yiming-shi.com/awesome-big-bench/zh/#directory"><picture><source media="(max-width: 600px)" srcset="guide/previews/directory-zh-mobile.png"><img src="guide/previews/directory-zh.png" width="92%" alt="官网目录：按研究方向筛选，查看任务、输入模态和发布日期。"></picture></a></p>
 
 <a name="论文标题里的bench变多了吗"></a><a name="bench论文也在持续scale up"></a><a name="bench-in-arxiv-titles"></a>
 

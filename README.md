@@ -1,12 +1,14 @@
 [简体中文](README.zh-CN.md)
 
-<a name="awesome-big-bench"></a><a name="where-to-start"></a>
+<a name="where-to-start"></a>
 
-<h1 align="center"><a href="https://yiming-shi.com/awesome-big-bench/#names"><picture><source media="(max-width: 760px)" srcset="docs/readme-cover-compact.svg"><img src="docs/readme-cover.svg" width="100%" alt="Awesome Big Bench: name checks for the Bench and Exam endings"></picture></a></h1>
+<h1 align="center"><img src="docs/bench-mark.svg" width="38" alt=""> Awesome Big Bench</h1>
 
-See who already uses a benchmark name, or explore 631 editions by task and scoring method.
+<p align="center"><strong>Find a benchmark for your task, see how each version is scored, and go straight to the original work.</strong></p>
 
-**[Explore the name map](https://yiming-shi.com/awesome-big-bench/#names)** · [Browse by task](https://yiming-shi.com/awesome-big-bench/#directory) · [Contribute with your agent](#contribute-with-your-agent)
+<p align="center"><a href="https://yiming-shi.com/awesome-big-bench/#directory">Browse benchmarks</a> · <a href="https://yiming-shi.com/awesome-big-bench/#names">Check a name</a> · <a href="#contribute-with-your-agent">Contribute with your agent</a></p>
+
+<p align="center"><a href="https://yiming-shi.com/awesome-big-bench/#directory"><picture><source media="(max-width: 600px)" srcset="guide/previews/directory-en-mobile.png"><img src="guide/previews/directory-en.png" width="92%" alt="Live directory preview: filter by field and compare tasks, input modalities and release dates."></picture></a></p>
 
 <a name="how-often-does-bench-turn-up-in-paper-titles"></a><a name="bench-in-arxiv-titles"></a>
 

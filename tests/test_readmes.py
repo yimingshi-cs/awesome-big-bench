@@ -20,15 +20,16 @@ class BilingualReadmes(unittest.TestCase):
             self.assertIn(f']({counterpart})', text.splitlines()[0])
             for route in ['#names', '#directory', '#trends']:
                 self.assertIn('https://yiming-shi.com/'+stem+route, text)
-            # Lead with the trend, keep the linked product preview, then let a reader
-            # copy one complete prompt without navigating to the web app.
+            # Lead with the project itself and a real directory preview. Keep the
+            # trend, name-map example and copyable contribution prompt underneath.
             intro, trend = text.split(f'](docs/masthead-trend{suffix}.svg)', 1)
-            self.assertIn(f'<a href="https://yiming-shi.com/{stem}#names"><picture>', intro)
-            self.assertIn(f'docs/readme-cover-compact{suffix}.svg', intro)
-            self.assertIn(f'docs/readme-cover{suffix}.svg', intro)
-            self.assertNotIn(f'docs/masthead{suffix}.svg', intro)
-            self.assertNotIn('## ', intro)
-            self.assertIn('](#contribute-with-your-agent)', intro)
+            lang = 'zh' if suffix else 'en'
+            self.assertIn(' Awesome Big Bench</h1>', intro)
+            self.assertIn(f'<a href="https://yiming-shi.com/{stem}#directory"><picture>', intro)
+            self.assertIn(f'guide/previews/directory-{lang}-mobile.png', intro)
+            self.assertIn(f'guide/previews/directory-{lang}.png', intro)
+            self.assertIn('href="#contribute-with-your-agent"', intro)
+            self.assertNotRegex(text.lower(), r'readme-cover|31\s*[×x]\s*11|24/31|2/31|prefixes|suffixes|前缀|后缀')
             self.assertIn('edition=swe-bench"><picture>', trend)
             self.assertLess(trend.index('<picture>'), trend.index('```text'))
             prompts = re.findall(r'^```text\n(.*?)\n```$', text, re.M | re.S)
@@ -82,14 +83,6 @@ class BilingualReadmes(unittest.TestCase):
                     state = 'deep' if key in reported else 'mint' if row['status']=='used' else 'cell'
                     self.assertEqual(g.attrib['data-state'],state)
                     self.assertEqual([t.text for t in g.findall('{*}text')], [{'deep':'◆','mint':'•','cell':'–'}[state], row['name']])
-            for compact in ['', '-compact']:
-                cover = ET.parse(ROOT/f'docs/readme-cover{compact}{suffix}.svg')
-                labels = [el.text for el in cover.findall('.//{*}text')]
-                for ending in ('Bench','Exam'):
-                    group = [r for r in names.values() if r['suffix']==ending]
-                    hits = sum(r['status']=='used' for r in group)
-                    self.assertIn(f'{hits}/{len(group)}', labels)
-                self.assertIn('Awesome Big Bench', labels)
             trend = ET.parse(ROOT/f'docs/masthead-trend{suffix}.svg')
             labels = [el.text for el in trend.findall('.//{*}text')]
             for year in range(2020,2027):
