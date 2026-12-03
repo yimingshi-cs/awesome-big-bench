@@ -104,6 +104,20 @@ const root=path.resolve(__dirname,'..'), docs=path.join(root,'docs'), prefix='/a
     env.VOTING_OPEN='false';await page.locator('nav [data-page=vote]').click();
     await page.waitForFunction(()=>/closed|截止|结束/.test(document.querySelector('#vote-round').textContent));
     assert.equal(await page.locator('#vote-list .ballot-options').count(),0);env.VOTING_OPEN='true';
+    // Editions keep their own cards and controls even when entered via a shortlist series link.
+    await page.locator('.vote-row[data-edition="arc-agi-2"] .vote-series').click();
+    await page.locator('.directory-name[data-slug="arc-agi-3"]').click();
+    await page.waitForSelector('#cell-info [data-entry="arc-agi-3"]');
+    await page.locator('#cell-dialog .close').click();
+    await page.locator('nav [data-page=names]').click();
+    await page.locator('.ending-links a').first().click();
+    for(const slug of ['appworld','alfworld','scienceworld','osworld-2-1','androidworld'])
+      await page.locator('.directory-name[data-slug="'+slug+'"]').waitFor();
+    assert.equal(await page.locator('.directory-name[data-slug="ref-realworldqa"]').count(),0);
+    await page.locator('nav [data-page=names]').click();
+    await page.locator('.ending-links a').last().click();
+    await page.locator('.directory-name[data-slug="ref-mcp-atlas"]').waitFor();
+    assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM ballots').get().n,0);
     // A reload with a genuinely empty cache. One failed automatic retry, then
     // successful manual Retry, must still open the requested non-featured edition.
     optionalIndexFailures=2;indexRequests=0;

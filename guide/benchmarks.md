@@ -14,10 +14,10 @@ Benchmarks in the same field can ask a model to do very different things. Start 
 
 ## Field tables
 
-The tables describe 123 benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](https://yiming-shi.com/awesome-big-bench/#directory) opens on 57 editor’s picks. [All 631 entries](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) also include historical editions and evaluations cited in model releases.
+The tables describe 128 benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](https://yiming-shi.com/awesome-big-bench/#directory) opens on 63 editor’s picks. [All 637 entries](https://yiming-shi.com/awesome-big-bench/#browse?scope=all) also include historical editions and evaluations cited in model releases.
 
 <a name="domain-coding"></a><a name="coding"></a>
-### Coding · 18
+### Coding · 19
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -31,6 +31,7 @@ The tables describe 123 benchmarks. Each name links to the original paper or pro
 | [BIRD](<https://bird-bench.github.io/>) | Database, schema, question and external knowledge | Executable SQL query | [Execution accuracy and efficiency of correct queries](<https://arxiv.org/abs/2305.03111v1>) |
 | [SWE-bench](<https://www.swebench.com/>) | Repository snapshot and corresponding GitHub issue | Patch to the repository | [Required issue-fixing and regression tests must pass](<https://github.com/SWE-bench/SWE-bench/blob/main/swebench/harness/grading.py>) |
 | [LiveCodeBench](<https://livecodebench.github.io/>) | Dated contest problem, code or execution example | Program, repair, execution result or predicted output | [Test-case success or answer matching, by subtask](<https://arxiv.org/pdf/2403.07974v1>) |
+| [BigCodeBench](<https://arxiv.org/abs/2406.15877v1>) | A function signature and either a detailed specification or a natural-language instruction | An executable Python function | [Run the supplied tests; report pass@1 for the stated task split and prompt format.](<https://github.com/bigcode-project/bigcodebench>) |
 | [SciCode](<https://scicode-bench.github.io/>) | A scientific problem and its component specifications | Executable Python code | [Scientist-authored test cases assess subproblems and full solutions](<https://github.com/scicode-bench/SciCode>) |
 | [SWE-bench Verified](<https://openai.com/index/introducing-swe-bench-verified/>) | Human-validated issue and matching repository snapshot | Patch to the repository | [Same test-based resolution criterion, on 500 validated issues](<https://openai.com/index/introducing-swe-bench-verified/>) |
 | [Spider 2.0-Lite](<https://github.com/xlang-ai/Spider2/tree/main/spider2-lite>) | A question, database metadata and reference documentation | SQL for the target database dialect | [Compare query results with the reference under the Lite execution evaluator.](<https://github.com/xlang-ai/Spider2/tree/main/spider2-lite/evaluation_suite>) |
@@ -43,7 +44,7 @@ The tables describe 123 benchmarks. Each name links to the original paper or pro
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=Coding&scope=all)
 
 <a name="domain-cua"></a><a name="cua"></a>
-### CUA · 16
+### CUA · 17
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
@@ -59,6 +60,7 @@ The tables describe 123 benchmarks. Each name links to the original paper or pro
 | [OSWorld](<https://os-world.github.io/>) | Natural-language instruction and initialized desktop environment | Desktop actions that change applications or files | [Task-specific execution checks on the resulting state](<https://arxiv.org/pdf/2404.07972v1>) |
 | [AndroidWorld](<https://google-research.github.io/android_world/>) | A user instruction and a configured Android device | UI actions that complete the requested task | [Task-specific checks of the resulting device state](<https://github.com/google-research/android_world>) |
 | [τ-bench](<https://github.com/sierra-research/tau-bench>) | Simulated customer, domain policy, tools and database | Tool actions and messages to the customer | [Final database state and required reply contents checked](<https://github.com/sierra-research/tau-bench/blob/main/tau_bench/envs/base.py>) |
+| [AppWorld](<https://arxiv.org/abs/2407.18901v1>) | A user request, API documentation and execution feedback | Python interactions that change application state or return the requested information | [Task goal completion requires all state checks to pass; scenario goal completion requires every task variation in a scenario to pass.](<https://arxiv.org/html/2407.18901>) |
 | [BrowseComp](<https://openai.com/index/browsecomp/>) | A question and access to the web | A concise factual answer | [Answer correctness against a reference, using the documented grader](<https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf>) |
 | [Toolathlon](<https://github.com/hkust-nlp/Toolathlon>) | A task and an initialized software workspace | Tool actions and a completed workspace task | [Task-specific scripts verify the outcome](<https://github.com/hkust-nlp/Toolathlon>) |
 | [AutomationBench](<https://zapier.com/benchmarks>) | Business request and starting application state | Tool actions and final state across apps | [Assertions check outcomes and policy compliance](<https://arxiv.org/abs/2604.18934>) |
@@ -67,14 +69,16 @@ The tables describe 123 benchmarks. Each name links to the original paper or pro
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=CUA&scope=all)
 
 <a name="domain-reasoning"></a><a name="reasoning"></a>
-### Reasoning · 10
+### Reasoning · 12
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
 | [ARC-AGI](<https://github.com/fchollet/ARC-AGI>) | Example input/output grid pairs and a test grid | Predicted output grid | [Grid dimensions and all cell values must match](<https://arxiv.org/abs/1911.01547v1>) |
 | [MATH](<https://github.com/hendrycks/math>) | Competition math problem | Final mathematical answer, optionally with working | [Normalized final answer compared with the reference](<https://github.com/hendrycks/math>) |
 | [GSM8K](<https://github.com/openai/grade-school-math>) | Grade-school math word problem | Numerical final answer, optionally with working | [Final number matched against the reference answer](<https://github.com/openai/grade-school-math>) |
+| [ScienceWorld](<https://arxiv.org/abs/2203.07540v1>) | A science task and textual observations from the simulator | A sequence of text commands | [The environment scores task progress, with partial credit for intermediate goals; report the score on the stated split.](<https://github.com/allenai/ScienceWorld>) |
 | [BIG-bench Hard](<https://github.com/suzgunmirac/BIG-Bench-Hard>) | Task prompt with choices or short-answer format | Final choice or task-specific answer | [Accuracy against reference answers across 23 tasks](<https://arxiv.org/abs/2210.09261v1>) |
+| [MATH-500](<https://arxiv.org/abs/2305.20050v1>) | A competition math problem in text or LaTeX | A final mathematical answer | [Compare the final answer with the reference; report accuracy with the evaluator and sampling protocol used.](<https://github.com/openai/prm800k>) |
 | [GPQA](<https://github.com/idavidrein/gpqa>) | Expert-written science question and four options | One selected answer | [Accuracy against expert-provided answer keys](<https://arxiv.org/pdf/2311.12022v1>) |
 | [OlympiadBench](<https://arxiv.org/abs/2402.14008>) | Olympiad problem, sometimes with a diagram | Mathematical or physical answer; some problems request proof | [Reported automatic accuracy covers non-proof final answers](<https://arxiv.org/abs/2402.14008v1>) |
 | [GameBench](<https://github.com/Joshuaclymer/GameBench>) | Game rules and the current state; most are text, Hive can use an image | A move or action for the current turn | [Aggregate pairwise game outcomes with a Bradley–Terry rating model.](<https://arxiv.org/abs/2406.06613>) |
@@ -106,12 +110,13 @@ The tables describe 123 benchmarks. Each name links to the original paper or pro
 [Browse all entries in this field](https://yiming-shi.com/awesome-big-bench/#browse?domain=Multimodal&scope=all)
 
 <a name="domain-embodied"></a><a name="embodied"></a>
-### Embodied · 11
+### Embodied · 12
 
 | Benchmark · original source | Input | Expected output | Scoring · protocol |
 |---|---|---|---|
 | [RLBench](<https://github.com/stepjam/RLBench>) | A task instruction, camera observations and robot state in a common observation setting | Robot actions | [Fraction of trials that satisfy each task’s success conditions.](<https://arxiv.org/abs/1909.12271>) |
 | [ALFRED](<https://github.com/askforalfred/alfred>) | Household instructions and an egocentric view | Navigation and object-interaction actions | [Full task success and fraction of goal conditions met; path-weighted variants are also reported](<https://arxiv.org/pdf/1912.01734v1>) |
+| [ALFWorld](<https://arxiv.org/abs/2010.03768v1>) | A household instruction and observations from the selected environment | Actions that manipulate objects and navigate the environment | [Fraction of episodes that reach the goal state; distinguish seen from unseen environments.](<https://github.com/alfworld/alfworld>) |
 | [CALVIN](<https://github.com/mees/calvin>) | A sequence of language commands and robot observations | Arm and gripper controls for each step | [Environment checks each subtask; report success by chain length and mean completed length](<https://arxiv.org/pdf/2112.03227v1>) |
 | [BEHAVIOR-1K](<https://behavior.stanford.edu/>) | An activity specification and simulated observations | Navigation and manipulation actions | [Check final goal conditions for task success; the paper also reports efficiency measures](<https://arxiv.org/pdf/2403.09227v1>) |
 | [ManiSkill2](<https://maniskill2.github.io/>) | Simulated robot and object observations; task-specific goal | Continuous robot controls under the chosen controller | [Task-specific simulator success conditions; aggregate success over evaluation episodes](<https://arxiv.org/pdf/2302.04659v1>) |

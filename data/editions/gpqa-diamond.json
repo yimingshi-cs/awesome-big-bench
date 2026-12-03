@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "gpqa-diamond",
+    "name": "GPQA Diamond",
+    "family": "GPQA",
+    "domain": "Reasoning",
+    "input_modality": "Text",
+    "date": "2023-11-20",
+    "date_basis": "paper",
+    "date_note": "Date of the first arXiv submission of the paper describing this evaluation.",
+    "date_url": "https://arxiv.org/abs/2311.12022v1",
+    "primary_url": "https://github.com/idavidrein/gpqa",
+    "protocol_url": "https://arxiv.org/html/2311.12022",
+    "reported_labels": [
+      "GPQA Diamond"
+    ],
+    "report_pattern": "^GPQA[ -]Diamond(?:$|\\s*\\()",
+    "task": "Graduate science (Diamond subset)",
+    "description": "Answer the 198 questions selected for the Diamond subset; do not mix results with GPQA Main or Extended.",
+    "input": "A science question with four answer choices",
+    "output": "One selected answer",
+    "assessment": "Accuracy on the Diamond subset against the expert answer key."
+  }
+]

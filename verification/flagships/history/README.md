@@ -14,7 +14,7 @@ One historical row identifies a model release, a named evaluation or documented 
 
 ## Reading the homepage
 
-The name map highlights **10 combinations** and **16 additional field references** with release evidence. A darker name means that a reviewed release reports a result on that benchmark or a named edition; the underlying score, task set and grader are not inferred to be identical. Open the item to see the exact label, model and linked report. A lighter taken name is still a real AI benchmark.
+The name map highlights **10 combinations** and **19 additional field references** with release evidence. A darker name means that a reviewed release reports a result on that benchmark or a named edition; the underlying score, task set and grader are not inferred to be identical. Open the item to see the exact label, model and linked report. A lighter taken name is still a real AI benchmark.
 
 A partner result explicitly reported by the focal lab is attributed to the assessor where identified; a benchmark owner independently testing a model is not enough. A private runner is not automatically a private test set. A disguised private fork, an unavailable result, an illustrative mention, or another model’s comparison column does not qualify.
 

@@ -14,10 +14,10 @@
 
 ## 分领域对照表
 
-这里整理了 123 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](https://yiming-shi.com/awesome-big-bench/zh/#directory)默认展示 57 条精选；[全部 631 条记录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
+这里整理了 128 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](https://yiming-shi.com/awesome-big-bench/zh/#directory)默认展示 63 条精选；[全部 637 条记录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
 
 <a name="domain-coding"></a><a name="coding"></a>
-### 编程 · 18
+### 编程 · 19
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -31,6 +31,7 @@
 | [BIRD](<https://bird-bench.github.io/>) | 数据库、表结构、问题及外部知识 | 可执行的 SQL 查询 | [统计执行正确率，并衡量正确查询的效率](<https://arxiv.org/abs/2305.03111v1>) |
 | [SWE-bench](<https://www.swebench.com/>) | 仓库快照和对应的 GitHub issue | 仓库补丁 | [修复目标问题的测试以及回归测试均须通过](<https://github.com/SWE-bench/SWE-bench/blob/main/swebench/harness/grading.py>) |
 | [LiveCodeBench](<https://livecodebench.github.io/>) | 带日期的竞赛题、代码或执行示例 | 程序、修复方案、执行结果或预测输出 | [按子任务检查测试用例是否通过或答案是否匹配](<https://arxiv.org/pdf/2403.07974v1>) |
+| [BigCodeBench](<https://arxiv.org/abs/2406.15877v1>) | 函数签名，以及详细规格或自然语言指令 | 可执行的 Python 函数 | [用配套测试检查实现；按指定题集和提示格式报告 pass@1。](<https://github.com/bigcode-project/bigcodebench>) |
 | [SciCode](<https://scicode-bench.github.io/>) | 科学问题及各组成部分的要求 | 可执行的 Python 代码 | [用科研人员编写的测试用例分别检验子问题和完整解法](<https://github.com/scicode-bench/SciCode>) |
 | [SWE-bench Verified](<https://openai.com/index/introducing-swe-bench-verified/>) | 经人工验证的 issue 及对应的仓库快照 | 仓库补丁 | [对 500 个经验证的 issue，沿用原评测基于测试的解决标准](<https://openai.com/index/introducing-swe-bench-verified/>) |
 | [Spider 2.0-Lite](<https://github.com/xlang-ai/Spider2/tree/main/spider2-lite>) | 问题、数据库元数据和参考文档 | 符合目标数据库方言的 SQL | [用 Lite 评测器运行查询，并将结果与参考结果比较。](<https://github.com/xlang-ai/Spider2/tree/main/spider2-lite/evaluation_suite>) |
@@ -43,7 +44,7 @@
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=Coding&scope=all)
 
 <a name="domain-cua"></a><a name="cua"></a>
-### 电脑操作与工具（CUA） · 16
+### 电脑操作与工具（CUA） · 17
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
@@ -59,6 +60,7 @@
 | [OSWorld](<https://os-world.github.io/>) | 自然语言指令和初始化后的桌面环境 | 会改变应用或文件状态的桌面操作 | [按具体任务执行检查，验证最终状态](<https://arxiv.org/pdf/2404.07972v1>) |
 | [AndroidWorld](<https://google-research.github.io/android_world/>) | 用户指令及配置好的 Android 设备 | 完成任务的界面操作 | [按任务检查最终设备状态](<https://github.com/google-research/android_world>) |
 | [τ-bench](<https://github.com/sierra-research/tau-bench>) | 模拟客户、业务规则、工具及数据库 | 工具操作及发给客户的消息 | [检查数据库最终状态和回复中必需的内容](<https://github.com/sierra-research/tau-bench/blob/main/tau_bench/envs/base.py>) |
+| [AppWorld](<https://arxiv.org/abs/2407.18901v1>) | 用户请求、API 文档和代码执行反馈 | 改变应用状态或返回所需信息的 Python 交互 | [单题需通过全部状态检查；场景完成率要求该场景的所有任务变体均通过。](<https://arxiv.org/html/2407.18901>) |
 | [BrowseComp](<https://openai.com/index/browsecomp/>) | 一个问题及联网权限 | 简洁的事实性答案 | [使用项目公布的评分器，对照参考答案判断正误](<https://cdn.openai.com/pdf/5e10f4ab-d6f7-442e-9508-59515c65e35d/browsecomp.pdf>) |
 | [Toolathlon](<https://github.com/hkust-nlp/Toolathlon>) | 任务及初始化的软件工作区 | 工具操作及在工作区完成的任务 | [用各任务的专用脚本验证结果](<https://github.com/hkust-nlp/Toolathlon>) |
 | [AutomationBench](<https://zapier.com/benchmarks>) | 业务请求及应用初始状态 | 工具操作及多个应用的最终状态 | [用断言检查实际结果和规则遵守情况](<https://arxiv.org/abs/2604.18934>) |
@@ -67,14 +69,16 @@
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=CUA&scope=all)
 
 <a name="domain-reasoning"></a><a name="reasoning"></a>
-### 推理 · 10
+### 推理 · 12
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
 | [ARC-AGI](<https://github.com/fchollet/ARC-AGI>) | 几组输入与输出网格，以及一个测试网格 | 预测的输出网格 | [网格尺寸和所有单元格的值都要正确](<https://arxiv.org/abs/1911.01547v1>) |
 | [MATH](<https://github.com/hendrycks/math>) | 数学竞赛题 | 最终数学答案，可附解题过程 | [将最终答案标准化后与参考答案比较](<https://github.com/hendrycks/math>) |
 | [GSM8K](<https://github.com/openai/grade-school-math>) | 小学数学应用题 | 最终数值，可附计算过程 | [将最终数值与参考答案比较](<https://github.com/openai/grade-school-math>) |
+| [ScienceWorld](<https://arxiv.org/abs/2203.07540v1>) | 科学任务和模拟器给出的文本观测 | 一系列文本操作指令 | [环境按任务进度计分，中间目标可获得部分分数；报告结果时注明所用题集。](<https://github.com/allenai/ScienceWorld>) |
 | [BIG-bench Hard](<https://github.com/suzgunmirac/BIG-Bench-Hard>) | 任务提示，带选项或要求简答 | 最终选项或任务要求的答案 | [将 23 项任务的回答与参考答案比较，计算正确率](<https://arxiv.org/abs/2210.09261v1>) |
+| [MATH-500](<https://arxiv.org/abs/2305.20050v1>) | 以文本或 LaTeX 表示的竞赛数学题 | 最终数学答案 | [将最终答案与参考答案比较；报告准确率，并注明判分器和采样方式。](<https://github.com/openai/prm800k>) |
 | [GPQA](<https://github.com/idavidrein/gpqa>) | 专家编写的科学题及四个选项 | 一个选项 | [对照专家提供的答案计算正确率](<https://arxiv.org/pdf/2311.12022v1>) |
 | [OlympiadBench](<https://arxiv.org/abs/2402.14008>) | 奥赛题，部分带图 | 数学或物理答案；部分题要求证明 | [自动评分的正确率仅涵盖非证明题的最终答案](<https://arxiv.org/abs/2402.14008v1>) |
 | [GameBench](<https://github.com/Joshuaclymer/GameBench>) | 游戏规则和当前局面；多数用文本，Hive 可使用图像 | 当前回合的一步行动 | [依据两两对战的结果，用 Bradley–Terry 模型估计相对实力。](<https://arxiv.org/abs/2406.06613>) |
@@ -106,12 +110,13 @@
 [打开本领域完整目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?domain=Multimodal&scope=all)
 
 <a name="domain-embodied"></a><a name="embodied"></a>
-### 具身智能 · 11
+### 具身智能 · 12
 
 | 评测 · 原始来源 | 输入 | 模型要给出什么 | 评分方法 · 依据 |
 |---|---|---|---|
 | [RLBench](<https://github.com/stepjam/RLBench>) | 典型设置下的任务指令、相机观测和机器人状态 | 机器人动作 | [统计达到各任务成功条件的试验比例。](<https://arxiv.org/abs/1909.12271>) |
 | [ALFRED](<https://github.com/askforalfred/alfred>) | 家务指令及第一人称视图 | 移动和操作物体的动作 | [统计任务成功率和满足的目标条件比例，另有按路径加权的指标](<https://arxiv.org/pdf/1912.01734v1>) |
+| [ALFWorld](<https://arxiv.org/abs/2010.03768v1>) | 家庭任务指令和所选环境的观测 | 操作物体并在环境中移动的一系列动作 | [按达到目标状态的回合比例计分，已见环境与未见环境分别报告。](<https://github.com/alfworld/alfworld>) |
 | [CALVIN](<https://github.com/mees/calvin>) | 一系列语言指令和机器人观测 | 每一步的机械臂与夹爪控制指令 | [环境逐项检查，按指令链长度报告成功率，并统计平均完成长度](<https://arxiv.org/pdf/2112.03227v1>) |
 | [BEHAVIOR-1K](<https://behavior.stanford.edu/>) | 活动要求和模拟环境观测 | 移动和操作物体的动作序列 | [根据最终是否满足目标条件判定成功；论文还报告效率指标](<https://arxiv.org/pdf/2403.09227v1>) |
 | [ManiSkill2](<https://maniskill2.github.io/>) | 模拟的机器人与物体观测，以及具体任务目标 | 在指定控制器下连续输出的机器人控制量 | [模拟器逐任务判定是否成功，再汇总各轮评测的成功率](<https://arxiv.org/pdf/2302.04659v1>) |

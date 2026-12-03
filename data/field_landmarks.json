@@ -1,9 +1,9 @@
 {
-  "Coding": ["humaneval", "arc-agi-3"],
-  "CUA": ["osworld", "toolathlon"],
-  "Reasoning": ["frontiermath", "arc-agi-2"],
+  "Coding": ["humaneval", "bigcodebench", "arc-agi-3"],
+  "CUA": ["osworld", "toolathlon", "appworld", "ref-mcp-atlas"],
+  "Reasoning": ["frontiermath", "arc-agi-2", "math-500", "gpqa-diamond"],
   "Multimodal": ["mmmu", "video-mme"],
-  "Embodied": ["libero"],
+  "Embodied": ["libero", "alfworld"],
   "Safety": ["sec-bench-pro", "webexploitbench-v12"],
   "Long-context & Memory": ["graphwalks", "needle-in-a-haystack"],
   "AutoResearch": ["paperbench", "re-bench"],

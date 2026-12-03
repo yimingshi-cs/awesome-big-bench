@@ -19,6 +19,20 @@ class FeaturedAndGame(unittest.TestCase):
         self.assertEqual(self.c['spider-1-0']['series'],self.c['spider-2-0-lite']['series'])
         self.assertNotEqual(self.c['spider-1-0']['date'],self.c['spider-2-0-lite']['date'])
 
+    def test_established_additions_keep_edition_identity(self):
+        new={'appworld','alfworld','bigcodebench','math-500','gpqa-diamond','scienceworld'}
+        self.assertTrue(new<=set(self.full['featured']))
+        for slug in new:
+            x=self.c[slug]
+            self.assertTrue(x['assessment'] and x['protocol_url'] and x['date_source_url'])
+        self.assertEqual(self.c['math-500']['series'],self.c['math']['series'])
+        self.assertEqual(self.c['gpqa-diamond']['series'],self.c['gpqa']['series'])
+        evidence=self.full['mapEvidence']
+        reports=evidence['reports'][evidence['catalog']['gpqa-diamond']]
+        self.assertTrue(reports and all('diamond' in r['benchmark'].lower() for r in reports))
+        self.assertIn('ref-mcp-atlas', self.full['fieldLandmarks']['CUA'])
+        self.assertIn('ref-mcp-atlas', evidence['landmarks'])
+
     def test_game_verdicts_and_game_creation_are_not_conflated(self):
         self.assertIn('Game',self.full['nameGroups']['fields']['Embodied'])
         rows={r['suffix']:r for r in self.full['names'] if r['prefix']=='Game'}

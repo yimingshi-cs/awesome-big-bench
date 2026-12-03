@@ -2,6 +2,8 @@
 
 The [directory](../data/famous.csv) records a documented date for each benchmark. The [task table](../data/catalog_tasks.csv) records its input, output, scoring method and primary protocol. Join by slug. Candidates are kept in [a separate table](../data/candidates_unverified.csv).
 
+See the [December additions and independent usage evidence](catalog-additions-2026-12.md) for the latest audited batch.
+
 A v1 date is the first arXiv submission, not necessarily the public launch. When a different event has stronger dated evidence, its type is recorded below. An affiliation is shown only if the source supports the first-listed person's attribution; a publisher, host or email address is not an affiliation. Project links identify resources; the only embedded third-party marks are documented in the [identification mark allowlist](../web/assets/marks/README.md).
 
 | Benchmark | Dated event | What happened |

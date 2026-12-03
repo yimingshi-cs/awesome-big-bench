@@ -131,7 +131,7 @@ def render():
     if len(placed) != len(set(placed)):
         raise ValueError('A project repeats in homepage field headers')
     for group, slugs in landmarks.items():
-        if group not in groups['fields'] or not set(slugs) <= cat.keys():
+        if group not in groups['fields']:
             raise ValueError('Unresolved field landmark: '+group)
     # A project already represented by a cell belongs in its detail, not in a field header too.
     def identity(name):
@@ -169,6 +169,9 @@ def render():
     edition_records = [r for source in sorted((ROOT/'data/editions').glob('*.json')) for r in json.loads(source.read_text())]
     arena_records=read_csv('arena_directory.csv')
     directory,strict,placements = assemble_directory(cat,profiles,reported,edition_records,DOMAINS,check_url,arena_records)
+    # A field shortcut may point to an edition or a sourced release reference too.
+    if not set(placed) <= directory.keys():
+        raise ValueError('Unresolved field landmark IDs: '+str(set(placed)-directory.keys()))
     arena_by_pair={r['prefix']+'|Arena':r for r in arena_records}
     positive_arena={r['prefix']+'|Arena' for r in names if r['suffix']=='Arena' and r['status']=='used'}
     if arena_by_pair.keys()!=positive_arena:raise ValueError('Arena directory is missing a checked name')
