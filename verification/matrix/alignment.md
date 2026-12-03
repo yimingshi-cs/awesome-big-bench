@@ -33,24 +33,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Alignmentval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Alignmentval%22%7C%22Alignment-val%22%7C%22Alignment+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Alignmentval%22+OR+TITLE%3A%22Alignment-val%22+OR+TITLE%3A%22Alignment+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Alignmentval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Alignment-Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22AlignmentExam%22%7C%22Alignment-Exam%22%7C%22Alignment+Exam%22%7C%22Alignment%27s+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AlignmentExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=AlignmentExam&limit=50>)
-
-<a name="first-exam"></a>
-## Alignment’s First Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22AlignmentFirstExam%22%7C%22Alignment-First-Exam%22%7C%22Alignment+First+Exam%22%7C%22Alignment%27s+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AlignmentFirstExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=AlignmentFirstExam&limit=50>)
-
 <a name="last-exam"></a>
 ## Alignment's Last Exam
 
@@ -59,6 +41,24 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22AlignmentLastExam%22%7C%22Alignment-Last-Exam%22%7C%22Alignment+Last+Exam%22%7C%22Alignment%27s+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AlignmentLastExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=AlignmentLastExam&limit=50>)
+
+<a name="world"></a>
+## AlignmentWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22AlignmentWorld%22+OR+%22Alignment+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AlignmentWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=AlignmentWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## AlignmentAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22AlignmentAtlas%22+OR+%22Alignment+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AlignmentAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=AlignmentAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Alignment-Dojo
@@ -110,3 +110,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22AlignmentRSI%22%7C%22Alignment-RSI%22%7C%22Alignment+RSI%22%7C%22Alignment%27s+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=AlignmentRSI&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=AlignmentRSI&limit=50>)
+
+<a name="exam"></a>
+### Alignment-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/alignment.md#exam>)
+
+<a name="first-exam"></a>
+### Alignment’s First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/alignment.md#first-exam>)

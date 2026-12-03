@@ -33,28 +33,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Embodiedval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Embodiedval%22%7C%22Embodied-val%22%7C%22Embodied+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Embodiedval%22+OR+TITLE%3A%22Embodied-val%22+OR+TITLE%3A%22Embodied+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Embodiedval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Embodied-Exam
-
-**No exact match found** · 2026-11-22
-
-The embodied-exam-data repository belongs to Embodied First Exam, not a separate Embodied Exam.
-
-[Related source (not a match)](<https://huggingface.co/datasets/MLL-Lab/embodied-exam-data>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22EmbodiedExam%22+OR+%22Embodied-Exam%22+OR+%22Embodied+Exam%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=EmbodiedExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22EmbodiedExam%22%7C%22Embodied-Exam%22%7C%22Embodied+Exam%22%7C%22Embodied%27s+Exam%22%7C%22Embodieds%27+Exam%22%7C%22Embodieds+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22EmbodiedExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Embodied-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Embodied+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Embodied%27s+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Embodieds%27+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Embodieds+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Embodied+Exam&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=EmbodiedExam+OR+Embodied-Exam+in%3Aname+is%3Apublic&per_page=100>)
-
-<a name="first-exam"></a>
-## Embodied First Exam
-
-**Same-name AI benchmark** · 2026-11-22
-
-The paper presents a benchmark for coding agents performing physically grounded tasks.
-
-[Primary source](<https://arxiv.org/abs/2611.12177>)
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22Embodied+First+Exam%22+OR+%22Embodied%27s+First+Exam%22+OR+%22Embodieds%27+First+Exam%22+OR+%22EmbodiedFirstExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=EmbodiedFirstExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22EmbodiedFirstExam%22%7C%22Embodied-First-Exam%22%7C%22Embodied+First+Exam%22%7C%22Embodied%27s+First+Exam%22%7C%22Embodieds%27+First+Exam%22%7C%22Embodieds+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22EmbodiedFirstExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Embodied-First-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Embodied+First+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Embodied%27s+First+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Embodieds%27+First+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Embodieds+First+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Embodied+First+Exam&rows=12&select=title%2CDOI>)
-
 <a name="last-exam"></a>
 ## Embodied Last Exam
 
@@ -65,6 +43,24 @@ Embodied First Exam and Robots’ Last Exam are real but differently named.
 [Related source (not a match)](<https://arxiv.org/abs/2611.12177>)
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22Embodied+Last+Exam%22+OR+%22Embodied%27s+Last+Exam%22+OR+%22Embodieds%27+Last+Exam%22+OR+%22EmbodiedLastExam%22+AI+benchmark+evaluation+model>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=EmbodiedLastExam&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22EmbodiedLastExam%22%7C%22Embodied-Last-Exam%22%7C%22Embodied+Last+Exam%22%7C%22Embodied%27s+Last+Exam%22%7C%22Embodieds%27+Last+Exam%22%7C%22Embodieds+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22EmbodiedLastExam%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Embodied-Last-Exam%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Embodied+Last+Exam%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Embodied%27s+Last+Exam%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Embodieds%27+Last+Exam%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Embodieds+Last+Exam%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Embodied+Last+Exam&rows=12&select=title%2CDOI>)
+
+<a name="world"></a>
+## EmbodiedWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22EmbodiedWorld%22+OR+%22Embodied+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=EmbodiedWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=EmbodiedWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## EmbodiedAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22EmbodiedAtlas%22+OR+%22Embodied+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=EmbodiedAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=EmbodiedAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Embodied-Dojo
@@ -116,3 +112,13 @@ EmbodiedRSI is a learning harness tested on other benchmarks.
 [Related source (not a match)](<https://arxiv.org/abs/2610.10498>)
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [Web discovery (query replay link)](<https://www.google.com/search?q=%22EmbodiedRSI%22+OR+%22Embodied-RSI%22+OR+%22Embodied+RSI%22+AI+benchmark+evaluation+project>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=EmbodiedRSI&limit=100>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22EmbodiedRSI%22%7C%22Embodied-RSI%22%7C%22Embodied+RSI%22%7C%22Embodied%27s+RSI%22%7C%22Embodieds%27+RSI%22%7C%22Embodieds+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [arXiv advanced live](<https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=%22EmbodiedRSI%22&terms-0-field=all&terms-1-operator=OR&terms-1-term=%22Embodied-RSI%22&terms-1-field=all&terms-2-operator=OR&terms-2-term=%22Embodied+RSI%22&terms-2-field=all&terms-3-operator=OR&terms-3-term=%22Embodied%27s+RSI%22&terms-3-field=all&terms-4-operator=OR&terms-4-term=%22Embodieds%27+RSI%22&terms-4-field=all&terms-5-operator=OR&terms-5-term=%22Embodieds+RSI%22&terms-5-field=all&size=50>) · [Crossref title](<https://api.crossref.org/works?query.title=Embodied+RSI&rows=12&select=title%2CDOI>) · [GitHub repositories](<https://api.github.com/search/repositories?q=EmbodiedRSI+OR+Embodied-RSI+in%3Aname+is%3Apublic&per_page=100>) · [GitHub repositories (recheck)](<https://api.github.com/search/repositories?q=EmbodiedRSI+in%3Aname+is%3Apublic&per_page=100>)
+
+<a name="exam"></a>
+### Embodied-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/embodied.md#exam>)
+
+<a name="first-exam"></a>
+### Embodied First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/embodied.md#first-exam>)

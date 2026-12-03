@@ -6,7 +6,7 @@
 
 ## 怎样判断一个名字有没有人用
 
-[命名表](https://yiming-shi.com/awesome-big-bench/zh/#names)查过 341 个前后缀组合，89 个找到了同名 AI 评测。薄荷绿表示已有评测；深绿表示还在 OpenAI、Anthropic 或 Google 的模型报告中找到使用记录。灰色只表示按[这些方法](../verification/names.md)查过、暂时没找到，不保证名字可用。点开格子可以看原始来源和检索记录。
+[命名表](https://yiming-shi.com/awesome-big-bench/zh/#names)查过 341 个前后缀组合，95 个找到了同名 AI 评测。薄荷绿表示已有评测；深绿表示还在 OpenAI、Anthropic 或 Google 的模型报告中找到使用记录。灰色只表示按[这些方法](../verification/names.md)查过、暂时没找到，不保证名字可用。点开格子可以看原始来源和检索记录。
 
 例如，BenchBench 这个名字至少有两组研究者用过：[2024 年的论文](https://arxiv.org/abs/2407.13696)研究不同评测给出的模型排名是否一致；[2026 年的论文](https://arxiv.org/abs/2603.20807)研究模型自己设计评测的能力。名字相同，任务不同。
 

@@ -35,24 +35,6 @@ The same-name project is a harness; its competitive test is named Arena War. No 
 
 Queries: [Crossref title search · Gameval](<https://api.crossref.org/works?query.title=Gameval&rows=20&select=title%2CDOI>) · [GitHub repository names · Game-val](<https://api.github.com/search/repositories?q=Game-val+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · Gameval](<https://api.github.com/search/repositories?q=Gameval+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Game-val](<https://huggingface.co/api/datasets?search=Game-val&limit=50>) · [Hugging Face datasets · Gameval](<https://huggingface.co/api/datasets?search=Gameval&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
 
-<a name="exam"></a>
-## GameExam
-
-**No exact match found** · 2026-11-25
-
-Same-name projects include game launchers and coursework. No qualifying AI evaluation was found in the recorded searches.
-
-Queries: [Crossref title search · GameExam](<https://api.crossref.org/works?query.title=GameExam&rows=20&select=title%2CDOI>) · [GitHub repository names · Game-Exam](<https://api.github.com/search/repositories?q=Game-Exam+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · GameExam](<https://api.github.com/search/repositories?q=GameExam+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Game-Exam](<https://huggingface.co/api/datasets?search=Game-Exam&limit=50>) · [Hugging Face datasets · GameExam](<https://huggingface.co/api/datasets?search=GameExam&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
-
-<a name="first-exam"></a>
-## Game First Exam
-
-**No exact match found** · 2026-11-25
-
-No same-name AI evaluation was found in the recorded searches.
-
-Queries: [Crossref title search · GameFirstExam](<https://api.crossref.org/works?query.title=GameFirstExam&rows=20&select=title%2CDOI>) · [GitHub repository names · Game-First-Exam](<https://api.github.com/search/repositories?q=Game-First-Exam+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · GameFirstExam](<https://api.github.com/search/repositories?q=GameFirstExam+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Game-First-Exam](<https://huggingface.co/api/datasets?search=Game-First-Exam&limit=50>) · [Hugging Face datasets · GameFirstExam](<https://huggingface.co/api/datasets?search=GameFirstExam&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
-
 <a name="last-exam"></a>
 ## Game Last Exam
 
@@ -61,6 +43,28 @@ Queries: [Crossref title search · GameFirstExam](<https://api.crossref.org/work
 No same-name AI evaluation was found in the recorded searches.
 
 Queries: [Crossref title search · GameLastExam](<https://api.crossref.org/works?query.title=GameLastExam&rows=20&select=title%2CDOI>) · [GitHub repository names · Game-Last-Exam](<https://api.github.com/search/repositories?q=Game-Last-Exam+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · GameLastExam](<https://api.github.com/search/repositories?q=GameLastExam+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Game-Last-Exam](<https://huggingface.co/api/datasets?search=Game-Last-Exam&limit=50>) · [Hugging Face datasets · GameLastExam](<https://huggingface.co/api/datasets?search=GameLastExam&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
+
+<a name="world"></a>
+## GameWorld
+
+**Same-name AI benchmark** · 2026-12-03
+
+Play browser games to reach specified goals. No game creation is required.
+
+[Primary source](<https://arxiv.org/abs/2604.07429>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22GameWorld%22+OR+%22Game+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GameWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=GameWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## GameAtlas
+
+**Same-name AI benchmark** · 2026-12-03
+
+Build game assets and scenes to specification. The agent makes game content rather than playing it.
+
+[Primary source](<https://arxiv.org/abs/2611.36351>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22GameAtlas%22+OR+%22Game+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=GameAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=GameAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## GameDojo
@@ -114,3 +118,13 @@ The game-rsi repository is a teacher-correction and gated training system, not a
 [Related source (not a match)](<https://github.com/gaohuan2020/game-rsi>)
 
 Queries: [Crossref title search · GameRSI](<https://api.crossref.org/works?query.title=GameRSI&rows=20&select=title%2CDOI>) · [GitHub repository names · Game-RSI](<https://api.github.com/search/repositories?q=Game-RSI+in%3Aname+is%3Apublic&per_page=50>) · [GitHub repository names · GameRSI](<https://api.github.com/search/repositories?q=GameRSI+in%3Aname+is%3Apublic&per_page=50>) · [Hugging Face datasets · Game-RSI](<https://huggingface.co/api/datasets?search=Game-RSI&limit=50>) · [Hugging Face datasets · GameRSI](<https://huggingface.co/api/datasets?search=GameRSI&limit=50>) · [Local CS bench-title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/main/data/arxiv_bench.jsonl>)
+
+<a name="exam"></a>
+### GameExam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/game.md#exam>)
+
+<a name="first-exam"></a>
+### Game First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/game.md#first-exam>)

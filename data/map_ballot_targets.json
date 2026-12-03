@@ -35,9 +35,6 @@
   "Agent|Eval": [
     "agenteval-agentgym"
   ],
-  "Agent|Exam": [
-    "agentexam"
-  ],
   "Agent|Last Exam": [
     "agents-last-exam",
     "agents-last-exam-1-1"
@@ -101,9 +98,6 @@
   "Embodied|Eval": [
     "embodiedeval"
   ],
-  "Embodied|First Exam": [
-    "embodied-first-exam"
-  ],
   "Robo|Bench": [
     "robobench-embodied",
     "robo-bench-vals"
@@ -158,9 +152,6 @@
   "Research|Gym": [
     "researchgym"
   ],
-  "Scientists|First Exam": [
-    "scientists-first-exam"
-  ],
   "PostTrain|Bench": [
     "posttrainbench",
     "posttrainbench-1-1",
@@ -194,9 +185,6 @@
   ],
   "Frontier|RSI": [
     "frontier-rsi"
-  ],
-  "Humanity|First Exam": [
-    "humanitys-first-exam"
   ],
   "Humanity|Last Exam": [
     "humanitys-last-exam"
@@ -291,10 +279,43 @@
   "Harness|Eval": [
     "harnesseval"
   ],
-  "Harness|Exam": [
-    "harness-exam"
-  ],
   "Harness|Arena": [
     "harness-arena"
+  ],
+  "SWE|Atlas": [
+    "swe-atlas-qna",
+    "swe-atlas-test-writing",
+    "swe-atlas-refactoring"
+  ],
+  "Terminal|World": [
+    "terminalworld",
+    "terminalworld-verified"
+  ],
+  "Agent|World": [
+    "agentworld-collaboration"
+  ],
+  "GUI|World": [
+    "gui-world"
+  ],
+  "MM|World": [
+    "mmworld"
+  ],
+  "Meta|World": [
+    "meta-world"
+  ],
+  "Robo|World": [
+    "roboworld-policy-eval"
+  ],
+  "Robots|World": [
+    "robots-world-control"
+  ],
+  "Game|World": [
+    "gameworld-browser"
+  ],
+  "Game|Atlas": [
+    "gameatlas"
+  ],
+  "Life|World": [
+    "lifeworld-automata"
   ]
 }

@@ -270,7 +270,12 @@ def render():
     opening_ids=set(json.loads(opening_file.read_text())) if opening_file.exists() else set()
     release_cards, card_guides = compile_cards(ROOT, directory, retired, set(pick_ids))
     directory_fields.append('modelCards')
-    payload = dict(releaseCards=release_cards,directoryArchive=retired,roundArchive=sorted(opening_ids.intersection(retired)),mapBallots=ballot_targets,votingPicks=voting_picks,featured=pick_ids,ballotConfig=ballot_config,agentPrompt=agent_prompt,readingNotes=guidance,repo=REPO,domains=DOMAINS,nameGroups=groups,fieldLandmarks=landmarks,
+    with (ROOT/'verification/names/retired-exams.csv').open(newline='') as f:
+        legacy_names=list(csv.DictReader(f))
+    legacy_pairs=unique(legacy_names,lambda r:(r['prefix'],r['suffix']))
+    if legacy_pairs.keys() & matrix.keys() or any((r['status']=='used') != bool(r['entry']) or (r['entry'] and r['entry'] not in directory) for r in legacy_names):
+        raise ValueError('Archived name overlaps a live cell or lost its edition')
+    payload = dict(legacyNames=legacy_names,releaseCards=release_cards,directoryArchive=retired,roundArchive=sorted(opening_ids.intersection(retired)),mapBallots=ballot_targets,votingPicks=voting_picks,featured=pick_ids,ballotConfig=ballot_config,agentPrompt=agent_prompt,readingNotes=guidance,repo=REPO,domains=DOMAINS,nameGroups=groups,fieldLandmarks=landmarks,
                    mapEvidence=evidence,mapCatalog=catalog_cells,marks=marks,catalog=[{k:x[k] for k in directory_fields if k in x} for x in directory.values()],names=names,months=months)
     scripts = ('language.js','app.js','parts.js','ballot.js','voting.js','cards.js','contribute.js','directory.js','name_lookup.js','names.js','trends.js','route.js')
     app = '\n'.join((ROOT/'web'/name).read_text() for name in scripts)
@@ -301,6 +306,11 @@ def render():
                 seen.add(label)
                 links.append(link(label,rec['query_url']))
             lines.extend(['Queries: '+' · '.join(links),''])
+        for n in legacy_names:
+            if n['prefix']!=prefix:continue
+            anchor=slug(n['suffix'])
+            url='https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/'+slug(prefix)+'.md#'+anchor
+            lines.extend([f'<a name="{anchor}"></a>',f"### {md(n['name'])} (archived)",'',link('Original dated check and sources',url),''])
         outputs['verification/matrix/'+slug(prefix)+'.md']='\n'.join(lines)
     outputs.update(reports(releases))
     outputs['verification/flagships/history/README.md'] = history_overview(history, releases, evidence)

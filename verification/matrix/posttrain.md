@@ -31,24 +31,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=PostTrainval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22PostTrainval%22%7C%22PostTrain-val%22%7C%22PostTrain+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PostTrainval%22+OR+TITLE%3A%22PostTrain-val%22+OR+TITLE%3A%22PostTrain+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=PostTrainval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## PostTrain-Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=PostTrainExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22PostTrainExam%22%7C%22PostTrain-Exam%22%7C%22PostTrain+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PostTrainExam%22+OR+TITLE%3A%22PostTrain-Exam%22+OR+TITLE%3A%22PostTrain+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=PostTrainExam+in%3Aname&per_page=35>)
-
-<a name="first-exam"></a>
-## PostTrain First Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=PostTrainFirstExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22PostTrainFirstExam%22%7C%22PostTrain-First-Exam%22%7C%22PostTrain+First+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PostTrainFirstExam%22+OR+TITLE%3A%22PostTrain-First-Exam%22+OR+TITLE%3A%22PostTrain+First+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=PostTrainFirstExam+in%3Aname&per_page=35>)
-
 <a name="last-exam"></a>
 ## PostTrain Last Exam
 
@@ -57,6 +39,24 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=PostTrainLastExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22PostTrainLastExam%22%7C%22PostTrain-Last-Exam%22%7C%22PostTrain+Last+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PostTrainLastExam%22+OR+TITLE%3A%22PostTrain-Last-Exam%22+OR+TITLE%3A%22PostTrain+Last+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=PostTrainLastExam+in%3Aname&per_page=35>)
+
+<a name="world"></a>
+## PostTrainWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22PostTrainWorld%22+OR+%22PostTrain+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=PostTrainWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=PostTrainWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## PostTrainAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22PostTrainAtlas%22+OR+%22PostTrain+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=PostTrainAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=PostTrainAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## PostTrain-Dojo
@@ -104,3 +104,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=PostTrainRSI&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22PostTrainRSI%22%7C%22PostTrain-RSI%22%7C%22PostTrain+RSI%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PostTrainRSI%22+OR+TITLE%3A%22PostTrain-RSI%22+OR+TITLE%3A%22PostTrain+RSI%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=PostTrainRSI+in%3Aname&per_page=35>)
+
+<a name="exam"></a>
+### PostTrain-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/posttrain.md#exam>)
+
+<a name="first-exam"></a>
+### PostTrain First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/posttrain.md#first-exam>)

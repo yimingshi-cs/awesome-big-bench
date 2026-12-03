@@ -6,7 +6,7 @@ This started as a weekend project built with AI assistance. A link to the right 
 
 ## How the name map works
 
-Of 341 prefix–suffix combinations checked, 89 have a same-name AI evaluation. On the [name map](https://yiming-shi.com/awesome-big-bench/#names), mint marks a match; dark green means it also appears in an OpenAI, Anthropic or Google model report. Grey means [we searched but found no exact match](../verification/names.md), not that a name is available. Select a cell for the evidence and search record.
+Of 341 prefix–suffix combinations checked, 95 have a same-name AI evaluation. On the [name map](https://yiming-shi.com/awesome-big-bench/#names), mint marks a match; dark green means it also appears in an OpenAI, Anthropic or Google model report. Grey means [we searched but found no exact match](../verification/names.md), not that a name is available. Select a cell for the evidence and search record.
 
 For example, two groups independently used the name BenchBench. The [2024 paper](https://arxiv.org/abs/2407.13696) studies whether benchmarks agree on model rankings. The [2026 paper](https://arxiv.org/abs/2603.20807) studies whether models can design good benchmarks themselves.
 

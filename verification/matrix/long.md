@@ -33,24 +33,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Longval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Longval%22%7C%22Long-val%22%7C%22Long+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Longval%22+OR+TITLE%3A%22Long-val%22+OR+TITLE%3A%22Long+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Longval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Long-Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=LongExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22LongExam%22%7C%22Long-Exam%22%7C%22Long+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LongExam%22+OR+TITLE%3A%22Long-Exam%22+OR+TITLE%3A%22Long+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=LongExam+in%3Aname&per_page=35>)
-
-<a name="first-exam"></a>
-## Long First Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=LongFirstExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22LongFirstExam%22%7C%22Long-First-Exam%22%7C%22Long+First+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LongFirstExam%22+OR+TITLE%3A%22Long-First-Exam%22+OR+TITLE%3A%22Long+First+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=LongFirstExam+in%3Aname&per_page=35>)
-
 <a name="last-exam"></a>
 ## Long Last Exam
 
@@ -59,6 +41,26 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=LongLastExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22LongLastExam%22%7C%22Long-Last-Exam%22%7C%22Long+Last+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LongLastExam%22+OR+TITLE%3A%22Long-Last-Exam%22+OR+TITLE%3A%22Long+Last+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=LongLastExam+in%3Aname&per_page=35>)
+
+<a name="world"></a>
+## LongWorld
+
+**No exact match found** · 2026-12-03
+
+The LongWorld release describes SFT data and local engineering probes rather than a standalone public benchmark.
+
+[Related source (not a match)](<https://huggingface.co/datasets/Xnhyacinth/LongWorld-Data>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22LongWorld%22+OR+%22Long+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=LongWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=LongWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## LongAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22LongAtlas%22+OR+%22Long+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=LongAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=LongAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Long-Dojo
@@ -106,3 +108,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=LongRSI&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22LongRSI%22%7C%22Long-RSI%22%7C%22Long+RSI%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LongRSI%22+OR+TITLE%3A%22Long-RSI%22+OR+TITLE%3A%22Long+RSI%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=LongRSI+in%3Aname&per_page=35>)
+
+<a name="exam"></a>
+### Long-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/long.md#exam>)
+
+<a name="first-exam"></a>
+### Long First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/long.md#first-exam>)

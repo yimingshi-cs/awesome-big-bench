@@ -110,12 +110,23 @@ const root=path.resolve(__dirname,'..'), docs=path.join(root,'docs'), prefix='/a
     await page.waitForSelector('#cell-info [data-entry="arc-agi-3"]');
     await page.locator('#cell-dialog .close').click();
     await page.locator('nav [data-page=names]').click();
-    await page.locator('.ending-links a').first().click();
+    assert.equal(await page.locator('.ending-links').count(),0);
+    await page.locator('.map-cell[data-prefix="Game"][data-suffix="Atlas"]').click();
+    await page.locator('#cell-info [data-entry="gameatlas"]').waitFor();
+    await page.locator('#cell-dialog .close').click();
+    await open('#names?prefix=Harness&suffix=Exam');
+    await page.locator('#cell-info [data-entry="harness-exam"]').waitFor();
+    await page.locator('#cell-dialog .close').click();
+    await open('#names?prefix=SWE&suffix=Exam');
+    await page.locator('#lookup-result a').waitFor();
+    assert.ok((await page.locator('#lookup-result').innerText()).includes('2026-'));
+    // Previously shared directory filters are still valid without the homepage shortcuts.
+    await open('#names');await page.locator('#name-map thead a').filter({hasText:'World'}).click();
     for(const slug of ['appworld','alfworld','scienceworld','osworld-2-1','androidworld'])
       await page.locator('.directory-name[data-slug="'+slug+'"]').waitFor();
     assert.equal(await page.locator('.directory-name[data-slug="ref-realworldqa"]').count(),0);
     await page.locator('nav [data-page=names]').click();
-    await page.locator('.ending-links a').last().click();
+    await page.locator('#name-map thead a').filter({hasText:'Atlas'}).click();
     await page.locator('.directory-name[data-slug="ref-mcp-atlas"]').waitFor();
     assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM ballots').get().n,0);
     // Delisting must not erase a frozen voter's old link or allow a second vote.

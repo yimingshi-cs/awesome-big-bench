@@ -56,12 +56,12 @@
     "Tests": [
       "Bench",
       "Eval",
-      "val"
-    ],
-    "Exams": [
-      "Exam",
-      "First Exam",
+      "val",
       "Last Exam"
+    ],
+    "Worlds & maps": [
+      "World",
+      "Atlas"
     ],
     "Venues": [
       "Dojo",
@@ -79,7 +79,15 @@
   "catalogVersions": {
     "CWE|Bench": "cwe-bench-v2",
     "Harness|Eval": "harnesseval",
-    "Harness|Exam": "harness-exam"
+    "Agent|World": "agentworld-collaboration",
+    "GUI|World": "gui-world",
+    "MM|World": "mmworld",
+    "Meta|World": "meta-world",
+    "Robo|World": "roboworld-policy-eval",
+    "Robots|World": "robots-world-control",
+    "Game|World": "gameworld-browser",
+    "Game|Atlas": "gameatlas",
+    "Life|World": "lifeworld-automata"
   },
   "relatedCatalog": {
     "Terminal|Bench": [
@@ -119,5 +127,9 @@
         "url": "https://github.com/reacher-z/HarnessBench"
       }
     ]
-  }
+  },
+  "directoryEndings": [
+    "World",
+    "Atlas"
+  ]
 }

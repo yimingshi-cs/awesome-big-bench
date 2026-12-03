@@ -33,24 +33,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Researchval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Researchval%22%7C%22Research-val%22%7C%22Research+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Researchval%22+OR+TITLE%3A%22Research-val%22+OR+TITLE%3A%22Research+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Researchval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## Research-Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22ResearchExam%22%7C%22Research-Exam%22%7C%22Research+Exam%22%7C%22Research%27s+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ResearchExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=ResearchExam&limit=50>)
-
-<a name="first-exam"></a>
-## Research First Exam
-
-**No exact match found** · 2026-11-22
-
-No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22ResearchFirstExam%22%7C%22Research-First-Exam%22%7C%22Research+First+Exam%22%7C%22Research%27s+First+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ResearchFirstExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=ResearchFirstExam&limit=50>)
-
 <a name="last-exam"></a>
 ## Research Last Exam
 
@@ -59,6 +41,26 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22ResearchLastExam%22%7C%22Research-Last-Exam%22%7C%22Research+Last+Exam%22%7C%22Research%27s+Last+Exam%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ResearchLastExam&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=ResearchLastExam&limit=50>)
+
+<a name="world"></a>
+## ResearchWorld
+
+**No exact match found** · 2026-12-03
+
+The paper says “a research world”; its project is named Scientist World.
+
+[Related source (not a match)](<https://arxiv.org/abs/2611.08478>)
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22ResearchWorld%22+OR+%22Research+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ResearchWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=ResearchWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## ResearchAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22ResearchAtlas%22+OR+%22Research+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ResearchAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=ResearchAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## Research-Dojo
@@ -112,3 +114,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No exact-named AI benchmark or protocol-defined evaluation suite was identified in the recorded searches.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [OpenAlex title](<https://api.openalex.org/works?filter=title.search%3A%22ResearchRSI%22%7C%22Research-RSI%22%7C%22Research+RSI%22%7C%22Research%27s+RSI%22&select=id%2Ctitle%2Cdoi%2Cprimary_location&per_page=50>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=ResearchRSI&limit=100>) · [Hugging Face Spaces](<https://huggingface.co/api/spaces?search=ResearchRSI&limit=50>)
+
+<a name="exam"></a>
+### Research-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/research.md#exam>)
+
+<a name="first-exam"></a>
+### Research First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/research.md#first-exam>)

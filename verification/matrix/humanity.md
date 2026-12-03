@@ -31,26 +31,6 @@ No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=Humanityval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22Humanityval%22%7C%22Humanity-val%22%7C%22Humanity+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Humanityval%22+OR+TITLE%3A%22Humanity-val%22+OR+TITLE%3A%22Humanity+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=Humanityval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## HumanityExam
-
-**No exact match found** · 2026-11-22
-
-No qualifying same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv metadata titles (local scan)](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [GitHub repository search](<https://api.github.com/search/repositories?q=HumanityExam+OR+Humanity-Exam+in%3Aname&per_page=60>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=HumanityExam&limit=40>) · [Crossref titles](<https://api.crossref.org/works?query.title=HumanityExam&rows=10&select=title%2CDOI>) · [Europe PMC title index](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22BenchExam%22+OR+TITLE%3A%22Bench-Exam%22+OR+TITLE%3A%22Bench+Exam%22%29+OR+%28TITLE%3A%22BenchBenchExam%22+OR+TITLE%3A%22BenchBench-Exam%22+OR+TITLE%3A%22BenchBench+Exam%22%29+OR+%28TITLE%3A%22BenchmarkExam%22+OR+TITLE%3A%22Benchmark-Exam%22+OR+TITLE%3A%22Benchmark+Exam%22%29+OR+%28TITLE%3A%22BenchmarksExam%22+OR+TITLE%3A%22Benchmarks-Exam%22+OR+TITLE%3A%22Benchmarks+Exam%22%29+OR+%28TITLE%3A%22BenchesExam%22+OR+TITLE%3A%22Benches-Exam%22+OR+TITLE%3A%22Benches+Exam%22%29+OR+%28TITLE%3A%22MetaExam%22+OR+TITLE%3A%22Meta-Exam%22+OR+TITLE%3A%22Meta+Exam%22%29+OR+%28TITLE%3A%22FrontierExam%22+OR+TITLE%3A%22Frontier-Exam%22+OR+TITLE%3A%22Frontier+Exam%22%29+OR+%28TITLE%3A%22HumanityExam%22+OR+TITLE%3A%22Humanity-Exam%22+OR+TITLE%3A%22Humanity+Exam%22+OR+TITLE%3A%22Humanity%27s+Exam%22%29+OR+%28TITLE%3A%22AwesomeExam%22+OR+TITLE%3A%22Awesome-Exam%22+OR+TITLE%3A%22Awesome+Exam%22%29&format=json&pageSize=250&resultType=lite>)
-
-<a name="first-exam"></a>
-## Humanity’s First Exam
-
-**Same-name AI benchmark** · 2026-11-22
-
-Six-question pilot with a historical position key. The protocol compares model responses and their reports of historical arguments against the same reference positions.
-
-[Primary source](<https://humanitys-first-exam.vercel.app/method>)
-
-Queries: [arXiv metadata titles (local scan)](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [GitHub repository search](<https://api.github.com/search/repositories?q=Humanity-First-Exam+OR+HumanityFirstExam+OR+Humanitys-First-Exam+in%3Aname&per_page=60>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=HumanityFirstExam&limit=40>) · [Europe PMC title index](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22BenchFirstExam%22+OR+TITLE%3A%22Bench-First-Exam%22+OR+TITLE%3A%22Bench+First+Exam%22+OR+TITLE%3A%22Bench%27s+First+Exam%22%29+OR+%28TITLE%3A%22BenchBenchFirstExam%22+OR+TITLE%3A%22BenchBench-First-Exam%22+OR+TITLE%3A%22BenchBench+First+Exam%22+OR+TITLE%3A%22BenchBench%27s+First+Exam%22%29+OR+%28TITLE%3A%22BenchmarkFirstExam%22+OR+TITLE%3A%22Benchmark-First-Exam%22+OR+TITLE%3A%22Benchmark+First+Exam%22+OR+TITLE%3A%22Benchmark%27s+First+Exam%22%29+OR+%28TITLE%3A%22BenchmarksFirstExam%22+OR+TITLE%3A%22Benchmarks-First-Exam%22+OR+TITLE%3A%22Benchmarks+First+Exam%22+OR+TITLE%3A%22Benchmarks%27+First+Exam%22%29+OR+%28TITLE%3A%22BenchesFirstExam%22+OR+TITLE%3A%22Benches-First-Exam%22+OR+TITLE%3A%22Benches+First+Exam%22+OR+TITLE%3A%22Benches%27+First+Exam%22%29+OR+%28TITLE%3A%22MetaFirstExam%22+OR+TITLE%3A%22Meta-First-Exam%22+OR+TITLE%3A%22Meta+First+Exam%22+OR+TITLE%3A%22Meta%27s+First+Exam%22%29+OR+%28TITLE%3A%22FrontierFirstExam%22+OR+TITLE%3A%22Frontier-First-Exam%22+OR+TITLE%3A%22Frontier+First+Exam%22+OR+TITLE%3A%22Frontier%27s+First+Exam%22%29+OR+%28TITLE%3A%22HumanityFirstExam%22+OR+TITLE%3A%22Humanity-First-Exam%22+OR+TITLE%3A%22Humanity+First+Exam%22+OR+TITLE%3A%22Humanity%27s+First+Exam%22%29+OR+%28TITLE%3A%22AwesomeFirstExam%22+OR+TITLE%3A%22Awesome-First-Exam%22+OR+TITLE%3A%22Awesome+First+Exam%22+OR+TITLE%3A%22Awesome%27s+First+Exam%22%29&format=json&pageSize=250&resultType=lite>)
-
 <a name="last-exam"></a>
 ## Humanity’s Last Exam
 
@@ -61,6 +41,24 @@ Expert-level multidisciplinary questions scored against reference answers.
 [Primary source](<https://arxiv.org/abs/2501.14249>)
 
 Queries: [arXiv metadata titles (local scan)](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [GitHub repository search](<https://api.github.com/search/repositories?q=Humanity-Last-Exam+OR+HumanityLastExam+OR+Humanitys-Last-Exam+in%3Aname&per_page=60>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=HumanityLastExam&limit=40>) · [Europe PMC title index](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22BenchLastExam%22+OR+TITLE%3A%22Bench-Last-Exam%22+OR+TITLE%3A%22Bench+Last+Exam%22+OR+TITLE%3A%22Bench%27s+Last+Exam%22%29+OR+%28TITLE%3A%22BenchBenchLastExam%22+OR+TITLE%3A%22BenchBench-Last-Exam%22+OR+TITLE%3A%22BenchBench+Last+Exam%22+OR+TITLE%3A%22BenchBench%27s+Last+Exam%22%29+OR+%28TITLE%3A%22BenchmarkLastExam%22+OR+TITLE%3A%22Benchmark-Last-Exam%22+OR+TITLE%3A%22Benchmark+Last+Exam%22+OR+TITLE%3A%22Benchmark%27s+Last+Exam%22%29+OR+%28TITLE%3A%22BenchmarksLastExam%22+OR+TITLE%3A%22Benchmarks-Last-Exam%22+OR+TITLE%3A%22Benchmarks+Last+Exam%22+OR+TITLE%3A%22Benchmarks%27+Last+Exam%22%29+OR+%28TITLE%3A%22BenchesLastExam%22+OR+TITLE%3A%22Benches-Last-Exam%22+OR+TITLE%3A%22Benches+Last+Exam%22+OR+TITLE%3A%22Benches%27+Last+Exam%22%29+OR+%28TITLE%3A%22MetaLastExam%22+OR+TITLE%3A%22Meta-Last-Exam%22+OR+TITLE%3A%22Meta+Last+Exam%22+OR+TITLE%3A%22Meta%27s+Last+Exam%22%29+OR+%28TITLE%3A%22FrontierLastExam%22+OR+TITLE%3A%22Frontier-Last-Exam%22+OR+TITLE%3A%22Frontier+Last+Exam%22+OR+TITLE%3A%22Frontier%27s+Last+Exam%22%29+OR+%28TITLE%3A%22HumanityLastExam%22+OR+TITLE%3A%22Humanity-Last-Exam%22+OR+TITLE%3A%22Humanity+Last+Exam%22+OR+TITLE%3A%22Humanity%27s+Last+Exam%22%29+OR+%28TITLE%3A%22AwesomeLastExam%22+OR+TITLE%3A%22Awesome-Last-Exam%22+OR+TITLE%3A%22Awesome+Last+Exam%22+OR+TITLE%3A%22Awesome%27s+Last+Exam%22%29&format=json&pageSize=250&resultType=lite>)
+
+<a name="world"></a>
+## HumanityWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22HumanityWorld%22+OR+%22Humanity+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=HumanityWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=HumanityWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## HumanityAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22HumanityAtlas%22+OR+%22Humanity+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=HumanityAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=HumanityAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## HumanityDojo
@@ -106,3 +104,13 @@ Queries: [arXiv metadata titles (local scan)](<https://huggingface.co/datasets/l
 No qualifying same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv metadata titles (local scan)](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [GitHub repository search](<https://api.github.com/search/repositories?q=HumanityRSI+OR+Humanity-RSI+in%3Aname&per_page=60>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=HumanityRSI&limit=40>) · [Europe PMC title index](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE%3A%22BenchRSI%22+OR+TITLE%3A%22Bench-RSI%22+OR+TITLE%3A%22Bench+RSI%22%29+OR+%28TITLE%3A%22BenchBenchRSI%22+OR+TITLE%3A%22BenchBench-RSI%22+OR+TITLE%3A%22BenchBench+RSI%22%29+OR+%28TITLE%3A%22BenchmarkRSI%22+OR+TITLE%3A%22Benchmark-RSI%22+OR+TITLE%3A%22Benchmark+RSI%22%29+OR+%28TITLE%3A%22BenchmarksRSI%22+OR+TITLE%3A%22Benchmarks-RSI%22+OR+TITLE%3A%22Benchmarks+RSI%22%29+OR+%28TITLE%3A%22BenchesRSI%22+OR+TITLE%3A%22Benches-RSI%22+OR+TITLE%3A%22Benches+RSI%22%29+OR+%28TITLE%3A%22MetaRSI%22+OR+TITLE%3A%22Meta-RSI%22+OR+TITLE%3A%22Meta+RSI%22%29+OR+%28TITLE%3A%22FrontierRSI%22+OR+TITLE%3A%22Frontier-RSI%22+OR+TITLE%3A%22Frontier+RSI%22%29+OR+%28TITLE%3A%22HumanityRSI%22+OR+TITLE%3A%22Humanity-RSI%22+OR+TITLE%3A%22Humanity+RSI%22+OR+TITLE%3A%22Humanity%27s+RSI%22%29+OR+%28TITLE%3A%22AwesomeRSI%22+OR+TITLE%3A%22Awesome-RSI%22+OR+TITLE%3A%22Awesome+RSI%22%29&format=json&pageSize=250&resultType=lite>)
+
+<a name="exam"></a>
+### HumanityExam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/humanity.md#exam>)
+
+<a name="first-exam"></a>
+### Humanity’s First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/humanity.md#first-exam>)

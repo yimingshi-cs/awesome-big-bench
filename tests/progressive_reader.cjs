@@ -100,7 +100,8 @@ const server=http.createServer((req,res)=>{
       assert.equal(await page.locator('.lookup-hit').getAttribute('data-prefix'),'SWE');
       await page.locator('.lookup-hit').press('Enter');await page.locator('#cell-dialog[open]').waitFor();await page.keyboard.press('Escape');
       await page.waitForFunction(()=>!document.querySelector('#cell-dialog').open&&document.activeElement.matches('.lookup-hit'));
-      await look('SWE-Dojo');assert.match(await out.innerText(),/20\d\d-\d\d-\d\d/);
+      await look('SWE-Dojo');await out.getByText('SWE-Dojo',{exact:true}).waitFor();
+      assert.match(await out.innerText(),/20\d\d-\d\d-\d\d/);
       assert.equal(await page.locator('.map-cell.no.lookup-hit').count(),1);
       await look('MCP Atlas');await out.getByRole('link',{name:'MCP-Atlas',exact:true}).click();
       await page.locator('.score-rule').waitFor();assert.equal(await page.locator('#cell-title').innerText(),'MCP-Atlas');await page.keyboard.press('Escape');

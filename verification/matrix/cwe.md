@@ -33,24 +33,6 @@ The authors test functional correctness and security in generated code. Distinct
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=CWEval&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22CWEval%22%7C%22CWE-val%22%7C%22CWE+val%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CWEval%22+OR+TITLE%3A%22CWE-val%22+OR+TITLE%3A%22CWE+val%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=CWEval+in%3Aname&per_page=35>)
 
-<a name="exam"></a>
-## CWE-Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=CWEExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22CWEExam%22%7C%22CWE-Exam%22%7C%22CWE+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CWEExam%22+OR+TITLE%3A%22CWE-Exam%22+OR+TITLE%3A%22CWE+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=CWEExam+in%3Aname&per_page=35>)
-
-<a name="first-exam"></a>
-## CWE First Exam
-
-**No exact match found** · 2026-11-23
-
-No same-name AI benchmark identified in the checked sources.
-
-Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=CWEFirstExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22CWEFirstExam%22%7C%22CWE-First-Exam%22%7C%22CWE+First+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CWEFirstExam%22+OR+TITLE%3A%22CWE-First-Exam%22+OR+TITLE%3A%22CWE+First+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=CWEFirstExam+in%3Aname&per_page=35>)
-
 <a name="last-exam"></a>
 ## CWE Last Exam
 
@@ -59,6 +41,24 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=CWELastExam&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22CWELastExam%22%7C%22CWE-Last-Exam%22%7C%22CWE+Last+Exam%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CWELastExam%22+OR+TITLE%3A%22CWE-Last-Exam%22+OR+TITLE%3A%22CWE+Last+Exam%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=CWELastExam+in%3Aname&per_page=35>)
+
+<a name="world"></a>
+## CWEWorld
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22CWEWorld%22+OR+%22CWE+World%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=CWEWorld&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=CWEWorld+benchmark&rows=10&select=title%2CDOI>)
+
+<a name="atlas"></a>
+## CWEAtlas
+
+**No exact match found** · 2026-12-03
+
+No same-name AI benchmark was established in the recorded searches.
+
+Queries: [Web discovery (query replay link)](<https://www.google.com/search?q=%28%22CWEAtlas%22+OR+%22CWE+Atlas%22%29+benchmark+AI+evaluation+tasks+paper+dataset>) · [Project title census](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/data/arxiv_bench.jsonl>) · [Hugging Face datasets](<https://huggingface.co/api/datasets?search=CWEAtlas&limit=40>) · [Crossref works](<https://api.crossref.org/works?query.bibliographic=CWEAtlas+benchmark&rows=10&select=title%2CDOI>)
 
 <a name="dojo"></a>
 ## CWE-Dojo
@@ -104,3 +104,13 @@ Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bo
 No same-name AI benchmark identified in the checked sources.
 
 Queries: [arXiv pinned title scan](<https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot/tree/c428226b689a0e17db2cd55265133b9eca15d97f/data>) · [HF datasets](<https://huggingface.co/api/datasets?search=CWERSI&limit=100>) · [OpenAlex titles](<https://api.openalex.org/works?filter=title.search%3A%22CWERSI%22%7C%22CWE-RSI%22%7C%22CWE+RSI%22&select=id%2Ctitle%2Cdoi&per_page=40>) · [Europe PMC titles](<https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CWERSI%22+OR+TITLE%3A%22CWE-RSI%22+OR+TITLE%3A%22CWE+RSI%22&format=json&pageSize=35>) · [GitHub repository names](<https://api.github.com/search/repositories?q=CWERSI+in%3Aname&per_page=35>)
+
+<a name="exam"></a>
+### CWE-Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/cwe.md#exam>)
+
+<a name="first-exam"></a>
+### CWE First Exam (archived)
+
+[Original dated check and sources](<https://github.com/yimingshi-cs/awesome-big-bench/blob/039613c569c271585156fc78952cf91cf257f8b5/verification/matrix/cwe.md#first-exam>)

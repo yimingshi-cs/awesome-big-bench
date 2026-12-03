@@ -23,7 +23,11 @@ def render_map(data, label):
     for _, items in families:
         for j, s in enumerate(items):
             cls = '' if j else ' class="family-start"'
-            cells.append(f'<th scope="col"{cls}>{escape(s)}</th>')
+            text=escape(s)
+            if s in groups.get('directoryEndings',[]):
+                title=escape(label('All directory entries ending in {ending}').format(ending=s),quote=True)
+                text=f'<a href="#browse?scope=all&amp;q=*{escape(s)}" aria-label="{title}" title="{title}">{text}</a>'
+            cells.append(f'<th scope="col"{cls}>{text}</th>')
     cells.append('</tr></thead>')
     for field, prefixes in groups['fields'].items():
         cells.append(f'<tbody><tr><th class="field-band" scope="rowgroup" colspan="{width}"><div class="field-landmarks"><strong>{escape(label(field))}</strong><span>')

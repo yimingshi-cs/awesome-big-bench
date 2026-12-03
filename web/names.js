@@ -40,7 +40,14 @@ function initNames(){
     const head=table.createTHead(),a=head.insertRow(),b=head.insertRow();
     for(const [title,cls] of [['Prefix','prefix-label']]){const th=el('th',T(title),cls);th.rowSpan=2;th.scope='col';a.append(th);}
     for(const [g,ss] of families){const h=el('th',T(g),'family-head');h.colSpan=ss.length;h.scope='colgroup';a.append(h);
-      ss.forEach((s,i)=>{const e=el('th',s,i===0?'family-start':'');e.scope='col';b.append(e);});}
+      ss.forEach((s,i)=>{
+        const e=el('th',s,i===0?'family-start':'');e.scope='col';
+        if(nameGroups.directoryEndings.includes(s)){
+          const a=link(s,'#browse?scope=all&q=*'+encodeURIComponent(s));
+          a.title=T('All directory entries ending in {ending}',{ending:s});a.setAttribute('aria-label',a.title);e.replaceChildren(a);
+        }
+        b.append(e);
+      });}
     for(const [f,ps] of selected){
       const body=table.createTBody();
       const band=body.insertRow(),group=el('th',null,'field-band');group.colSpan=endings.length+1;group.scope='rowgroup';
@@ -98,6 +105,11 @@ function initNames(){
   return params=>{
     const f=params.get('field')||'', prefix=params.get('prefix'), suffix=params.get('suffix');
     if([...chooser.options].some(o=>o.value===f)&&chooser.value!==f){chooser.value=f;draw();}
+    const prior=legacyNames.find(n=>n.prefix===prefix&&n.suffix===suffix);
+    if(prior){
+      if(prior.entry){location.replace('#browse?entry='+encodeURIComponent(prior.entry));return;}
+      lookup.restore(prior.name,true);return;
+    }
     lookup.restore(params.get('q')||'',!prefix);
     if(prefix&&suffix){
       const b=cells.find(c=>c.dataset.prefix===prefix&&c.dataset.suffix===suffix);
