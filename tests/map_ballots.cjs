@@ -89,7 +89,7 @@ const root=path.resolve(__dirname,'..'), docs=path.join(root,'docs'), prefix='/a
     await second.nth(0).click();await page.waitForFunction(()=>document.querySelector('[data-edition="swe-bench-verified"] [aria-pressed=true]'));
     assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM ballots').get().n,2);
     await second.nth(2).click();await page.waitForFunction(()=>!document.querySelector('[data-edition="swe-bench-verified"] [aria-pressed=true]'));
-    await row.locator('a').click();const card=page.locator('#cell-info .ballot-options button');
+    await row.getByRole('link',{name:'HumanEval',exact:true}).click();const card=page.locator('#cell-info .ballot-options button');
     await page.waitForFunction(()=>document.querySelector('#cell-info .ballot-options button[aria-pressed=true]'));
     await card.nth(1).click();await page.waitForFunction(()=>document.querySelectorAll('#cell-info .ballot-options button')[1].getAttribute('aria-pressed')==='true');
     await page.locator('#cell-dialog .close').click();await page.locator('nav [data-page="vote"]').click();
