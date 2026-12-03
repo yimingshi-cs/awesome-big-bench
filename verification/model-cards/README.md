@@ -12,6 +12,8 @@ Also checked the [GLM-5.4 launch](https://z.ai/blog/glm-5.4?lang=en): its scored
 
 [Follow-up: additions, earlier unresolved labels and extraction scope](followup.md)
 
+[Featured review](featured-review.csv): editions reported by at least three publishers in this source set but not yet featured. Inclusion is an editorial decision.
+
 | Publisher | Focal models / configurations | Observations | Distinct linked editions |
 |---|---:|---:|---:|
 | Z.ai | 7 | 141 | 63 |

@@ -1,0 +1,53 @@
+[
+  {
+    "slug": "ref-mcp-atlas",
+    "name": "MCP-Atlas",
+    "family": "MCP-Atlas",
+    "domain": "CUA",
+    "task": "Tool use",
+    "input_modality": "Text",
+    "date": "2025-09-19",
+    "date_basis": "announcement",
+    "date_url": "https://scale.com/blog/mcp-atlas",
+    "primary_url": "https://arxiv.org/abs/2602.00933v1",
+    "protocol_url": "https://labs.scale.com/leaderboard/mcp_atlas",
+    "description": "Use tools from real MCP servers to answer a multi-step request.",
+    "input": "A user request and access to MCP tools",
+    "output": "A final answer supported by the tool results",
+    "assessment": "The judge compares the final answer with the required facts; the leaderboard reports task pass rate and mean claim coverage.",
+    "reported_labels": [
+      "MCP-Atlas",
+      "Scale MCP-Atlas"
+    ],
+    "report_families": [
+      "MCP-Atlas"
+    ]
+  },
+  {
+    "slug": "ref-mmmu-pro",
+    "name": "MMMU-Pro",
+    "family": "MMMU",
+    "domain": "Multimodal",
+    "task": "Visual understanding",
+    "input_modality": "Text + Image",
+    "date": "2024-09-04",
+    "date_basis": "paper",
+    "date_url": "https://arxiv.org/abs/2409.02813v1",
+    "primary_url": "https://arxiv.org/abs/2409.02813v1",
+    "protocol_url": "https://github.com/MMMU-Benchmark/MMMU/tree/main/mmmu-pro",
+    "description": "Solve college-level visual questions that text alone cannot reliably answer.",
+    "input": "A question, images and answer choices; the vision setting embeds the text in an image",
+    "output": "One answer choice",
+    "assessment": "Accuracy against the answer key. Compare results from the same setting: standard or vision.",
+    "reported_labels": [
+      "MMMU-Pro",
+      "MMMU Pro (no tools)",
+      "MMMU Pro (with tools)",
+      "MMMU Pro (w/ Python)",
+      "MMMU-Pro (avg across standard and vision sets)"
+    ],
+    "report_families": [
+      "MMMU-Pro"
+    ]
+  }
+]

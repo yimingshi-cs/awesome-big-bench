@@ -74,7 +74,15 @@ function initNames(){
     const go={ArrowRight:Math.min(base+w-1,i+1),ArrowLeft:Math.max(base,i-1),ArrowDown:Math.min(cells.length-1,i+w),ArrowUp:Math.max(0,i-w),Home:base,End:base+w-1}[e.key];
     if(go===undefined)return;e.preventDefault();cells[go].focus();
   });
-  chooser.onchange=draw;
+  const lookup=initNameLookup((n,move)=>{
+    const matches=c=>c.dataset.prefix===n.prefix&&c.dataset.suffix===n.suffix;
+    if(!cells.some(matches)){chooser.value='';draw();}
+    const cell=cells.find(matches);
+    cell.classList.add('lookup-hit');
+    if(move){cell.focus({preventScroll:true});cell.scrollIntoView({block:'center',inline:'center'});}
+    return cell;
+  });
+  chooser.onchange=()=>{lookup.clear();draw();};
   function refill(except=null){
     bag=cells.filter(b=>b.classList.contains('no')).map(b=>map.get(b.dataset.prefix+'|'+b.dataset.suffix)).filter(n=>namePair(n)!==except);
     for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]];}
@@ -90,6 +98,7 @@ function initNames(){
   return params=>{
     const f=params.get('field')||'', prefix=params.get('prefix'), suffix=params.get('suffix');
     if([...chooser.options].some(o=>o.value===f)&&chooser.value!==f){chooser.value=f;draw();}
+    lookup.restore(params.get('q')||'',!prefix);
     if(prefix&&suffix){
       const b=cells.find(c=>c.dataset.prefix===prefix&&c.dataset.suffix===suffix);
       if(b){

@@ -40,3 +40,17 @@ function readPart(key){
   function done(){if(limit!==null)clearTimeout(limit);readerRequests.delete(key);}
   promise.then(done,done);return promise;
 }
+
+// Shared by directory filters and the home lookup. No catalog request on first paint.
+let fullCatalogPromise;
+function fullCatalog(){
+  if(!fullCatalogPromise)fullCatalogPromise=readPart('directory-index').then(extra=>{
+    for(const [slug,row] of Object.entries(extra)){
+      const x=recordsById.get(slug);
+      if(x)Object.assign(x,row);
+      else{catalog.push(row);recordsById.set(slug,row);}
+    }
+    return catalog;
+  }).catch(e=>{fullCatalogPromise=null;throw e;});
+  return fullCatalogPromise;
+}

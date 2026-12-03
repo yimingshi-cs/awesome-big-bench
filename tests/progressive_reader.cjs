@@ -92,8 +92,40 @@ const server=http.createServer((req,res)=>{
       assert.ok((await page.locator('.model-cards').getByRole('link',{name:'MiniMax-M3',exact:true}).getAttribute('href')).includes('MiniMaxAI/MiniMax-M3/blob/'));
       await page.locator('#cell-dialog .close').click();
       for(const lab of ['Meta','MiniMax','NVIDIA','Mistral AI'])assert.equal(await page.locator('#release-filter optgroup[label="'+lab+'"]').count(),1);
+      // Home lookup: checked cells, truly uncatalogued names and retained punctuation.
+      await page.locator('nav [data-page="names"]').click();
+      const input=page.locator('#lookup-query'),out=page.locator('#lookup-result');
+      const look=async name=>{await input.fill(name);await input.press('Enter');};
+      await page.selectOption('#names-field','RSI');await look('swe BENCH');
+      assert.equal(await page.locator('.lookup-hit').getAttribute('data-prefix'),'SWE');
+      await page.locator('.lookup-hit').press('Enter');await page.locator('#cell-dialog[open]').waitFor();await page.keyboard.press('Escape');
+      await page.waitForFunction(()=>!document.querySelector('#cell-dialog').open&&document.activeElement.matches('.lookup-hit'));
+      await look('SWE-Dojo');assert.match(await out.innerText(),/20\d\d-\d\d-\d\d/);
+      assert.equal(await page.locator('.map-cell.no.lookup-hit').count(),1);
+      await look('MCP Atlas');await out.getByRole('link',{name:'MCP-Atlas',exact:true}).click();
+      await page.locator('.score-rule').waitFor();assert.equal(await page.locator('#cell-title').innerText(),'MCP-Atlas');await page.keyboard.press('Escape');
+      await look('RefCOCO+');await out.getByRole('link',{name:'RefCOCO+',exact:true}).waitFor();assert.equal(await out.getByRole('link',{name:'RefCOCO',exact:true}).count(),0);
+      await look('Absent Test Ω');await out.getByRole('button').click();
+      assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).includes('Absent Test Ω'));
+      assert.ok((await out.innerText()).includes(locale?'还没查过':'No name check'));
+      const alt=await page.locator('header .language-switch').evaluate(a=>{a.dispatchEvent(new Event('focusin',{bubbles:true}));return a.href;});
+      assert.equal(new URLSearchParams(new URL(alt).hash.split('?')[1]).get('q'),'Absent Test Ω');
       assert.deepEqual(errors,[]);await ctx.close();
     }
+    // A failed index fetch is not an unrecorded name. A late reply cannot replace a newer query.
+    const recovery=await browser.newPage();let deny=true,releaseGate,started;
+    const waiting=new Promise(ok=>started=ok),resume=new Promise(ok=>releaseGate=ok);
+    await recovery.route('**/parts/directory-index.*.json',async route=>{
+      if(deny){await route.fulfill({status:404,body:'not available'});return;}
+      started();await resume;await route.continue();
+    });
+    await recovery.goto(base+'#names?q=UnrecordedFixture');
+    const result=recovery.locator('#lookup-result');
+    await result.getByRole('button',{name:'Retry'}).waitFor();assert.ok(!(await result.innerText()).includes('No name check'));
+    deny=false;await result.getByRole('button',{name:'Retry'}).click();await waiting;
+    await recovery.locator('#lookup-query').fill('SWE-Dojo');await recovery.locator('#lookup-query').press('Enter');releaseGate();
+    await recovery.waitForLoadState('networkidle');assert.match(await result.innerText(),/SWE-Dojo/);
+    await recovery.close();
     const p=await browser.newPage();await p.context().setOffline(true);await p.goto('file://'+path.join(docs,'offline/awesome-big-bench-zh.html')+'#browse?entry=osworld');
     await p.locator('.score-rule').waitFor();assert.match(await p.locator('.score-rule').innerText(),/状态/);
     await p.locator('.report-sources>summary').click();await p.locator('.reported-versions a').first().waitFor({state:'attached'});

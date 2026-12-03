@@ -19,6 +19,22 @@ class FeaturedAndGame(unittest.TestCase):
         self.assertEqual(self.c['spider-1-0']['series'],self.c['spider-2-0-lite']['series'])
         self.assertNotEqual(self.c['spider-1-0']['date'],self.c['spider-2-0-lite']['date'])
 
+    def test_featured_reports_and_review_list(self):
+        import csv
+        picks=set(self.full['featured'])
+        for slug in ['terminal-bench-2-0','swe-bench-multilingual','ref-mcp-atlas','ref-mmmu-pro']:
+            self.assertIn(slug,picks)
+            self.assertTrue(self.c[slug]['assessment'] and self.c[slug]['protocol_url'])
+        sources=self.full['releaseCards']
+        expected={}
+        for slug,row in self.c.items():
+            labs={sources[k]['lab'] for k in row.get('modelCards',{})}
+            if len(labs)>=3 and slug not in picks:
+                expected[slug]=labs
+        with (ROOT/'verification/model-cards/featured-review.csv').open() as f:
+            actual={r['directory_card'].split('entry=')[1]:set(r['reported_by'].split('; ')) for r in csv.DictReader(f)}
+        self.assertEqual(actual,expected)
+
     def test_established_additions_keep_edition_identity(self):
         new={'appworld','alfworld','bigcodebench','math-500','gpqa-diamond','scienceworld'}
         self.assertTrue(new<=set(self.full['featured']))

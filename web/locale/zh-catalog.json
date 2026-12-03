@@ -1814,5 +1814,12 @@
   "Zapier launch. AutomationBench-AA is an independently administered evaluation; the Zapier leaderboard uses a harder held-out set. Neither is a separate spelling of a new matrix cell.": "日期来自 Zapier 发布公告。AutomationBench-AA 由第三方独立评测；Zapier 榜单采用更难的留出集。两者都不因名称写法而在命名表另占一格。",
   "ZeroBench: An Impossible Visual Benchmark for Contemporary Large Multimodal Models": "用对当时的大型多模态模型极具挑战的视觉任务进行评测。",
   "v1 preprint. Unrelated to OpenAI LifeVal.": "预印本 v1 的日期。与 OpenAI 的 LifeVal 无关。",
-  "v4.3 composite using the v4.3.1 judging panel.": "用 v4.3.1 裁判组计算 v4.3 综合分"
+  "v4.3 composite using the v4.3.1 judging panel.": "用 v4.3.1 裁判组计算 v4.3 综合分",
+  "Use tools from real MCP servers to answer a multi-step request.": "调用真实 MCP 服务的工具，回答需要多步操作的问题。",
+  "A user request and access to MCP tools": "用户请求和可调用的 MCP 工具",
+  "A final answer supported by the tool results": "根据工具返回的信息给出答案",
+  "The judge compares the final answer with the required facts; the leaderboard reports task pass rate and mean claim coverage.": "裁判按标准答案的必需要点核对最终回答；榜单报告任务通过率和要点平均覆盖率。",
+  "Solve college-level visual questions that text alone cannot reliably answer.": "回答仅凭文字难以答对的大学学科读图题。",
+  "A question, images and answer choices; the vision setting embeds the text in an image": "题干、图片和备选项；纯视觉设置把文字也排进图里",
+  "Accuracy against the answer key. Compare results from the same setting: standard or vision.": "按选项与标准答案是否一致计算正确率。比较成绩时要区分标准设置和纯视觉设置。"
 }
