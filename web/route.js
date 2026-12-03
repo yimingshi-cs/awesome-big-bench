@@ -59,6 +59,7 @@ function syncLanguageLinks(){
   if(page==='browse'){
     const d=$('#mobile-domain').value,q=$('#query').value.trim();
     if(visible==='directory'){
+      if($('#release-filter').value)p.set('report',$('#release-filter').value);
       if(new URLSearchParams(location.hash.split('?')[1]).get('ballot')==='1')p.set('ballot','1');
       if(d&&d!=='All domains')p.set('domain',d);
       if(q)p.set('q',q);

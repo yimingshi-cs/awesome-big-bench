@@ -99,6 +99,14 @@ function catalogCard(x,n=null){
   }
   if(!Object.hasOwn(directoryArchive,x.slug)||roundArchive.includes(x.slug))box.append(benchmarkBallot(x,ballotConfig));
   reportDetails(box,mapEvidence.catalog[x.slug],'Release reports');
+  if(x.modelCards){
+    const refs=el('details',null,'model-cards');
+    refs.append(el('summary',T('Model cards')+' · '+[...new Set(Object.keys(x.modelCards).map(id=>releaseCards[id].lab))].join(', ')));
+    const links=el('div',null,'links');for(const [id,frag] of Object.entries(x.modelCards)){
+      const s=releaseCards[id];links.append(link(s.name,s.url+'#'+frag));
+    }
+    refs.append(links);box.append(refs);
+  }
   box.append(sourceNotes(x,n,x.primary_url,guide,protocol));
   box.append(cardFooter(link(x.origin==='report'?T(x.protocol_url?'Protocol source':'Release evidence'):(guide?.action||T('Original source')),x.primary_url),contributionButton(x,n)));
   return box;

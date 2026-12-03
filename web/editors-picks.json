@@ -9,7 +9,8 @@
     "spider-2-0-lite",
     "gamecraft-bench",
     "bigcodebench",
-    "ds-1000"
+    "ds-1000",
+    "nl2repo-bench"
   ],
   "CUA": [
     "webarena",
@@ -20,7 +21,8 @@
     "tau2-bench",
     "browsecomp",
     "harness-bench",
-    "appworld"
+    "appworld",
+    "browsecomp-zh"
   ],
   "Reasoning": [
     "gsm8k",
@@ -34,7 +36,8 @@
     "math-500",
     "scienceworld",
     "gpqa-diamond",
-    "aime-2025"
+    "aime-2025",
+    "imo-answerbench"
   ],
   "Multimodal": [
     "mmmu",
@@ -44,7 +47,8 @@
     "ocrbench",
     "librispeech",
     "mmstar",
-    "hallusionbench"
+    "hallusionbench",
+    "babyvision"
   ],
   "Embodied": [
     "alfred",

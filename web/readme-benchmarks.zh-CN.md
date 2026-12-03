@@ -16,6 +16,8 @@
 
 这里整理了 @@COUNT@@ 个评测的任务和评分依据。评测名称链接到原始论文或项目，评分方法链接到具体协议。[在线目录](@@SITE@@#directory)默认展示 @@FEATURED@@ 条精选；[全部 @@DIRECTORY_COUNT@@ 条记录](@@SITE@@#browse?scope=all)也包括历史版本和模型发布报告里提到的评测。
 
+[GLM、Kimi、DeepSeek、Qwen 各自报告了哪些 benchmark？](../verification/model-cards/README.zh-CN.md)
+
 @@CATALOG@@
 
 [目录源数据](../data/famous.csv) · [日期依据](../verification/catalog.md) · [模型报告对照表](../verification/flagships/directory-coverage.csv) · [待核查的候选](../data/candidates_unverified.csv)
