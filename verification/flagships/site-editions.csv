@@ -35,8 +35,8 @@ Agents’ Last Exam,Agents' Last Exam,listed name,Agents’ Last Exam,OpenAI,2,h
 Agents’ Last Exam,Agents’ Last Exam,listed name,Agents’ Last Exam,Google,1,https://deepmind.google/models/model-cards/gemini-4-argon/
 Agents’ Last Exam,Agents’ Last Exam V1,linked family / different label,Agents’ Last Exam,OpenAI,1,https://openai.com/index/introducing-gpt-6-sol-and-luna/
 Agents’ Last Exam,Agents’ Last Exam v1.1,linked family / different label,Agents’ Last Exam,OpenAI; Google,2,https://openai.com/index/introducing-gpt-6-2-astra-sol/
-AI2 Reasoning Challenge,ARC Challenge,not listed,,OpenAI,2,https://arxiv.org/pdf/2303.08774v1
-AI2 Reasoning Challenge,ARC Easy,not listed,,OpenAI,1,https://arxiv.org/pdf/2005.14165v1
+AI2 Reasoning Challenge,ARC Challenge,another edition in family,ARC-Easy,OpenAI,2,https://arxiv.org/pdf/2303.08774v1
+AI2 Reasoning Challenge,ARC Easy,listed name,ARC-Easy,OpenAI,1,https://arxiv.org/pdf/2005.14165v1
 AI2D,AI2D,not listed,,Anthropic; Google,5,https://www.anthropic.com/news/claude-3-5-sonnet
 AI2D,AI2D (test),not listed,,OpenAI,1,https://openai.com/index/hello-gpt-4o/
 Aider Polyglot,Aider Polyglot,not listed,,Google,3,https://arxiv.org/html/2507.06261v1

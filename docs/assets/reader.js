@@ -599,7 +599,7 @@ contributeDialog.addEventListener('close',()=>{
 function initDirectory(){
   let domain='All domains',scope='featured',ballotView=false,routeID=0,pendingEntry=null;
   const chosen=new Set(featured),report=$('#release-filter');
-  for(const lab of ['Z.ai','Moonshot AI','DeepSeek','Qwen']){
+  for(const lab of new Set(Object.values(releaseCards).map(s=>s.lab))){
     const g=el('optgroup');g.label=lab;
     for(const [id,s] of Object.entries(releaseCards))if(s.lab===lab)g.append(new Option(s.name,id));
     report.append(g);

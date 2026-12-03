@@ -1,0 +1,4 @@
+source,reported_label,status,target,evidence,reason
+Qwen3-VL-235B-A22B-Instruct,Hypersim,linked,omni3d,https://arxiv.org/html/2511.21631v1#S5.SS5,The report explicitly identifies the Omni3D dataset slices and mAP protocol; not a generic Hypersim benchmark.
+Qwen3-VL-235B-A22B-Instruct,SUNRGBD,linked,omni3d,https://arxiv.org/html/2511.21631v1#S5.SS5,The stated Omni3D detection setting disambiguates this slice.
+MiniMax-M3,OmniDocBench,linked,ref-omnidocbench-1-5,https://huggingface.co/MiniMaxAI/MiniMax-M3,The figure footnote explicitly names the v1.5 dataset.

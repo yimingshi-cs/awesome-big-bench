@@ -16,7 +16,7 @@ Benchmarks in the same field can ask a model to do very different things. Start 
 
 The tables describe @@COUNT@@ benchmarks. Each name links to the original paper or project; each scoring rule links to its protocol. The [online directory](@@SITE@@#directory) opens on @@FEATURED@@ editor’s picks. [All @@DIRECTORY_COUNT@@ entries](@@SITE@@#browse?scope=all) also include historical editions and evaluations cited in model releases.
 
-[Which benchmarks did GLM, Kimi, DeepSeek and Qwen report?](../verification/model-cards/README.md)
+[Which benchmarks did each model release report?](../verification/model-cards/README.md)
 
 @@CATALOG@@
 

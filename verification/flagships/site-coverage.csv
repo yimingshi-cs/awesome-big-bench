@@ -122,7 +122,6 @@ World-Class Bio,not listed,,OpenAI,3,GPT-6.2 Astra and Sol,https://deploymentsaf
 1H-VideoQA,not listed,,Google,2,Gemini 2.5 Pro,https://arxiv.org/html/2507.06261v1
 Agent harnesses: safe actions and helpfulness,not listed,,Google,2,Gemini 4 Carbon,https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf
 Agentic task gaming evaluations,not listed,,Google,2,Gemini 4 Carbon,https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf
-AI2 Reasoning Challenge,not listed,,OpenAI,2,GPT-4,https://arxiv.org/pdf/2303.08774v1
 Anthropic prompt-injection evaluations,not listed,,Anthropic,2,Claude Fable 5.2 / Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2
 ARC-Challenge,not listed,,Anthropic,2,Claude 3 (Opus / Sonnet),https://www.anthropic.com/news/claude-3-family
 Artificial Analysis Coding Agent Index,not listed,,OpenAI,2,GPT-6 Astra,https://openai.com/index/gpt-6-astra/
@@ -412,6 +411,7 @@ Chatbot Arena (LMArena),yes,Chatbot Arena (LMArena),Google,3,Gemini 3 Pro,https:
 GDPval,yes,GDPval,OpenAI,3,GPT-5.5,https://openai.com/index/introducing-gpt-5-5/
 PaperBench,yes,PaperBench,OpenAI,3,GPT-5.2,https://deploymentsafety.openai.com/gpt-5-2
 WebArena,yes,WebArena,Anthropic,3,Claude Sonnet 4.6,https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=37
+AI2 Reasoning Challenge,yes,ARC-Easy,OpenAI,2,GPT-4,https://arxiv.org/pdf/2303.08774v1
 CWE-bench,yes,CWE-bench,Google,2,Gemini 4 Carbon,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/
 StrongREJECT,yes,StrongREJECT,OpenAI,2,OpenAI o1 / o1 pro mode,https://openai.com/index/openai-o1-system-card/
 Berkeley Function-Calling Leaderboard (BFCL),yes,Berkeley Function-Calling Leaderboard (BFCL),Google,1,Gemini 1.5 Pro (May update),https://arxiv.org/html/2403.05530v5

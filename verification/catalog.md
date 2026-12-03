@@ -41,3 +41,5 @@ For any correction, link the dated announcement, paper version, protocol or repo
 - [GameCraft-Bench](https://arxiv.org/abs/2606.17861) was first submitted on 16 June 2026. Its [evaluation protocol](https://arxiv.org/html/2606.17861v1) requires a game project and replay traces; the resulting playability score is not a human preference rating.
 
 The curated sources above are complemented by [edition histories](../data/editions/), [dated release-family references](../data/reported_directory.csv), and a [complete directory crosswalk](flagships/directory-coverage.csv). On the website, “By” identifies a public-availability bound; the link documents the event. Paper and release/tag dates are not interchangeable.
+
+The [expanded publisher audit](model-cards/followup.md) includes scored graphics as well as text tables. The additional SWE Atlas tracks and new edition records link to the authors’ public protocols; publisher evidence without a verified edition remains in the audit rather than the public directory.

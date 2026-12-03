@@ -86,6 +86,12 @@ const server=http.createServer((req,res)=>{
       await page.locator('#query').fill('no-such-test');await page.locator('#entries .empty-actions').waitFor();
       assert.equal(await page.locator('#entries .empty-actions .action').count(),0);
       await page.locator('#entries .empty-actions button').click();await page.locator('.directory-name[data-slug="babyvision"]').waitFor();assert.equal(await page.locator('#release-filter').inputValue(),'');
+      await page.selectOption('#release-filter','MiniMax-M3');
+      await page.locator('.directory-name[data-slug="swe-atlas-qna"]').click();
+      await page.locator('.model-cards summary').click();
+      assert.ok((await page.locator('.model-cards').getByRole('link',{name:'MiniMax-M3',exact:true}).getAttribute('href')).includes('MiniMaxAI/MiniMax-M3/blob/'));
+      await page.locator('#cell-dialog .close').click();
+      for(const lab of ['Meta','MiniMax','NVIDIA','Mistral AI'])assert.equal(await page.locator('#release-filter optgroup[label="'+lab+'"]').count(),1);
       assert.deepEqual(errors,[]);await ctx.close();
     }
     const p=await browser.newPage();await p.context().setOffline(true);await p.goto('file://'+path.join(docs,'offline/awesome-big-bench-zh.html')+'#browse?entry=osworld');

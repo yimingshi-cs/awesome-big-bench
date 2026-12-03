@@ -1,6 +1,7 @@
 """Extract table cells and their source lines; ordinal counts include non-evaluation tables."""
 import html
 import re
+from model_card_grid import grids
 
 def clean(x):
     x=re.sub(r'<sup\b[^>]*>\s*[0-9*†‡]+\s*</sup>','',x,flags=re.I|re.S)
@@ -27,8 +28,27 @@ def tables(s):
 
 def extract(source, body):
     ts=tables(body); records=[]
+    html_tables=grids(body) if any(t.get('grid') for t in source['tables']) else []
     for spec in source['tables']:
-        t=ts[spec['table']]; col=spec['column']
+        if 'attested' in spec:
+            lines=body.splitlines()
+            for anchor, label, setting in spec['attested']:
+                matches=[n+1 for n,line in enumerate(lines) if anchor in line]
+                if len(matches)!=1:raise ValueError(f"Missing or ambiguous source anchor: {anchor}")
+                records.append(dict(source=source['id'],table=spec['table']+1,line=matches[0],model_column=spec['header'],label=label,setting=setting))
+            continue
+        t=html_tables[spec['table']][1] if spec.get('grid') else ts[spec['table']]
+        if spec.get('header_row'):t=t[spec['header_row']:]
+        if 'across' in spec:
+            focal=[(ln,c) for ln,c in t if len(c)>1 and c[0]==spec['header']]
+            if len(focal)!=1:raise ValueError('Ambiguous focal row: '+spec['header'])
+            ln,c=focal[0]
+            for idx, expected, label, setting in spec['across']:
+                if t[0][1][idx]!=expected:raise ValueError('Unexpected benchmark column: '+expected)
+                if re.search(r'\d',c[idx]):
+                    records.append(dict(source=source['id'],table=spec['table']+1,line=ln,model_column=spec['header'],label=label,setting=setting))
+            continue
+        col=spec['column']
         if t[0][1][col]!=spec['header']:
             raise ValueError(f"Unexpected column: {source['id']} {spec}")
         last=''
@@ -41,9 +61,12 @@ def extract(source, body):
             key=c[spec.get('label',0)]
             if key: last=key
             if not key and spec.get('carry'):key=last
+            if key in spec.get('skip_labels',[]) or key==c[col]:continue
             if not key or key.startswith('#') or key in ('Architecture',) or ln in spec.get('skip_lines',[]):continue
             if not re.search(r'\d',c[col]):continue
             setting=c[spec['setting_col']] if 'setting_col' in spec else ''
+            if key in spec.get('subrows',{}):
+                setting,key=key,spec['subrows'][key]
             records.append(dict(source=source['id'],table=spec['table']+1,line=ln,model_column=spec.get('model_column',spec['header']),label=key,setting=setting))
     return records
 
