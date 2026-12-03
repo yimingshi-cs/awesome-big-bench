@@ -35,10 +35,12 @@ def snapshot():
     if index['revision']!=core['parts']['directory-index']:raise ValueError('Stale full directory index')
     home={x['slug']:x for x in core['catalog']}
     entries=[{**home.get(k,{}),**v} for k,v in index['records'].items()]
-    if len(entries)!=core['catalogSize']:raise ValueError('Incomplete ballot directory')
+    if len(entries)!=core['catalogSize']+len(core['directoryArchive']):raise ValueError('Incomplete ballot directory')
     out = {}
     for x in entries:
         slug = x["slug"]
+        if slug in core["directoryArchive"] and slug not in core["roundArchive"]:
+            continue
         if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,149}", slug) or slug in out:
             raise ValueError(f"Invalid or duplicate ballot ID: {slug}")
         out[slug] = [x.get("display_name") or x["name"], x["domain"]]

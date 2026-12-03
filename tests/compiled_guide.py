@@ -39,5 +39,5 @@ def page(path):
     if found!=set(data['parts']):raise ValueError('Missing portable data')
     for row in by_slug.values():row.pop('detailTerms',None)
     data['catalog']=[by_slug[k] for k in order]
-    if len(data['catalog'])!=data['catalogSize']:raise ValueError('Incomplete directory')
+    if len(data['catalog'])!=data['catalogSize']+len(data['directoryArchive']):raise ValueError('Incomplete directory')
     return text[:m.start()],data

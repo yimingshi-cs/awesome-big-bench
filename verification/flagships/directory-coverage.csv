@@ -18,7 +18,7 @@ Agents’ Last Exam,Agents’ Last Exam 1.0; Agents’ Last Exam 1.1,agents-last
 AI2 Reasoning Challenge,AI2 Reasoning Challenge,ref-ai2-reasoning-challenge,release reference
 AI2D,AI2D,ref-ai2d,release reference
 Aider Polyglot,Aider Polyglot,ref-aider-polyglot,release reference
-AIME,AIME,ref-aime,release reference
+AIME,AIME; AIME 2024; AIME 2025,ref-aime; aime-2024; aime-2025,task or edition
 AMC,AMC,ref-amc,release reference
 AMC 2022–23,AMC 2022–23,ref-amc-2022-23,release reference
 ANLI,ANLI,ref-anli,release reference
@@ -86,7 +86,7 @@ CoVoST 2,CoVoST 2,ref-covost-2,release reference
 CritPt,CritPt,ref-critpt,release reference
 Crossmodal-3600 (XM3600),Crossmodal-3600 (XM3600),ref-crossmodal-3600-xm3600,release reference
 CrowS-Pairs,CrowS-Pairs,ref-crows-pairs,release reference
-CursorBench,CursorBench 3.0; CursorBench 3.1; CursorBench 3.2; CursorBench 4.0; CursorBench 4.1,cursorbench; cursorbench-3-1; cursorbench-3-2; cursorbench-4-0; cursorbench-4-1,task or edition
+CursorBench,CursorBench 3.0; CursorBench 3.1; CursorBench 3.2; CursorBench 4.0; CursorBench 4.1,cursorbench; cursorbench-3-1; cursorbench-3-2; cursorbench-4-0; cursorbench-4-1,archive only
 CVE Rediscovery,CVE Rediscovery,ref-cve-rediscovery,release reference
 CVE-Bench,CVE-Bench,ref-cve-bench,release reference
 CWE-bench,CWE-bench v2; CWE-bench v0; CWE-bench v1,cwe-bench-v2; cwe-bench-v0; cwe-bench-v1,task or edition

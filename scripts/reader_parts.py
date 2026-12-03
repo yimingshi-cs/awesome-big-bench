@@ -32,13 +32,13 @@ def render_reader(html, path, data):
     for group in [core['fieldLandmarks'],core['nameGroups']['relatedCatalog'],core['mapBallots']]:
         for ids in group.values(): first.update(ids)
     first.update(n['compare'] for n in core['readingNotes'].values() if n.get('compare'))
-    core['catalogSize']=len(core['catalog'])
+    core['catalogSize']=len(core['catalog'])-len(core['directoryArchive'])
     core['seriesSizes']=dict(Counter(x['series'] for x in core['catalog'] if x['slug'] in first))
-    series_sizes=Counter(x['series'] for x in core['catalog'])
+    series_sizes=Counter(x['series'] for x in core['catalog'] if x['slug'] not in core['directoryArchive'])
     core['seriesSizes']={s:series_sizes[s] for s in core['seriesSizes']}
     parts['trends']={'months':core.pop('months'), 'timeline':[
         {k:x[k] for k in ('slug','date','name','domain','primary_url')} for x in core['catalog']
-        if x['origin']!='report' and x['date_basis']!='available_by']}
+        if x['slug'] not in core['directoryArchive'] and x['origin']!='report' and x['date_basis']!='available_by']}
     initial=[]
     for x in core['catalog']:
         # A visible row is always a complete card. The index contains only the
