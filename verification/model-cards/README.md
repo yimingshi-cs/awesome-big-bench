@@ -21,9 +21,9 @@ Also checked the [GLM-5.4 launch](https://z.ai/blog/glm-5.4?lang=en): its scored
 | MiniMax | 4 | 64 | 40 |
 | Meta | 3 | 27 | 16 |
 | NVIDIA | 4 | 108 | 34 |
-| Mistral AI | 4 | 13 | 9 |
+| Mistral AI | 4 | 13 | 8 |
 
-Row dispositions: linked: 978, family: 125, review: 32, internal: 20, scope-excluded: 17.
+Row dispositions: linked: 977, family: 126, review: 32, internal: 20, scope-excluded: 17.
 
 ## Z.ai
 
@@ -427,7 +427,9 @@ Row dispositions: linked: 978, family: 125, review: 32, internal: 20, scope-excl
 
 [Filter directory](https://yiming-shi.com/awesome-big-bench/#browse?scope=all&report=Mistral-Large-4-1T-A52B) · [Official tables](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/6c0166e17ab8a3d504ff1553804abec9fb0993dc/README.md)
 
-**Linked editions**: [Artificial Analysis Intelligence Index v5.0](https://yiming-shi.com/awesome-big-bench/#browse?entry=aa-intelligence-index-5-0), [Artificial Analysis Coding Agent Index](https://yiming-shi.com/awesome-big-bench/#browse?entry=ref-artificial-analysis-coding-agent-index)
+**Linked editions**: [Artificial Analysis Coding Agent Index](https://yiming-shi.com/awesome-big-bench/#browse?entry=ref-artificial-analysis-coding-agent-index)
+
+**Family only**: [Artificial Analysis Intelligence Index](https://yiming-shi.com/awesome-big-bench/#browse?scope=all&q=Artificial%20Analysis%20Intelligence%20Index)
 
 ### Mistral Large 3 (Base)
 

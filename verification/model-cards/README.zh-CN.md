@@ -21,9 +21,9 @@
 | MiniMax | 4 | 64 | 40 |
 | Meta | 3 | 27 | 16 |
 | NVIDIA | 4 | 108 | 34 |
-| Mistral AI | 4 | 13 | 9 |
+| Mistral AI | 4 | 13 | 8 |
 
-记录去向：对应目录版本: 978, 仅核到系列: 125, 待核: 32, 内部测试: 20, 不在公开收录范围: 17.
+记录去向：对应目录版本: 977, 仅核到系列: 126, 待核: 32, 内部测试: 20, 不在公开收录范围: 17.
 
 ## Z.ai
 
@@ -427,7 +427,9 @@
 
 [查目录](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all&report=Mistral-Large-4-1T-A52B) · [官方原表](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/6c0166e17ab8a3d504ff1553804abec9fb0993dc/README.md)
 
-**目录版本**: [Artificial Analysis Intelligence Index v5.0](https://yiming-shi.com/awesome-big-bench/zh/#browse?entry=aa-intelligence-index-5-0), [Artificial Analysis Coding Agent Index](https://yiming-shi.com/awesome-big-bench/zh/#browse?entry=ref-artificial-analysis-coding-agent-index)
+**目录版本**: [Artificial Analysis Coding Agent Index](https://yiming-shi.com/awesome-big-bench/zh/#browse?entry=ref-artificial-analysis-coding-agent-index)
+
+**仅核到系列**: [Artificial Analysis Intelligence Index](https://yiming-shi.com/awesome-big-bench/zh/#browse?scope=all&q=Artificial%20Analysis%20Intelligence%20Index)
 
 ### Mistral Large 3 (Base)
 
