@@ -434,7 +434,7 @@ function catalogCard(x,n=null){
   if(!Object.hasOwn(directoryArchive,x.slug)||roundArchive.includes(x.slug))box.append(benchmarkBallot(x,ballotConfig));
   reportDetails(box,mapEvidence.catalog[x.slug],'Release reports');
   if(x.modelCards){
-    const refs=el('details',null,'card-sources model-cards');
+    const refs=el('details',null,'model-cards');
     refs.append(el('summary',T('Model cards')+' · '+[...new Set(Object.keys(x.modelCards).map(id=>releaseCards[id].lab))].join(', ')));
     const links=el('div',null,'links');for(const [id,frag] of Object.entries(x.modelCards)){
       const s=releaseCards[id];links.append(link(s.name,s.url+'#'+frag));
